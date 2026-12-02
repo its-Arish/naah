@@ -6,6 +6,9 @@ You are working in **History Cartoon Studio**. A person gives you a **script** (
 
 Read these before your first video: `docs/STYLE.md` (the look and the rules), `docs/PHYSICS.md` (how things move), `docs/SCENES.md` (every ready-made character, scene and prop) and, if there is a voiceover, `docs/VOICEOVER.md`. Then look at `projects/physics-demo/shots.tsx` and a few shots in `projects/india-1000-years/src/ShotsIndia.tsx` for idioms.
 
+## MOST IMPORTANT drawing rule (creator's, Dec 2026)
+- **Everything drawn must look hand-drawn, never like maths shapes.** Read `.claude/skills/hand-drawn-toon/SKILL.md` before drawing or animating anything: wobbly pressure lines with overshoot and a double pass, line boil, poses on twos, off-register fills, warm ink, paper grain, real contours (jaw, nose, knees, hooves) in the toon-animated-history proportions. Route outlines through `Inkline.svg()`; the narrator keeps his design.
+
 ## Standing pacing and style rules (creator's, Nov 2026; details in docs/PLAYBOOK.md §7b, §7c, §9)
 - **Pacing:** the first minute changes picture every **1.8 s** (54 frames); afterwards something changes every **2.5 s** (75 frames). Use `cuts([...])`. Skill: `mrbeast-hooks-and-cuts`.
 - **Hook:** MrBeast-style, a familiar thing first; never "stay to the end"; no "Part N" or chapter cards (thin era timeline bar only).
