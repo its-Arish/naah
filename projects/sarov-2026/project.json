@@ -1,0 +1,10 @@
+{
+  "title": "Sarov",
+  "fps": 30,
+  "wordsPerSecond": 3.2,
+  "openingSeconds": 0,
+  "cardSeconds": 2.2,
+  "endSeconds": 3,
+  "captionFont": "serif",
+  "mapSfx": "tech"
+}

@@ -1,0 +1,403 @@
+{
+ "M1": {
+  "start": 5,
+  "frames": 594,
+  "targets": [
+   {
+    "x": 960,
+    "y": 540,
+    "at": 576
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "S1": {
+  "start": 600,
+  "frames": 72,
+  "targets": [],
+  "credit": "EURONEWS \u00b7 RFE/RL \u00b7 KYIV INDEPENDENT \u00b7 CBS NEWS",
+  "map": false,
+  "quiet": false
+ },
+ "M2": {
+  "start": 776,
+  "frames": 140,
+  "targets": [
+   {
+    "x": 960,
+    "y": 540,
+    "at": 0
+   },
+   {
+    "x": 454,
+    "y": 568,
+    "at": 63
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "S2": {
+  "start": 916,
+  "frames": 206,
+  "targets": [
+   {
+    "x": 999,
+    "y": 557,
+    "at": 127
+   }
+  ],
+  "credit": "RFE/RL \u00b7 4 DEC 2026",
+  "map": false,
+  "quiet": false
+ },
+ "S3": {
+  "start": 1156,
+  "frames": 145,
+  "targets": [
+   {
+    "x": 667,
+    "y": 493,
+    "at": 6
+   }
+  ],
+  "credit": "ANADOLU AGENCY \u00b7 4 DEC 2026",
+  "map": false,
+  "quiet": false
+ },
+ "S4": {
+  "start": 1372,
+  "frames": 118,
+  "targets": [
+   {
+    "x": 260,
+    "y": 556,
+    "at": 33
+   }
+  ],
+  "credit": "EURONEWS \u00b7 4 DEC 2026",
+  "map": false,
+  "quiet": true
+ },
+ "S5": {
+  "start": 1490,
+  "frames": 83,
+  "targets": [
+   {
+    "x": 55,
+    "y": 558,
+    "at": 18
+   }
+  ],
+  "credit": "THE JERUSALEM POST \u00b7 4 DEC 2026",
+  "map": false,
+  "quiet": false
+ },
+ "S6": {
+  "start": 1574,
+  "frames": 243,
+  "targets": [
+   {
+    "x": 730,
+    "y": 326,
+    "at": 6
+   }
+  ],
+  "credit": "CBS NEWS \u00b7 4 DEC 2026",
+  "map": false,
+  "quiet": false
+ },
+ "M3": {
+  "start": 1881,
+  "frames": 338,
+  "targets": [
+   {
+    "x": 1141,
+    "y": 776,
+    "at": 280
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "S7": {
+  "start": 2220,
+  "frames": 198,
+  "targets": [
+   {
+    "x": 420,
+    "y": 559,
+    "at": 21
+   }
+  ],
+  "credit": "CBS NEWS \u00b7 4 DEC 2026",
+  "map": false,
+  "quiet": false
+ },
+ "M4": {
+  "start": 5163,
+  "frames": 476,
+  "targets": [
+   {
+    "x": 842,
+    "y": 715,
+    "at": 0
+   },
+   {
+    "x": 1083,
+    "y": 342,
+    "at": 356
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "M5": {
+  "start": 7674,
+  "frames": 218,
+  "targets": [
+   {
+    "x": 960,
+    "y": 540,
+    "at": 0
+   },
+   {
+    "x": 1421,
+    "y": 601,
+    "at": 153
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "M6": {
+  "start": 8114,
+  "frames": 199,
+  "targets": [],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "M7": {
+  "start": 9165,
+  "frames": 258,
+  "targets": [
+   {
+    "x": 960,
+    "y": 540,
+    "at": 87
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "M8": {
+  "start": 10260,
+  "frames": 277,
+  "targets": [
+   {
+    "x": 530,
+    "y": 464,
+    "at": 39
+   },
+   {
+    "x": 1291,
+    "y": 374,
+    "at": 105
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "S9": {
+  "start": 12828,
+  "frames": 130,
+  "targets": [
+   {
+    "x": 942,
+    "y": 256,
+    "at": 6
+   }
+  ],
+  "credit": "LOS ALAMOS NATIONAL LABORATORY \u00b7 LA-13600-MS",
+  "map": false,
+  "quiet": false
+ },
+ "M9": {
+  "start": 13303,
+  "frames": 267,
+  "targets": [
+   {
+    "x": 960,
+    "y": 540,
+    "at": 64
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "M10": {
+  "start": 13570,
+  "frames": 316,
+  "targets": [
+   {
+    "x": 1153,
+    "y": 766,
+    "at": 56
+   },
+   {
+    "x": 806,
+    "y": 298,
+    "at": 175
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "M11": {
+  "start": 13887,
+  "frames": 220,
+  "targets": [
+   {
+    "x": 1312,
+    "y": 433,
+    "at": 30
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "M12": {
+  "start": 14905,
+  "frames": 599,
+  "targets": [
+   {
+    "x": 740,
+    "y": 502,
+    "at": 117
+   },
+   {
+    "x": 654,
+    "y": 360,
+    "at": 231
+   },
+   {
+    "x": 1266,
+    "y": 621,
+    "at": 535
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ },
+ "S11": {
+  "start": 15504,
+  "frames": 105,
+  "targets": [
+   {
+    "x": 259,
+    "y": 508,
+    "at": 18
+   }
+  ],
+  "credit": "BULLETIN OF THE ATOMIC SCIENTISTS \u00b7 AUG 2019",
+  "map": false,
+  "quiet": false
+ },
+ "S12": {
+  "start": 16097,
+  "frames": 215,
+  "targets": [
+   {
+    "x": 963,
+    "y": 553,
+    "at": 94
+   }
+  ],
+  "credit": "ARMS CONTROL TODAY \u00b7 SEPT 2019",
+  "map": false,
+  "quiet": false
+ },
+ "S13": {
+  "start": 16722,
+  "frames": 149,
+  "targets": [
+   {
+    "x": 1200,
+    "y": 557,
+    "at": 29
+   }
+  ],
+  "credit": "BIG THINK \u00b7 14 AUG 2019",
+  "map": false,
+  "quiet": false
+ },
+ "S14": {
+  "start": 16935,
+  "frames": 178,
+  "targets": [
+   {
+    "x": 495,
+    "y": 557,
+    "at": 47
+   }
+  ],
+  "credit": "RFE/RL \u00b7 12 AUG 2019",
+  "map": false,
+  "quiet": true
+ },
+ "S16a": {
+  "start": 17476,
+  "frames": 240,
+  "targets": [
+   {
+    "x": 1299,
+    "y": 558,
+    "at": 182
+   }
+  ],
+  "credit": "RFE/RL \u00b7 4 DEC 2026",
+  "map": false,
+  "quiet": false
+ },
+ "S16b": {
+  "start": 17716,
+  "frames": 216,
+  "targets": [
+   {
+    "x": 1223,
+    "y": 558,
+    "at": 134
+   }
+  ],
+  "credit": "RFE/RL \u00b7 4 DEC 2026",
+  "map": false,
+  "quiet": false
+ },
+ "M14": {
+  "start": 20465,
+  "frames": 255,
+  "targets": [
+   {
+    "x": 960,
+    "y": 540,
+    "at": 0
+   }
+  ],
+  "credit": null,
+  "map": true,
+  "quiet": false
+ }
+}

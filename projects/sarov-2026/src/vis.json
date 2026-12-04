@@ -1,0 +1,2190 @@
+{
+ "v_M1": {
+  "clip": "M1"
+ },
+ "p002": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "5 PEOPLE DEAD",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 273
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p003": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "fire",
+    "text": "RUSSIA: \"A FIRE\"",
+    "sub": null,
+    "dark": false,
+    "abs": 325
+   },
+   {
+    "k": "T",
+    "text": "\"NOTHING NUCLEAR\"",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 374
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p004": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "atom",
+    "text": "WHERE RUSSIA BUILDS ITS NUCLEAR WEAPONS",
+    "sub": null,
+    "dark": false,
+    "abs": 419
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p005": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "IT HAS BURIED FIVE OF ITS OWN BEFORE",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 513
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "v_M1_006": {
+  "clip": "M1"
+ },
+ "v_S1": {
+  "clip": "S1"
+ },
+ "p008": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "present",
+    "text": "WHAT WE ACTUALLY KNOW",
+    "sub": null,
+    "expr": "smile",
+    "abs": 678
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p009": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "clock",
+    "text": "THURSDAY EVENING",
+    "sub": null,
+    "dark": false,
+    "abs": 728
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M2": {
+  "clip": "M2"
+ },
+ "v_S2": {
+  "clip": "S2"
+ },
+ "p012": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "finger",
+    "text": "THEN AN UPDATE",
+    "sub": null,
+    "expr": "smile",
+    "abs": 1122
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "v_S3": {
+  "clip": "S3"
+ },
+ "p014": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "doc",
+    "text": "FRIDAY: THE EMERGENCIES MINISTRY",
+    "sub": null,
+    "dark": true,
+    "abs": 1301
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "v_S4": {
+  "clip": "S4"
+ },
+ "v_S5": {
+  "clip": "S5"
+ },
+ "v_S6": {
+  "clip": "S6"
+ },
+ "p018": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "chin",
+    "text": "THE QUESTION EVERYONE IS ASKING",
+    "sub": null,
+    "expr": "smile",
+    "abs": 1818
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "v_M3": {
+  "clip": "M3"
+ },
+ "v_S7": {
+  "clip": "S7"
+ },
+ "p021": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "shrug",
+    "text": "NO FULL EXPLANATION",
+    "sub": null,
+    "expr": "smile",
+    "abs": 2418
+   },
+   {
+    "k": "H",
+    "arm": "point",
+    "text": "WITH THIS CITY, THAT'S NORMAL",
+    "sub": null,
+    "expr": "smile",
+    "abs": 2461
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p022": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "forest",
+    "label": "WHY BUILD A CITY HERE?",
+    "abs": 2543
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p023": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "forest",
+    "river": true,
+    "abs": 2806
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p024": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "forest",
+    "river": true,
+    "monk": "walk",
+    "label": "THE SAROV RIVER",
+    "labelAt": "Sarov",
+    "abs": 2841
+   },
+   {
+    "k": "X",
+    "scene": "forest",
+    "river": true,
+    "monk": "stay",
+    "abs": 2974
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p025": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "monastery",
+    "grow": true,
+    "abs": 3025
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p026": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "monastery",
+    "walker": true,
+    "label": "PROKHOR",
+    "abs": 3072
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p027": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Saint Seraphim of Sarov",
+    "role": "monk and hermit",
+    "text": null,
+    "dark": false,
+    "costume": "monk",
+    "abs": 3196
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p028": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "hermit",
+    "label": "1,000 NIGHTS ON A ROCK",
+    "labelAt": "thousand",
+    "abs": 3282
+   },
+   {
+    "k": "X",
+    "scene": "bear",
+    "label": "THE STORY GOES...",
+    "abs": 3460
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p029": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "ONE OF RUSSIA'S MOST LOVED SAINTS",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 3514
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p030": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "pilgrims",
+    "abs": 3601
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p031": {
+  "parts": [
+   {
+    "k": "N",
+    "value": 9,
+    "label": "churches",
+    "prefix": "",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 3734
+   },
+   {
+    "k": "N",
+    "value": 320,
+    "label": "monks",
+    "prefix": "ABOUT",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 3769
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p032": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Tsar Nicholas II",
+    "role": "came to pray with his family",
+    "text": null,
+    "dark": false,
+    "costume": "tsar",
+    "abs": 3828
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p033": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "IN 14 YEARS, HIS DYNASTY WILL FALL",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 3960
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p034": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "monastery",
+    "closed": true,
+    "label": "1920s: SHUT DOWN",
+    "abs": 4032
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p035": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "monastery",
+    "empty": true,
+    "abs": 4168
+   },
+   {
+    "k": "X",
+    "scene": "forest",
+    "church": true,
+    "abs": 4203
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p036": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "finger",
+    "text": "NOBODY WOULD THINK TO LOOK",
+    "sub": null,
+    "expr": "grin",
+    "abs": 4320
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p037": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "1945",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 4414
+   },
+   {
+    "k": "T",
+    "text": "TWO ATOMIC BOMBS ON JAPAN",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 4457
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p038": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Joseph Stalin",
+    "role": "Soviet leader",
+    "text": null,
+    "dark": false,
+    "costume": "leader",
+    "abs": 4530
+   },
+   {
+    "k": "T",
+    "text": "AND FAST",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 4604
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p039": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Lavrentiy Beria",
+    "role": "head of the secret police",
+    "text": null,
+    "dark": false,
+    "costume": "beria",
+    "abs": 4621
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p040": {
+  "parts": [
+   {
+    "k": "L",
+    "title": "WANTED: A PLACE",
+    "items": [
+     "FAR FROM ANY BORDER",
+     "DEEP IN THE FOREST",
+     "BUILDINGS ALREADY STANDING"
+    ],
+    "dark": false,
+    "abs": 4730
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p041": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "monastery",
+    "empty": true,
+    "stamp": "FOUND",
+    "abs": 4884
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p042": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "lab",
+    "label": "A SECRET LABORATORY",
+    "abs": 4921
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p043": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "NO REAL NAME",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 5032
+   },
+   {
+    "k": "T",
+    "text": "DESIGN BUREAU 11",
+    "sub": "\"KB-11\"",
+    "dark": false,
+    "credit": null,
+    "abs": 5120
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M4": {
+  "clip": "M4"
+ },
+ "p045": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "fence",
+    "soldiers": true,
+    "abs": 5639
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p046": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "pass",
+    "text": "A PASS TO LEAVE",
+    "sub": null,
+    "dark": false,
+    "abs": 5732
+   },
+   {
+    "k": "X",
+    "scene": "fence",
+    "gate": true,
+    "label": "NO ENTRY WITHOUT PERMISSION",
+    "abs": 5810
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p047": {
+  "parts": [
+   {
+    "k": "F",
+    "text": "A JOKE NAME...",
+    "figs": [
+     {
+      "w": "scientist",
+      "pose": "point",
+      "expr": "grin"
+     },
+     {
+      "w": "scientist2",
+      "pose": "cheer",
+      "expr": "happy"
+     }
+    ],
+    "sub": null,
+    "dark": false,
+    "abs": 5916
+   },
+   {
+    "k": "T",
+    "text": "\"LOS ARZAMAS\"",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 6024
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p048": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "LOS ALAMOS",
+    "sub": "where America built its bomb",
+    "dark": false,
+    "credit": null,
+    "abs": 6057
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p049": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "chin",
+    "text": "LIFE INSIDE WAS STRANGE",
+    "sub": null,
+    "expr": "smile",
+    "abs": 6177
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p050": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "shop",
+    "abs": 6227
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p051": {
+  "parts": [
+   {
+    "k": "L",
+    "title": "INSIDE THE FENCE",
+    "items": [
+     "GOOD FLATS",
+     "GOOD SCHOOLS",
+     "GOOD PAY"
+    ],
+    "dark": false,
+    "abs": 6358
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p052": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "THE PRICE: SILENCE",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 6454
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p053": {
+  "parts": [
+   {
+    "k": "F",
+    "text": "YOU COULDN'T TELL YOUR RELATIVES...",
+    "figs": [
+     {
+      "w": "scientist",
+      "pose": "shrug",
+      "expr": "sad"
+     },
+     {
+      "w": "granny",
+      "pose": "point",
+      "expr": "shock"
+     }
+    ],
+    "sub": null,
+    "dark": false,
+    "abs": 6497
+   },
+   {
+    "k": "T",
+    "text": "...WHAT YOU DID",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 6582
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p054": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "postbox",
+    "abs": 6593
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p055": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "fence",
+    "crowd": true,
+    "label": "OFFICIALLY: NOT THERE",
+    "abs": 6749
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p056": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "worried",
+    "text": "THE PRESSURE WAS ENORMOUS",
+    "sub": null,
+    "expr": "smile",
+    "abs": 6879
+   },
+   {
+    "k": "F",
+    "text": "THE STORY GOES...",
+    "figs": [
+     {
+      "w": "scientist",
+      "pose": "idle",
+      "expr": "normal"
+     },
+     {
+      "w": "scientist2",
+      "pose": "hold",
+      "expr": "calm"
+     }
+    ],
+    "sub": "a second person, kept ready",
+    "dark": false,
+    "abs": 6951
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p057": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Yulii Khariton",
+    "role": "physicist, scientific director",
+    "text": null,
+    "dark": false,
+    "costume": "scientist",
+    "abs": 7127
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p058": {
+  "parts": [
+   {
+    "k": "N",
+    "value": 40,
+    "label": "years running the science",
+    "prefix": "MORE THAN",
+    "suffix": "+",
+    "dark": false,
+    "credit": null,
+    "abs": 7237
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p059": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "finger",
+    "text": "HELP FROM A PLACE NOBODY EXPECTED",
+    "sub": null,
+    "expr": "grin",
+    "abs": 7327
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p060": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "spy",
+    "text": "SPIES INSIDE THE AMERICAN BOMB PROJECT",
+    "sub": null,
+    "dark": false,
+    "abs": 7395
+   },
+   {
+    "k": "I",
+    "icon": "doc",
+    "text": "DIAGRAMS. NUMBERS.",
+    "sub": null,
+    "dark": false,
+    "abs": 7511
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p061": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "THE FIRST SOVIET BOMB",
+    "sub": "looks a lot like the American one",
+    "dark": false,
+    "credit": null,
+    "abs": 7588
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M5": {
+  "clip": "M5"
+ },
+ "p063": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "IT WORKS",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 7892
+   },
+   {
+    "k": "N",
+    "value": 22,
+    "label": "kilotons",
+    "prefix": "",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 7926
+   },
+   {
+    "k": "T",
+    "text": "ABOUT THE SAME AS NAGASAKI",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 7977
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p064": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "shh",
+    "text": "MOSCOW SAYS NOTHING",
+    "sub": null,
+    "dark": false,
+    "abs": 8068
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M6": {
+  "clip": "M6"
+ },
+ "p066": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "THAT'S HOW THE WORLD FINDS OUT",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 8313
+   },
+   {
+    "k": "I",
+    "icon": "plane",
+    "text": "NOT AN ANNOUNCEMENT. THE AIR.",
+    "sub": null,
+    "dark": false,
+    "abs": 8399
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p067": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "finger",
+    "text": "REMEMBER THAT",
+    "sub": null,
+    "expr": "proud",
+    "abs": 8468
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p068": {
+  "parts": [
+   {
+    "k": "N",
+    "value": 4,
+    "label": "years: America alone with the bomb",
+    "prefix": "",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 8528
+   },
+   {
+    "k": "T",
+    "text": "NOW THAT'S OVER",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 8607
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p069": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "atom",
+    "text": "A HYDROGEN BOMB",
+    "sub": "designed here too",
+    "dark": false,
+    "abs": 8634
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p070": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "THE BIGGEST EXPLOSION HUMANS HAVE EVER MADE",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 8754
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p071": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "THE TSAR BOMBA",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 8936
+   },
+   {
+    "k": "N",
+    "value": 100,
+    "label": "megatons, as designed",
+    "prefix": "",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 8996
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p072": {
+  "parts": [
+   {
+    "k": "N",
+    "value": 50,
+    "label": "megatons: cut in half",
+    "prefix": "",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 9045
+   },
+   {
+    "k": "I",
+    "icon": "plane",
+    "text": "THE PLANE MIGHT NOT HAVE ESCAPED",
+    "sub": null,
+    "dark": false,
+    "abs": 9081
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M7": {
+  "clip": "M7"
+ },
+ "p074": {
+  "parts": [
+   {
+    "k": "N",
+    "value": 1000,
+    "label": "kilometres away: its flash was seen",
+    "prefix": "",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 9424
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p075": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Andrei Sakharov",
+    "role": "physicist",
+    "text": null,
+    "dark": false,
+    "costume": "scientist",
+    "abs": 9503
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p076": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Andrei Sakharov",
+    "role": "turned against nuclear weapons",
+    "text": null,
+    "dark": false,
+    "costume": "scientist",
+    "abs": 9630
+   },
+   {
+    "k": "I",
+    "icon": "medal",
+    "text": "NOBEL PEACE PRIZE",
+    "sub": null,
+    "dark": false,
+    "abs": 9784
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p077": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "monastery",
+    "empty": true,
+    "label": "PRAYED FOR PEACE",
+    "abs": 9834
+   },
+   {
+    "k": "X",
+    "scene": "forest",
+    "church": true,
+    "label": "SAME FOREST",
+    "abs": 9943
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p078": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "fence",
+    "label": "ARZAMAS-16: ONE OF THE MOST SECRET PLACES ON EARTH",
+    "abs": 9977
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p079": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "THE SOVIET UNION COLLAPSES",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 10124
+   },
+   {
+    "k": "X",
+    "scene": "fence",
+    "gate": true,
+    "open": true,
+    "label": "THE DOORS OPEN A CRACK",
+    "abs": 10190
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M8": {
+  "clip": "M8"
+ },
+ "p081": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "ITS OLD NAME BACK",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 10538
+   },
+   {
+    "k": "T",
+    "text": "SAROV",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 10627
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p082": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "forest",
+    "river": true,
+    "church": true,
+    "label": "THE RIVER AND THE MONASTERY",
+    "abs": 10653
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p083": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "fence",
+    "soldiers": true,
+    "label": "THE FENCE STAYS",
+    "abs": 10758
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p084": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "DOZENS OF CLOSED TOWNS",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 10795
+   },
+   {
+    "k": "T",
+    "text": "SAROV: THE MOST FAMOUS",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 10876
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p085": {
+  "parts": [
+   {
+    "k": "N",
+    "value": 90000,
+    "label": "people live there today",
+    "prefix": "MORE THAN",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 10934
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p086": {
+  "parts": [
+   {
+    "k": "L",
+    "title": "FAMILIES. SCHOOLS. FOOTBALL PITCHES.",
+    "items": [
+     "INSIDE A FENCE"
+    ],
+    "dark": false,
+    "abs": 11044
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p087": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "TWICE, A SINGLE BAD DAY",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 11138
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p088": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "TWO WOULD END IN COFFINS",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 11276
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p089": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "17 JUNE 1997",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 11344
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p090": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Alexander Zakharov",
+    "role": "senior researcher",
+    "text": null,
+    "dark": true,
+    "costume": "scientist",
+    "abs": 11427
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p091": {
+  "parts": [
+   {
+    "k": "N",
+    "value": 20,
+    "label": "years on the job",
+    "prefix": "",
+    "suffix": "",
+    "dark": true,
+    "credit": null,
+    "abs": 11590
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p092": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "stack",
+    "label": "LAYER BY LAYER",
+    "abs": 11645
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p093": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "A MISTAKE IN THE SETUP",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 11863
+   },
+   {
+    "k": "T",
+    "text": "THE STACK GOES CRITICAL",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 11920
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p094": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "hospital",
+    "text": "THE BEST TREATMENT RUSSIA COULD GIVE",
+    "sub": null,
+    "dark": true,
+    "abs": 12039
+   },
+   {
+    "k": "T",
+    "text": "HE DIES THREE DAYS LATER",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 12111
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p095": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "ALL WORK STOPPED",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 12153
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p096": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "doc",
+    "text": "INVESTIGATORS: THE RULES WERE BROKEN",
+    "sub": null,
+    "dark": true,
+    "abs": 12216
+   },
+   {
+    "k": "T",
+    "text": "STEPS SKIPPED",
+    "sub": "he trusted his own experience",
+    "dark": true,
+    "credit": null,
+    "abs": 12309
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p097": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "finger",
+    "text": "THIS TIME, RUSSIA TELLS THE WORLD",
+    "sub": null,
+    "expr": "smile",
+    "abs": 12542
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p098": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "doc",
+    "text": "THE IAEA PUBLISHES A FULL REPORT",
+    "sub": null,
+    "dark": false,
+    "abs": 12609
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p099": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "ITS FIRST REPORT EVER",
+    "sub": "on an accident like this",
+    "dark": false,
+    "credit": "SOURCE: IAEA, 2001",
+    "abs": 12741
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_S9": {
+  "clip": "S9"
+ },
+ "p101": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "finger",
+    "text": "SECRECY ISN'T AUTOMATIC",
+    "sub": null,
+    "expr": "smile",
+    "abs": 12959
+   },
+   {
+    "k": "H",
+    "arm": "point",
+    "text": "IT'S A CHOICE",
+    "sub": null,
+    "expr": "smile",
+    "abs": 13018
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p102": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "present",
+    "text": "THAT CHOICE MATTERS",
+    "sub": null,
+    "expr": "smile",
+    "abs": 13037
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p103": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "NOT THE ONLY CITY LIKE THIS",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 13126
+   },
+   {
+    "k": "N",
+    "value": 10,
+    "label": "secret nuclear towns",
+    "prefix": "ABOUT",
+    "suffix": "",
+    "dark": false,
+    "credit": null,
+    "abs": 13209
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M9": {
+  "clip": "M9"
+ },
+ "v_M10": {
+  "clip": "M10"
+ },
+ "v_M11": {
+  "clip": "M11"
+ },
+ "p107": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "sensor",
+    "text": "RUSSIA'S OWN WEATHER SERVICE",
+    "sub": null,
+    "dark": false,
+    "abs": 14108
+   },
+   {
+    "k": "N",
+    "value": 986,
+    "label": "times the usual level",
+    "prefix": "",
+    "suffix": "×",
+    "dark": false,
+    "credit": "SOURCE: ROSHYDROMET, NOV 2017",
+    "abs": 14274
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p108": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "chin",
+    "text": "HOW THE WORLD KEPT FINDING OUT",
+    "sub": null,
+    "expr": "smile",
+    "abs": 14364
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p109": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "shoe",
+    "text": "A SHOE IN SWEDEN",
+    "sub": null,
+    "dark": false,
+    "abs": 14428
+   },
+   {
+    "k": "I",
+    "icon": "sensor",
+    "text": "SENSORS ACROSS EUROPE",
+    "sub": null,
+    "dark": false,
+    "abs": 14464
+   },
+   {
+    "k": "I",
+    "icon": "plane",
+    "text": "A WEATHER PLANE, 1949",
+    "sub": null,
+    "dark": false,
+    "abs": 14513
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p110": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "NOT FROM AN ANNOUNCEMENT",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 14605
+   },
+   {
+    "k": "T",
+    "text": "FROM THE AIR",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 14611
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p111": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "DIFFERENT YEARS. DIFFERENT CITIES.",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 14657
+   },
+   {
+    "k": "T",
+    "text": "THE SAME FIRST MOVE",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 14725
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p112": {
+  "parts": [
+   {
+    "k": "L",
+    "title": "THE PLAYBOOK",
+    "items": [
+     "1. SAY NOTHING",
+     "2. SAY A LITTLE",
+     "3. SOMETIMES, SAY MORE"
+    ],
+    "dark": false,
+    "abs": 14779
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M12": {
+  "clip": "M12"
+ },
+ "v_S11": {
+  "clip": "S11"
+ },
+ "p115": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "ROSATOM: FIVE OF ITS WORKERS ARE DEAD TOO",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 15609
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p116": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "rocket",
+    "text": "\"A NUCLEAR ISOTOPE POWER SOURCE\"",
+    "sub": "for a rocket",
+    "dark": false,
+    "abs": 15753
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p117": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "rocket",
+    "text": "A NUCLEAR-POWERED CRUISE MISSILE?",
+    "sub": "what Western experts believe",
+    "dark": false,
+    "abs": 15891
+   },
+   {
+    "k": "T",
+    "text": "RUSSIA: BUREVESTNIK",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 15999
+   },
+   {
+    "k": "T",
+    "text": "NATO: SKYFALL",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 16045
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_S12": {
+  "clip": "S12"
+ },
+ "p119": {
+  "parts": [
+   {
+    "k": "P",
+    "name": "Vladimir Putin",
+    "role": "Russian president",
+    "text": null,
+    "dark": false,
+    "costume": "leader",
+    "abs": 16312
+   },
+   {
+    "k": "T",
+    "text": "\"AN UNPARALLELED WEAPON\"",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 16384
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p120": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "hospital",
+    "text": "HOSPITAL IN ARKHANGELSK",
+    "sub": null,
+    "dark": false,
+    "abs": 16440
+   },
+   {
+    "k": "T",
+    "text": "DOCTORS WERE NOT TOLD",
+    "sub": "they found out later",
+    "dark": false,
+    "credit": null,
+    "abs": 16581
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_S13": {
+  "clip": "S13"
+ },
+ "p122": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "shrug",
+    "text": "EVERY DAY, THE STORY CHANGED",
+    "sub": null,
+    "expr": "smile",
+    "abs": 16871
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "v_S14": {
+  "clip": "S14"
+ },
+ "p124": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "THE CENTRE'S DIRECTOR",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 17114
+   },
+   {
+    "k": "T",
+    "text": "\"TRYING TO REGAIN CONTROL\"",
+    "sub": null,
+    "dark": true,
+    "credit": "SOURCE: WASHINGTON TIMES, 12 AUG 2019",
+    "abs": 17198
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p125": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "RUSSIA'S LARGEST RESEARCH INSTITUTE",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 17245
+   },
+   {
+    "k": "I",
+    "icon": "atom",
+    "text": "IT STILL DESIGNS NUCLEAR WEAPONS",
+    "sub": null,
+    "dark": false,
+    "abs": 17371
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_S16a": {
+  "clip": "S16a"
+ },
+ "v_S16b": {
+  "clip": "S16b"
+ },
+ "p128": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "present",
+    "text": "BACK TO THURSDAY NIGHT",
+    "sub": null,
+    "expr": "smile",
+    "abs": 17932
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p129": {
+  "parts": [
+   {
+    "k": "L",
+    "title": "WHAT WE KNOW",
+    "items": [
+     "FIVE WORKERS DEAD",
+     "A FIRE AT A \"NON-NUCLEAR\" SITE"
+    ],
+    "dark": false,
+    "abs": 17999
+   },
+   {
+    "k": "L",
+    "title": "WHAT WE KNOW",
+    "items": [
+     "RADIATION NORMAL, RUSSIA SAYS",
+     "A PROPELLANT CHARGE, MEDIA REPORT"
+    ],
+    "dark": false,
+    "abs": 18121
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p130": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "shrug",
+    "text": "WHAT DON'T WE KNOW?",
+    "sub": null,
+    "expr": "smile",
+    "abs": 18283
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p131": {
+  "parts": [
+   {
+    "k": "L",
+    "title": "WHAT WE DON'T KNOW",
+    "items": [
+     "WHO THEY WERE",
+     "WHAT THEY WERE BUILDING",
+     "WHETHER ANYTHING ELSE WAS DAMAGED"
+    ],
+    "dark": false,
+    "abs": 18310
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p132": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "ANY LINK TO THE DRONE STRIKES?",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 18427
+   },
+   {
+    "k": "T",
+    "text": "NOBODY HAS SHOWN ONE",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 18570
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p133": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "factory",
+    "text": "AN INDUSTRIAL ACCIDENT?",
+    "sub": null,
+    "dark": false,
+    "abs": 18610
+   },
+   {
+    "k": "T",
+    "text": "OR MORE TO IT?",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 18756
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p134": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "present",
+    "text": "WE DON'T KNOW YET",
+    "sub": null,
+    "expr": "smile",
+    "abs": 18794
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p135": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "finger",
+    "text": "WHAT TO WATCH FOR",
+    "sub": null,
+    "expr": "smile",
+    "abs": 18886
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p136": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "doc",
+    "text": "1. AN OFFICIAL CAUSE",
+    "sub": null,
+    "dark": false,
+    "abs": 18973
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p137": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "2. THE NAMES OF THE FIVE",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 19086
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p138": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "sensor",
+    "text": "3. INDEPENDENT RADIATION MONITORS",
+    "sub": null,
+    "dark": false,
+    "abs": 19196
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p139": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "IF THE STORY HOLDS:",
+    "sub": "a deadly fire at a weapons plant",
+    "dark": false,
+    "credit": null,
+    "abs": 19346
+   },
+   {
+    "k": "T",
+    "text": "NOT A NUCLEAR ACCIDENT",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 19439
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p140": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "shrug",
+    "text": "WE'VE SEEN THIS CITY'S STORIES CHANGE",
+    "sub": null,
+    "expr": "worried",
+    "abs": 19505
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p141": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "chin",
+    "text": "WHY DOES SAROV GO SILENT?",
+    "sub": null,
+    "expr": "smile",
+    "abs": 19628
+   },
+   {
+    "k": "H",
+    "arm": "point",
+    "text": "BECAUSE IT WAS BUILT TO",
+    "sub": null,
+    "expr": "smile",
+    "abs": 19726
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p142": {
+  "parts": [
+   {
+    "k": "X",
+    "scene": "forest",
+    "church": true,
+    "label": "A MONASTERY IN A FOREST",
+    "abs": 19750
+   },
+   {
+    "k": "X",
+    "scene": "lab",
+    "label": "A BOMB LAB IN THE MONASTERY",
+    "abs": 19828
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p143": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "A TOWN ERASED FROM THE MAP",
+    "sub": null,
+    "dark": false,
+    "credit": null,
+    "abs": 19887
+   },
+   {
+    "k": "X",
+    "scene": "fence",
+    "label": "A FENCE AROUND THE TREES",
+    "abs": 19944
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "p144": {
+  "parts": [
+   {
+    "k": "H",
+    "arm": "chin",
+    "text": "SILENCE ISN'T ALWAYS A COVER-UP",
+    "sub": null,
+    "expr": "smile",
+    "abs": 19995
+   },
+   {
+    "k": "H",
+    "arm": "present",
+    "text": "WHAT THE CITY WAS BUILT TO DO",
+    "sub": null,
+    "expr": "smile",
+    "abs": 20135
+   }
+  ],
+  "host": true,
+  "quiet": false
+ },
+ "p145": {
+  "parts": [
+   {
+    "k": "T",
+    "text": "FIVE MORE FAMILIES ARE GRIEVING",
+    "sub": null,
+    "dark": true,
+    "credit": null,
+    "abs": 20209
+   }
+  ],
+  "host": false,
+  "quiet": true
+ },
+ "p146": {
+  "parts": [
+   {
+    "k": "I",
+    "icon": "doc",
+    "text": "A SHORT STATEMENT",
+    "sub": null,
+    "dark": false,
+    "abs": 20297
+   },
+   {
+    "k": "X",
+    "scene": "fence",
+    "label": "AND A FENCE",
+    "abs": 20450
+   }
+  ],
+  "host": false,
+  "quiet": false
+ },
+ "v_M14": {
+  "clip": "M14"
+ }
+}

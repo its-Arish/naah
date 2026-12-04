@@ -1,0 +1,1728 @@
+{
+ "title": "Sarov",
+ "sections": [
+  {
+   "title": "Sarov",
+   "card": false,
+   "beats": [
+    {
+     "id": "b001",
+     "shot": "v_M1",
+     "type": "INSERT",
+     "text": "On the map on your phone, there's a city that,",
+     "date": null
+    },
+    {
+     "id": "b002",
+     "shot": "v_M1",
+     "type": "INSERT",
+     "text": "for almost fifty years, wasn't on any public map.",
+     "date": null
+    },
+    {
+     "id": "b003",
+     "shot": "v_M1",
+     "type": "INSERT",
+     "text": "On Thursday night, the third of December, something went wrong inside it.",
+     "date": null
+    },
+    {
+     "id": "b004",
+     "shot": "p002",
+     "type": "INSERT",
+     "text": "Five people are dead.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "b005",
+     "shot": "p003",
+     "type": "INSERT",
+     "text": "Russia says it was a fire. Nothing nuclear.",
+     "date": null
+    },
+    {
+     "id": "b006",
+     "shot": "p004",
+     "type": "INSERT",
+     "text": "But this is the city where Russia builds its nuclear weapons.",
+     "date": null
+    },
+    {
+     "id": "b007",
+     "shot": "p005",
+     "type": "INSERT",
+     "text": "And it has buried five of its own before.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "b008",
+     "shot": "v_M1_006",
+     "type": "INSERT",
+     "text": "This is Sarov.",
+     "date": null
+    },
+    {
+     "id": "b009",
+     "shot": "v_S1",
+     "type": "INSERT",
+     "text": "By Friday morning, it's on news sites around the world.",
+     "date": null
+    },
+    {
+     "id": "b010",
+     "shot": "p008",
+     "type": "HOST",
+     "text": "Here's what we actually know.",
+     "date": null
+    },
+    {
+     "id": "b011",
+     "shot": "p009",
+     "type": "INSERT",
+     "text": "Thursday evening.",
+     "date": 2026
+    },
+    {
+     "id": "b012",
+     "shot": "v_M2",
+     "type": "INSERT",
+     "text": "Scheduled work at one of the production sites of Russia's Federal Nuclear Centre.",
+     "date": 2026
+    },
+    {
+     "id": "b013",
+     "shot": "v_S2",
+     "type": "INSERT",
+     "text": "The centre's first statement says something happened... with, quote, serious consequences. Nothing else.",
+     "date": 2026
+    },
+    {
+     "id": "b014",
+     "shot": "p012",
+     "type": "HOST",
+     "text": "Then an update.",
+     "date": 2026
+    },
+    {
+     "id": "b015",
+     "shot": "v_S3",
+     "type": "INSERT",
+     "text": "The site was industrial. Non-nuclear. No threat to anywhere holding nuclear material.",
+     "date": 2026
+    },
+    {
+     "id": "b016",
+     "shot": "p014",
+     "type": "INSERT",
+     "text": "On Friday, the emergencies ministry gives the number.",
+     "date": 2026,
+     "quiet": true
+    },
+    {
+     "id": "b017",
+     "shot": "v_S4",
+     "type": "INSERT",
+     "text": "Five employees. Killed. There was a fire. It was put out quickly.",
+     "date": 2026,
+     "quiet": true
+    },
+    {
+     "id": "b018",
+     "shot": "v_S5",
+     "type": "INSERT",
+     "text": "Radiation, they say, is normal.",
+     "date": 2026
+    },
+    {
+     "id": "b019",
+     "shot": "v_S6",
+     "type": "INSERT",
+     "text": "Russian media report the centre blamed a propellant,",
+     "date": 2026
+    },
+    {
+     "id": "b020",
+     "shot": "v_S6",
+     "type": "INSERT",
+     "text": "an explosive charge, that went off on its own.",
+     "date": 2026
+    },
+    {
+     "id": "b021",
+     "shot": "v_S6",
+     "type": "INSERT",
+     "text": "The official cause is still under investigation.",
+     "date": 2026
+    },
+    {
+     "id": "b022",
+     "shot": "p018",
+     "type": "HOST",
+     "text": "Now, the question everyone online is asking.",
+     "date": 2026
+    },
+    {
+     "id": "b023",
+     "shot": "v_M3",
+     "type": "INSERT",
+     "text": "That same night, Ukrainian drones hit industrial targets in the very same region,",
+     "date": 2026
+    },
+    {
+     "id": "b024",
+     "shot": "v_M3",
+     "type": "INSERT",
+     "text": "including a plant that makes explosives.",
+     "date": 2026
+    },
+    {
+     "id": "b025",
+     "shot": "v_M3",
+     "type": "INSERT",
+     "text": "Ukraine's president listed the targets. Sarov was not on the list.",
+     "date": 2026
+    },
+    {
+     "id": "b026",
+     "shot": "v_S7",
+     "type": "INSERT",
+     "text": "Russian officials have not linked the deaths to the drones.",
+     "date": 2026
+    },
+    {
+     "id": "b027",
+     "shot": "v_S7",
+     "type": "INSERT",
+     "text": "Right now, there is no evidence the two are connected.",
+     "date": 2026
+    },
+    {
+     "id": "b028",
+     "shot": "p021",
+     "type": "HOST",
+     "text": "There's no full explanation either. With this city, that's normal.",
+     "date": 2026
+    },
+    {
+     "id": "b029",
+     "shot": "p022",
+     "type": "INSERT",
+     "text": "Because to understand why Sarov goes silent every time something goes wrong,",
+     "date": 2026
+    },
+    {
+     "id": "b030",
+     "shot": "p022",
+     "type": "INSERT",
+     "text": "you have to see why anyone built a",
+     "date": 2026
+    },
+    {
+     "id": "b031",
+     "shot": "p022",
+     "type": "INSERT",
+     "text": "city in this forest in the first place.",
+     "date": 2026
+    },
+    {
+     "id": "b032",
+     "shot": "p023",
+     "type": "INSERT",
+     "text": "Sixteen sixty-four.",
+     "date": 1664
+    },
+    {
+     "id": "b033",
+     "shot": "p024",
+     "type": "INSERT",
+     "text": "A monk named Theodosius climbs a hill",
+     "date": 1664
+    },
+    {
+     "id": "b034",
+     "shot": "p024",
+     "type": "INSERT",
+     "text": "beside a little river called the Sarov...",
+     "date": 1664
+    },
+    {
+     "id": "b035",
+     "shot": "p024",
+     "type": "INSERT",
+     "text": "and decides to stay.",
+     "date": 1664
+    },
+    {
+     "id": "b036",
+     "shot": "p025",
+     "type": "INSERT",
+     "text": "A monastery grows around him.",
+     "date": 1664
+    },
+    {
+     "id": "b037",
+     "shot": "p026",
+     "type": "INSERT",
+     "text": "Then, in seventeen seventy-eight,",
+     "date": 1778
+    },
+    {
+     "id": "b038",
+     "shot": "p026",
+     "type": "INSERT",
+     "text": "a young man named Prokhor walks in through the gate.",
+     "date": 1778
+    },
+    {
+     "id": "b039",
+     "shot": "p027",
+     "type": "INSERT",
+     "text": "History will know him as Saint Seraphim of Sarov.",
+     "date": 1778
+    },
+    {
+     "id": "b040",
+     "shot": "p028",
+     "type": "INSERT",
+     "text": "A hermit who lived alone in the woods,",
+     "date": 1778
+    },
+    {
+     "id": "b041",
+     "shot": "p028",
+     "type": "INSERT",
+     "text": "prayed on a rock for a thousand nights,",
+     "date": 1778
+    },
+    {
+     "id": "b042",
+     "shot": "p028",
+     "type": "INSERT",
+     "text": "and, the story goes, fed a wild bear from his own hand.",
+     "date": 1778
+    },
+    {
+     "id": "b043",
+     "shot": "p029",
+     "type": "INSERT",
+     "text": "He became one of the most loved saints in all of Russia.",
+     "date": 1778
+    },
+    {
+     "id": "b044",
+     "shot": "p030",
+     "type": "INSERT",
+     "text": "By nineteen oh three, pilgrims are pouring in from across the empire.",
+     "date": 1903
+    },
+    {
+     "id": "b045",
+     "shot": "p031",
+     "type": "INSERT",
+     "text": "Nine churches. About three hundred and twenty monks.",
+     "date": 1903
+    },
+    {
+     "id": "b046",
+     "shot": "p032",
+     "type": "INSERT",
+     "text": "Even the Tsar himself, Nicholas the Second,",
+     "date": 1903
+    },
+    {
+     "id": "b047",
+     "shot": "p032",
+     "type": "INSERT",
+     "text": "comes to pray here with his family.",
+     "date": 1903
+    },
+    {
+     "id": "b048",
+     "shot": "p033",
+     "type": "INSERT",
+     "text": "In fourteen years, his dynasty will fall.",
+     "date": 1903
+    },
+    {
+     "id": "b049",
+     "shot": "p034",
+     "type": "INSERT",
+     "text": "And in the nineteen twenties, the new Bolshevik government shuts the monastery down.",
+     "date": null
+    },
+    {
+     "id": "b050",
+     "shot": "p035",
+     "type": "INSERT",
+     "text": "The monks are gone.",
+     "date": null
+    },
+    {
+     "id": "b051",
+     "shot": "p035",
+     "type": "INSERT",
+     "text": "What's left is a cluster of empty churches, deep in a forest.",
+     "date": null
+    },
+    {
+     "id": "b052",
+     "shot": "p036",
+     "type": "HOST",
+     "text": "Exactly the kind of place nobody would ever think to look.",
+     "date": null
+    },
+    {
+     "id": "b053",
+     "shot": "p037",
+     "type": "INSERT",
+     "text": "Nineteen forty-five. America drops two atomic bombs on Japan.",
+     "date": 1945,
+     "quiet": true
+    },
+    {
+     "id": "b054",
+     "shot": "p038",
+     "type": "INSERT",
+     "text": "Stalin wants his own. And he wants it fast.",
+     "date": 1945
+    },
+    {
+     "id": "b055",
+     "shot": "p039",
+     "type": "INSERT",
+     "text": "The man he puts in charge is Lavrentiy Beria,",
+     "date": 1945
+    },
+    {
+     "id": "b056",
+     "shot": "p039",
+     "type": "INSERT",
+     "text": "the head of his secret police.",
+     "date": 1945
+    },
+    {
+     "id": "b057",
+     "shot": "p040",
+     "type": "INSERT",
+     "text": "Beria's people need a place far from any border.",
+     "date": 1945
+    },
+    {
+     "id": "b058",
+     "shot": "p040",
+     "type": "INSERT",
+     "text": "Deep in the forest. With buildings already standing.",
+     "date": 1945
+    },
+    {
+     "id": "b059",
+     "shot": "p041",
+     "type": "INSERT",
+     "text": "They find the old monastery town.",
+     "date": 1945
+    },
+    {
+     "id": "b060",
+     "shot": "p042",
+     "type": "INSERT",
+     "text": "Nineteen forty-six. A secret laboratory opens here.",
+     "date": 1946
+    },
+    {
+     "id": "b061",
+     "shot": "p043",
+     "type": "INSERT",
+     "text": "It doesn't even get a real name. Just a code. Design Bureau Eleven.",
+     "date": 1946
+    },
+    {
+     "id": "b062",
+     "shot": "v_M4",
+     "type": "INSERT",
+     "text": "And the town... disappears. It's wiped off every public map.",
+     "date": 1946
+    },
+    {
+     "id": "b063",
+     "shot": "v_M4",
+     "type": "INSERT",
+     "text": "Its name vanishes from the lists of Soviet towns.",
+     "date": 1946
+    },
+    {
+     "id": "b064",
+     "shot": "v_M4",
+     "type": "INSERT",
+     "text": "Instead, it gets code names.",
+     "date": 1946
+    },
+    {
+     "id": "b065",
+     "shot": "v_M4",
+     "type": "INSERT",
+     "text": "One of the early ones had a number that gave",
+     "date": 1946
+    },
+    {
+     "id": "b066",
+     "shot": "v_M4",
+     "type": "INSERT",
+     "text": "away how far it was from the nearest town, Arzamas.",
+     "date": 1946
+    },
+    {
+     "id": "b067",
+     "shot": "v_M4",
+     "type": "INSERT",
+     "text": "So they changed the number. Arzamas-Sixteen.",
+     "date": 1946
+    },
+    {
+     "id": "b068",
+     "shot": "p045",
+     "type": "INSERT",
+     "text": "A fence goes up around the forest, patrolled by soldiers.",
+     "date": 1946
+    },
+    {
+     "id": "b069",
+     "shot": "p046",
+     "type": "INSERT",
+     "text": "The people inside need a pass to leave.",
+     "date": 1946
+    },
+    {
+     "id": "b070",
+     "shot": "p046",
+     "type": "INSERT",
+     "text": "Outsiders, even other Russians, can't come in without permission.",
+     "date": 1946
+    },
+    {
+     "id": "b071",
+     "shot": "p047",
+     "type": "INSERT",
+     "text": "The scientists inside even had a joke",
+     "date": 1946
+    },
+    {
+     "id": "b072",
+     "shot": "p047",
+     "type": "INSERT",
+     "text": "name for their secret town. Los Arzamas.",
+     "date": 1946,
+     "gag": true
+    },
+    {
+     "id": "b073",
+     "shot": "p048",
+     "type": "INSERT",
+     "text": "Their answer to Los Alamos, the place where America built its bomb.",
+     "date": 1946
+    },
+    {
+     "id": "b074",
+     "shot": "p049",
+     "type": "HOST",
+     "text": "Life inside was strange.",
+     "date": 1946
+    },
+    {
+     "id": "b075",
+     "shot": "p050",
+     "type": "INSERT",
+     "text": "Shops in the secret towns were often",
+     "date": 1946
+    },
+    {
+     "id": "b076",
+     "shot": "p050",
+     "type": "INSERT",
+     "text": "better stocked than anywhere else in the country.",
+     "date": 1946
+    },
+    {
+     "id": "b077",
+     "shot": "p051",
+     "type": "INSERT",
+     "text": "Good flats. Good schools. Good pay.",
+     "date": 1946
+    },
+    {
+     "id": "b078",
+     "shot": "p052",
+     "type": "INSERT",
+     "text": "The price was silence.",
+     "date": 1946
+    },
+    {
+     "id": "b079",
+     "shot": "p053",
+     "type": "INSERT",
+     "text": "You couldn't tell your relatives where you lived.",
+     "date": 1946
+    },
+    {
+     "id": "b080",
+     "shot": "p053",
+     "type": "INSERT",
+     "text": "You couldn't tell them what you did.",
+     "date": 1946
+    },
+    {
+     "id": "b081",
+     "shot": "p054",
+     "type": "INSERT",
+     "text": "If they wrote to you,",
+     "date": 1946
+    },
+    {
+     "id": "b082",
+     "shot": "p054",
+     "type": "INSERT",
+     "text": "the letters went to a post box with a code on it,",
+     "date": 1946
+    },
+    {
+     "id": "b083",
+     "shot": "p054",
+     "type": "INSERT",
+     "text": "not a town.",
+     "date": 1946
+    },
+    {
+     "id": "b084",
+     "shot": "p055",
+     "type": "INSERT",
+     "text": "A whole city of people, living in a place that officially wasn't there.",
+     "date": 1946
+    },
+    {
+     "id": "b085",
+     "shot": "p056",
+     "type": "INSERT",
+     "text": "The pressure was enormous.",
+     "date": 1946
+    },
+    {
+     "id": "b086",
+     "shot": "p056",
+     "type": "INSERT",
+     "text": "The story goes that for every top scientist,",
+     "date": 1946
+    },
+    {
+     "id": "b087",
+     "shot": "p056",
+     "type": "INSERT",
+     "text": "Beria quietly kept a second person ready...",
+     "date": 1946
+    },
+    {
+     "id": "b088",
+     "shot": "p056",
+     "type": "INSERT",
+     "text": "to replace them, if the bomb failed.",
+     "date": 1946
+    },
+    {
+     "id": "b089",
+     "shot": "p057",
+     "type": "INSERT",
+     "text": "Leading the science is a quiet physicist named Yulii Khariton.",
+     "date": 1946
+    },
+    {
+     "id": "b090",
+     "shot": "p058",
+     "type": "INSERT",
+     "text": "He will run the science here for more than forty years.",
+     "date": 1946
+    },
+    {
+     "id": "b091",
+     "shot": "p059",
+     "type": "HOST",
+     "text": "He has help from a place nobody expected.",
+     "date": 1946
+    },
+    {
+     "id": "b092",
+     "shot": "p060",
+     "type": "INSERT",
+     "text": "Soviet spies inside the American bomb project have sent home secrets. Diagrams. Numbers.",
+     "date": 1946
+    },
+    {
+     "id": "b093",
+     "shot": "p061",
+     "type": "INSERT",
+     "text": "So the first Soviet bomb looks a lot like the American one.",
+     "date": 1946
+    },
+    {
+     "id": "b094",
+     "shot": "v_M5",
+     "type": "INSERT",
+     "text": "August the twenty-ninth, nineteen forty-nine.",
+     "date": 1949
+    },
+    {
+     "id": "b095",
+     "shot": "v_M5",
+     "type": "INSERT",
+     "text": "The bomb built here is carried thousands of kilometres away,",
+     "date": 1949
+    },
+    {
+     "id": "b096",
+     "shot": "v_M5",
+     "type": "INSERT",
+     "text": "to the empty steppe of Kazakhstan.",
+     "date": 1949
+    },
+    {
+     "id": "b097",
+     "shot": "p063",
+     "type": "INSERT",
+     "text": "It works. Twenty-two kilotons. About the same as the bomb that hit Nagasaki.",
+     "date": 1949
+    },
+    {
+     "id": "b098",
+     "shot": "p064",
+     "type": "INSERT",
+     "text": "Moscow says nothing.",
+     "date": 1949
+    },
+    {
+     "id": "b099",
+     "shot": "v_M6",
+     "type": "INSERT",
+     "text": "A few days later,",
+     "date": 1949
+    },
+    {
+     "id": "b100",
+     "shot": "v_M6",
+     "type": "INSERT",
+     "text": "an American weather plane flying over the Pacific",
+     "date": 1949
+    },
+    {
+     "id": "b101",
+     "shot": "v_M6",
+     "type": "INSERT",
+     "text": "catches something in its air filters. Radioactive dust.",
+     "date": 1949
+    },
+    {
+     "id": "b102",
+     "shot": "p066",
+     "type": "INSERT",
+     "text": "That's how the world finds out the Soviet Union has the bomb.",
+     "date": 1949
+    },
+    {
+     "id": "b103",
+     "shot": "p066",
+     "type": "INSERT",
+     "text": "Not from an announcement. From the air.",
+     "date": 1949
+    },
+    {
+     "id": "b104",
+     "shot": "p067",
+     "type": "HOST",
+     "text": "Remember that. It's going to happen again.",
+     "date": 1949
+    },
+    {
+     "id": "b105",
+     "shot": "p068",
+     "type": "INSERT",
+     "text": "America was the only country with the bomb for four years.",
+     "date": 1949
+    },
+    {
+     "id": "b106",
+     "shot": "p068",
+     "type": "INSERT",
+     "text": "Now that's over.",
+     "date": 1949
+    },
+    {
+     "id": "b107",
+     "shot": "p069",
+     "type": "INSERT",
+     "text": "Four years later, a hydrogen bomb. Designed here too.",
+     "date": 1953
+    },
+    {
+     "id": "b108",
+     "shot": "p070",
+     "type": "INSERT",
+     "text": "Nineteen sixty-one. This hidden town designs the biggest explosion humans have ever made.",
+     "date": 1961
+    },
+    {
+     "id": "b109",
+     "shot": "p071",
+     "type": "INSERT",
+     "text": "The Tsar Bomba. It was designed to be a hundred megatons.",
+     "date": 1961
+    },
+    {
+     "id": "b110",
+     "shot": "p072",
+     "type": "INSERT",
+     "text": "They cut it in half,",
+     "date": 1961
+    },
+    {
+     "id": "b111",
+     "shot": "p072",
+     "type": "INSERT",
+     "text": "partly because the plane that dropped it might not have escaped.",
+     "date": 1961
+    },
+    {
+     "id": "b112",
+     "shot": "v_M7",
+     "type": "INSERT",
+     "text": "October the thirtieth. Over an Arctic island called Novaya Zemlya.",
+     "date": 1961
+    },
+    {
+     "id": "b113",
+     "shot": "v_M7",
+     "type": "INSERT",
+     "text": "Fifty megatons. More than three thousand times the bomb that hit Hiroshima.",
+     "date": 1961
+    },
+    {
+     "id": "b114",
+     "shot": "p074",
+     "type": "INSERT",
+     "text": "Its flash was seen a thousand kilometres away.",
+     "date": 1961
+    },
+    {
+     "id": "b115",
+     "shot": "p075",
+     "type": "INSERT",
+     "text": "One of the young physicists who helped",
+     "date": 1961
+    },
+    {
+     "id": "b116",
+     "shot": "p075",
+     "type": "INSERT",
+     "text": "design it was a man named Andrei Sakharov.",
+     "date": 1961
+    },
+    {
+     "id": "b117",
+     "shot": "p076",
+     "type": "INSERT",
+     "text": "Years later, he turned against nuclear weapons,",
+     "date": 1961
+    },
+    {
+     "id": "b118",
+     "shot": "p076",
+     "type": "INSERT",
+     "text": "spoke out against his own government, and won the Nobel Peace Prize.",
+     "date": 1961
+    },
+    {
+     "id": "b119",
+     "shot": "p077",
+     "type": "INSERT",
+     "text": "From a monastery that prayed for peace,",
+     "date": 1961
+    },
+    {
+     "id": "b120",
+     "shot": "p077",
+     "type": "INSERT",
+     "text": "to the biggest bomb in history. Same forest.",
+     "date": 1961
+    },
+    {
+     "id": "b121",
+     "shot": "p078",
+     "type": "INSERT",
+     "text": "For the rest of the Cold War,",
+     "date": null
+    },
+    {
+     "id": "b122",
+     "shot": "p078",
+     "type": "INSERT",
+     "text": "Arzamas-Sixteen is one of the most secret places on Earth.",
+     "date": null
+    },
+    {
+     "id": "b123",
+     "shot": "p079",
+     "type": "INSERT",
+     "text": "Then the Soviet Union collapses.",
+     "date": null
+    },
+    {
+     "id": "b124",
+     "shot": "p079",
+     "type": "INSERT",
+     "text": "For a few years, the doors open a crack.",
+     "date": null
+    },
+    {
+     "id": "b125",
+     "shot": "v_M8",
+     "type": "INSERT",
+     "text": "From nineteen ninety-two, scientists from Los Alamos and Arzamas-Sixteen,",
+     "date": 1992
+    },
+    {
+     "id": "b126",
+     "shot": "v_M8",
+     "type": "INSERT",
+     "text": "who had spent forty years designing bombs against each other,",
+     "date": 1992
+    },
+    {
+     "id": "b127",
+     "shot": "v_M8",
+     "type": "INSERT",
+     "text": "start visiting each other's labs.",
+     "date": 1992
+    },
+    {
+     "id": "b128",
+     "shot": "p081",
+     "type": "INSERT",
+     "text": "Nineteen ninety-five. The town gets its old name back. Sarov.",
+     "date": 1995
+    },
+    {
+     "id": "b129",
+     "shot": "p082",
+     "type": "INSERT",
+     "text": "Named after the river, and the monastery the bombs replaced.",
+     "date": 1995
+    },
+    {
+     "id": "b130",
+     "shot": "p083",
+     "type": "INSERT",
+     "text": "But the fence stays.",
+     "date": 1995
+    },
+    {
+     "id": "b131",
+     "shot": "p084",
+     "type": "INSERT",
+     "text": "Russia still has dozens of these closed towns. Sarov is the most famous.",
+     "date": null
+    },
+    {
+     "id": "b132",
+     "shot": "p085",
+     "type": "INSERT",
+     "text": "And it's not empty. More than ninety thousand people live there today.",
+     "date": null
+    },
+    {
+     "id": "b133",
+     "shot": "p086",
+     "type": "INSERT",
+     "text": "Families. Schools. Football pitches. Inside a fence.",
+     "date": null
+    },
+    {
+     "id": "b134",
+     "shot": "p087",
+     "type": "INSERT",
+     "text": "And twice in the years ahead,",
+     "date": null
+    },
+    {
+     "id": "b135",
+     "shot": "p087",
+     "type": "INSERT",
+     "text": "this town's secrets will be tested by a single bad day.",
+     "date": null
+    },
+    {
+     "id": "b136",
+     "shot": "p088",
+     "type": "INSERT",
+     "text": "Two of those days would end in coffins.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "b137",
+     "shot": "p089",
+     "type": "INSERT",
+     "text": "June the seventeenth, nineteen ninety-seven.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b138",
+     "shot": "p090",
+     "type": "INSERT",
+     "text": "In an underground lab,",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b139",
+     "shot": "p090",
+     "type": "INSERT",
+     "text": "a senior researcher named Alexander Zakharov is running an experiment.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b140",
+     "shot": "p091",
+     "type": "INSERT",
+     "text": "He has twenty years on the job.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b141",
+     "shot": "p092",
+     "type": "INSERT",
+     "text": "He's stacking pieces of highly enriched uranium, carefully, layer by layer,",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b142",
+     "shot": "p092",
+     "type": "INSERT",
+     "text": "to measure how close it comes to a chain reaction.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b143",
+     "shot": "p093",
+     "type": "INSERT",
+     "text": "He makes a mistake in the setup.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b144",
+     "shot": "p093",
+     "type": "INSERT",
+     "text": "The stack goes critical. A burst of radiation fills the room.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b145",
+     "shot": "p094",
+     "type": "INSERT",
+     "text": "He gets the best treatment Russia can give him.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b146",
+     "shot": "p094",
+     "type": "INSERT",
+     "text": "He dies three days later.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b147",
+     "shot": "p095",
+     "type": "INSERT",
+     "text": "All work at the centre is stopped.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b148",
+     "shot": "p096",
+     "type": "INSERT",
+     "text": "Investigators later said he had broken the rules.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b149",
+     "shot": "p096",
+     "type": "INSERT",
+     "text": "He'd skipped steps, because he had done this kind of experiment for years,",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b150",
+     "shot": "p096",
+     "type": "INSERT",
+     "text": "and trusted his own experience.",
+     "date": 1997,
+     "quiet": true
+    },
+    {
+     "id": "b151",
+     "shot": "p097",
+     "type": "HOST",
+     "text": "Then something surprising happens. This time, Russia tells the world.",
+     "date": 1997
+    },
+    {
+     "id": "b152",
+     "shot": "p098",
+     "type": "INSERT",
+     "text": "The International Atomic Energy Agency publishes a full report on what happened.",
+     "date": 1997
+    },
+    {
+     "id": "b153",
+     "shot": "p099",
+     "type": "INSERT",
+     "text": "Its first report ever on an accident like this.",
+     "date": 1997
+    },
+    {
+     "id": "b154",
+     "shot": "v_S9",
+     "type": "INSERT",
+     "text": "Scientists at Los Alamos even studied it and published their own analysis.",
+     "date": 1997
+    },
+    {
+     "id": "b155",
+     "shot": "p101",
+     "type": "HOST",
+     "text": "Secrecy here isn't automatic. It's a choice.",
+     "date": 1997
+    },
+    {
+     "id": "b156",
+     "shot": "p102",
+     "type": "HOST",
+     "text": "That choice matters for everything that comes next.",
+     "date": 1997
+    },
+    {
+     "id": "b157",
+     "shot": "p103",
+     "type": "INSERT",
+     "text": "Because Sarov isn't the only city like this.",
+     "date": null
+    },
+    {
+     "id": "b158",
+     "shot": "p103",
+     "type": "INSERT",
+     "text": "The Soviet Union built about ten of these secret nuclear towns.",
+     "date": null
+    },
+    {
+     "id": "b159",
+     "shot": "v_M9",
+     "type": "INSERT",
+     "text": "In nineteen fifty-seven, in one of them,",
+     "date": 1957
+    },
+    {
+     "id": "b160",
+     "shot": "v_M9",
+     "type": "INSERT",
+     "text": "Chelyabinsk-Sixty-Five, a tank of nuclear waste exploded.",
+     "date": 1957
+    },
+    {
+     "id": "b161",
+     "shot": "v_M9",
+     "type": "INSERT",
+     "text": "The disaster was hidden for about thirty years.",
+     "date": 1957
+    },
+    {
+     "id": "b162",
+     "shot": "v_M10",
+     "type": "INSERT",
+     "text": "In nineteen eighty-six, after Chernobyl,",
+     "date": 1986
+    },
+    {
+     "id": "b163",
+     "shot": "v_M10",
+     "type": "INSERT",
+     "text": "the first alarm in the West didn't come from Moscow.",
+     "date": 1986
+    },
+    {
+     "id": "b164",
+     "shot": "v_M10",
+     "type": "INSERT",
+     "text": "It came from a power plant in Sweden,",
+     "date": 1986
+    },
+    {
+     "id": "b165",
+     "shot": "v_M10",
+     "type": "INSERT",
+     "text": "where workers found radiation on their own shoes.",
+     "date": 1986
+    },
+    {
+     "id": "b166",
+     "shot": "v_M11",
+     "type": "INSERT",
+     "text": "In twenty seventeen, a radioactive cloud drifted over Europe.",
+     "date": 2017
+    },
+    {
+     "id": "b167",
+     "shot": "v_M11",
+     "type": "INSERT",
+     "text": "Russia's nuclear company said radiation was normal everywhere.",
+     "date": 2017
+    },
+    {
+     "id": "b168",
+     "shot": "p107",
+     "type": "INSERT",
+     "text": "Weeks later, Russia's own weather service admitted one town near a",
+     "date": 2017
+    },
+    {
+     "id": "b169",
+     "shot": "p107",
+     "type": "INSERT",
+     "text": "nuclear plant had recorded nine hundred and eighty-six times the usual level.",
+     "date": 2017
+    },
+    {
+     "id": "b170",
+     "shot": "p108",
+     "type": "HOST",
+     "text": "Notice how the world kept finding out.",
+     "date": null
+    },
+    {
+     "id": "b171",
+     "shot": "p109",
+     "type": "INSERT",
+     "text": "A shoe in Sweden. Sensors across Europe.",
+     "date": null
+    },
+    {
+     "id": "b172",
+     "shot": "p109",
+     "type": "INSERT",
+     "text": "Just like that American weather plane in nineteen forty-nine.",
+     "date": null
+    },
+    {
+     "id": "b173",
+     "shot": "p110",
+     "type": "INSERT",
+     "text": "Not from an announcement. From the air.",
+     "date": null
+    },
+    {
+     "id": "b174",
+     "shot": "p111",
+     "type": "INSERT",
+     "text": "Different years. Different cities. Too often, the same first move.",
+     "date": null
+    },
+    {
+     "id": "b175",
+     "shot": "p112",
+     "type": "INSERT",
+     "text": "Say nothing. Then say a little. Then, sometimes, say more.",
+     "date": null
+    },
+    {
+     "id": "b176",
+     "shot": "v_M12",
+     "type": "INSERT",
+     "text": "Which brings us to Nyonoksa. August the eighth, twenty nineteen.",
+     "date": 2019
+    },
+    {
+     "id": "b177",
+     "shot": "v_M12",
+     "type": "INSERT",
+     "text": "Far north, on the White Sea.",
+     "date": 2019
+    },
+    {
+     "id": "b178",
+     "shot": "v_M12",
+     "type": "INSERT",
+     "text": "A team of scientists from Sarov is",
+     "date": 2019
+    },
+    {
+     "id": "b179",
+     "shot": "v_M12",
+     "type": "INSERT",
+     "text": "on a platform at sea, testing something.",
+     "date": 2019
+    },
+    {
+     "id": "b180",
+     "shot": "v_M12",
+     "type": "INSERT",
+     "text": "It explodes. Russia's defence ministry says two people have died,",
+     "date": 2019
+    },
+    {
+     "id": "b181",
+     "shot": "v_M12",
+     "type": "INSERT",
+     "text": "and radiation is normal.",
+     "date": 2019
+    },
+    {
+     "id": "b182",
+     "shot": "v_M12",
+     "type": "INSERT",
+     "text": "Then the nearby city of Severodvinsk reports a short spike in radiation.",
+     "date": 2019
+    },
+    {
+     "id": "b183",
+     "shot": "v_S11",
+     "type": "INSERT",
+     "text": "Then two of the closest radiation monitoring stations go silent.",
+     "date": 2019
+    },
+    {
+     "id": "b184",
+     "shot": "p115",
+     "type": "INSERT",
+     "text": "Then Rosatom, Russia's nuclear company,",
+     "date": 2019,
+     "quiet": true
+    },
+    {
+     "id": "b185",
+     "shot": "p115",
+     "type": "INSERT",
+     "text": "says five of its own workers are dead too.",
+     "date": 2019,
+     "quiet": true
+    },
+    {
+     "id": "b186",
+     "shot": "p116",
+     "type": "INSERT",
+     "text": "They were testing what it calls...",
+     "date": 2019
+    },
+    {
+     "id": "b187",
+     "shot": "p116",
+     "type": "INSERT",
+     "text": "a nuclear isotope power source, for a rocket.",
+     "date": 2019
+    },
+    {
+     "id": "b188",
+     "shot": "p117",
+     "type": "INSERT",
+     "text": "Western experts believe it was a new nuclear-powered cruise missile.",
+     "date": 2019
+    },
+    {
+     "id": "b189",
+     "shot": "p117",
+     "type": "INSERT",
+     "text": "Russia calls it Burevestnik. NATO calls it Skyfall.",
+     "date": 2019
+    },
+    {
+     "id": "b190",
+     "shot": "v_S12",
+     "type": "INSERT",
+     "text": "When the world's nuclear watchdog asked about it,",
+     "date": 2019
+    },
+    {
+     "id": "b191",
+     "shot": "v_S12",
+     "type": "INSERT",
+     "text": "Russia said the international warning rules didn't apply.",
+     "date": 2019
+    },
+    {
+     "id": "b192",
+     "shot": "v_S12",
+     "type": "INSERT",
+     "text": "It was a military site.",
+     "date": 2019
+    },
+    {
+     "id": "b193",
+     "shot": "p119",
+     "type": "INSERT",
+     "text": "Months later, Putin said the men had been testing an unparalleled weapon.",
+     "date": 2019
+    },
+    {
+     "id": "b194",
+     "shot": "p120",
+     "type": "INSERT",
+     "text": "Meanwhile, in the hospital in Arkhangelsk,",
+     "date": 2019
+    },
+    {
+     "id": "b195",
+     "shot": "p120",
+     "type": "INSERT",
+     "text": "doctors treated the injured men without being told they were contaminated with radiation.",
+     "date": 2019
+    },
+    {
+     "id": "b196",
+     "shot": "p120",
+     "type": "INSERT",
+     "text": "They found out later.",
+     "date": 2019
+    },
+    {
+     "id": "b197",
+     "shot": "v_S13",
+     "type": "INSERT",
+     "text": "A nearby village was told to evacuate...",
+     "date": 2019
+    },
+    {
+     "id": "b198",
+     "shot": "v_S13",
+     "type": "INSERT",
+     "text": "and then told the evacuation was cancelled.",
+     "date": 2019
+    },
+    {
+     "id": "b199",
+     "shot": "p122",
+     "type": "HOST",
+     "text": "Every day, the story changed a little.",
+     "date": 2019
+    },
+    {
+     "id": "b200",
+     "shot": "v_S14",
+     "type": "INSERT",
+     "text": "Four days after the blast,",
+     "date": 2019,
+     "quiet": true
+    },
+    {
+     "id": "b201",
+     "shot": "v_S14",
+     "type": "INSERT",
+     "text": "five coffins lay in the main square of Sarov.",
+     "date": 2019,
+     "quiet": true
+    },
+    {
+     "id": "b202",
+     "shot": "v_S14",
+     "type": "INSERT",
+     "text": "Flags at half-mast.",
+     "date": 2019,
+     "quiet": true
+    },
+    {
+     "id": "b203",
+     "shot": "p124",
+     "type": "INSERT",
+     "text": "The centre's director said that right up to the end,",
+     "date": 2019,
+     "quiet": true
+    },
+    {
+     "id": "b204",
+     "shot": "p124",
+     "type": "INSERT",
+     "text": "they had been trying to regain control.",
+     "date": 2019,
+     "quiet": true
+    },
+    {
+     "id": "b205",
+     "shot": "p125",
+     "type": "INSERT",
+     "text": "Today, the centre in Sarov is Russia's largest research institute.",
+     "date": null
+    },
+    {
+     "id": "b206",
+     "shot": "p125",
+     "type": "INSERT",
+     "text": "It still designs and maintains the country's nuclear weapons.",
+     "date": null
+    },
+    {
+     "id": "b207",
+     "shot": "v_S16a",
+     "type": "INSERT",
+     "text": "Since twenty twenty-two, after the invasion of Ukraine, America,",
+     "date": 2022
+    },
+    {
+     "id": "b208",
+     "shot": "v_S16a",
+     "type": "INSERT",
+     "text": "the European Union and other countries have put it under sanctions.",
+     "date": 2022
+    },
+    {
+     "id": "b209",
+     "shot": "v_S16b",
+     "type": "INSERT",
+     "text": "And according to Russian Telegram channels, in August twenty twenty-five,",
+     "date": 2025
+    },
+    {
+     "id": "b210",
+     "shot": "v_S16b",
+     "type": "INSERT",
+     "text": "Putin came here for a briefing on, once again, Burevestnik.",
+     "date": 2025
+    },
+    {
+     "id": "b211",
+     "shot": "p128",
+     "type": "HOST",
+     "text": "So. Back to Thursday night. What do we know?",
+     "date": 2026
+    },
+    {
+     "id": "b212",
+     "shot": "p129",
+     "type": "INSERT",
+     "text": "Five workers. A fire at a site Russia calls non-nuclear.",
+     "date": 2026
+    },
+    {
+     "id": "b213",
+     "shot": "p129",
+     "type": "INSERT",
+     "text": "Radiation normal, Russia says.",
+     "date": 2026
+    },
+    {
+     "id": "b214",
+     "shot": "p129",
+     "type": "INSERT",
+     "text": "A propellant charge that went off on its own, Russian media report.",
+     "date": 2026
+    },
+    {
+     "id": "b215",
+     "shot": "p130",
+     "type": "HOST",
+     "text": "What don't we know?",
+     "date": 2026
+    },
+    {
+     "id": "b216",
+     "shot": "p131",
+     "type": "INSERT",
+     "text": "Who they were. What they were building. Whether anything else was damaged.",
+     "date": 2026
+    },
+    {
+     "id": "b217",
+     "shot": "p132",
+     "type": "INSERT",
+     "text": "Whether that night's drone strikes had anything to do with it.",
+     "date": 2026
+    },
+    {
+     "id": "b218",
+     "shot": "p132",
+     "type": "INSERT",
+     "text": "Which, for now, nobody has shown.",
+     "date": 2026
+    },
+    {
+     "id": "b219",
+     "shot": "p133",
+     "type": "INSERT",
+     "text": "Maybe it really was an industrial accident.",
+     "date": 2026
+    },
+    {
+     "id": "b220",
+     "shot": "p133",
+     "type": "INSERT",
+     "text": "Those happen in every country, every year. Maybe there's more to it.",
+     "date": 2026
+    },
+    {
+     "id": "b221",
+     "shot": "p134",
+     "type": "HOST",
+     "text": "The honest answer, right now, is that we don't know yet.",
+     "date": 2026
+    },
+    {
+     "id": "b222",
+     "shot": "p135",
+     "type": "HOST",
+     "text": "Here's what to watch for in the next few weeks.",
+     "date": 2026
+    },
+    {
+     "id": "b223",
+     "shot": "p136",
+     "type": "INSERT",
+     "text": "One. Whether the official investigation publishes a cause.",
+     "date": 2026
+    },
+    {
+     "id": "b224",
+     "shot": "p137",
+     "type": "INSERT",
+     "text": "Two. Whether the names of the five are released, and where they're buried.",
+     "date": 2026,
+     "quiet": true
+    },
+    {
+     "id": "b225",
+     "shot": "p138",
+     "type": "INSERT",
+     "text": "Three. Whether independent radiation monitors outside Russia report anything unusual.",
+     "date": 2026
+    },
+    {
+     "id": "b226",
+     "shot": "p139",
+     "type": "INSERT",
+     "text": "If the story holds, it was a deadly fire at a weapons plant.",
+     "date": 2026
+    },
+    {
+     "id": "b227",
+     "shot": "p139",
+     "type": "INSERT",
+     "text": "Terrible, but not a nuclear accident.",
+     "date": 2026
+    },
+    {
+     "id": "b228",
+     "shot": "p140",
+     "type": "HOST",
+     "text": "If it changes, well... we've seen this city's stories change before.",
+     "date": 2026
+    },
+    {
+     "id": "b229",
+     "shot": "p141",
+     "type": "HOST",
+     "text": "So, why does Sarov go silent every time something goes wrong?",
+     "date": 2026
+    },
+    {
+     "id": "b230",
+     "shot": "p141",
+     "type": "HOST",
+     "text": "Because it was built to.",
+     "date": 2026
+    },
+    {
+     "id": "b231",
+     "shot": "p142",
+     "type": "INSERT",
+     "text": "A monastery hidden in a forest. A bomb lab hidden in the monastery.",
+     "date": 2026
+    },
+    {
+     "id": "b232",
+     "shot": "p143",
+     "type": "INSERT",
+     "text": "A town erased from the map. A fence around the trees.",
+     "date": 2026
+    },
+    {
+     "id": "b233",
+     "shot": "p144",
+     "type": "HOST",
+     "text": "Sarov has been hiding for so long that silence isn't always a cover-up.",
+     "date": 2026
+    },
+    {
+     "id": "b234",
+     "shot": "p144",
+     "type": "HOST",
+     "text": "Sometimes it's simply what the city was built to do.",
+     "date": 2026
+    },
+    {
+     "id": "b235",
+     "shot": "p145",
+     "type": "INSERT",
+     "text": "This week, five more families there are grieving.",
+     "date": 2026,
+     "quiet": true
+    },
+    {
+     "id": "b236",
+     "shot": "p146",
+     "type": "INSERT",
+     "text": "And the rest of us are left with",
+     "date": 2026
+    },
+    {
+     "id": "b237",
+     "shot": "p146",
+     "type": "INSERT",
+     "text": "the same thing we always get from Sarov.",
+     "date": 2026
+    },
+    {
+     "id": "b238",
+     "shot": "p146",
+     "type": "INSERT",
+     "text": "A short statement. And a fence.",
+     "date": 2026
+    },
+    {
+     "id": "b239",
+     "shot": "v_M14",
+     "type": "INSERT",
+     "text": "Open the map on your phone. Type in Sarov. It's there now.",
+     "date": 2026
+    },
+    {
+     "id": "b240",
+     "shot": "v_M14",
+     "type": "INSERT",
+     "text": "A little dot in the forest.",
+     "date": 2026
+    },
+    {
+     "id": "b241",
+     "shot": "v_M14",
+     "type": "INSERT",
+     "text": "You can see it. You just can't go in.",
+     "date": 2026
+    }
+   ]
+  }
+ ]
+}

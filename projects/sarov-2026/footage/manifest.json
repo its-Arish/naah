@@ -1,0 +1,1345 @@
+{
+ "film": "Sarov",
+ "voiceover": "projects/sarov-2026/voiceover.mp3",
+ "fps": 30,
+ "size": "1920x1080",
+ "codec": "H.264",
+ "audio_in_clips": false,
+ "timing_method": "faster-whisper medium.en word timestamps aligned to script.txt; each sentence/phrase start snapped to the speech onset in the waveform (tools/make_beats.py). srt cue = cue whose span contains sync_s.",
+ "root": "footage",
+ "clips": [
+  {
+   "id": "M1",
+   "type": "map",
+   "sync_line": "This is Sarov",
+   "heard_in_voiceover": true,
+   "sync_s": 18.97,
+   "srt_cue": 5,
+   "srt_cue_start": 18.56,
+   "srt_cue_end": 23.04,
+   "start": 0.17,
+   "file": "maps/M1.mp4",
+   "frames": 594,
+   "end": 19.97,
+   "coordinates": {
+    "SAROV": [
+     54.93,
+     43.32
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "fly_start",
+     "t": 0.533
+    },
+    {
+     "type": "fly_land",
+     "t": 7.2
+    },
+    {
+     "type": "pin_drop",
+     "t": 19.1,
+     "what": "SAROV pin lands (\"This is Sarov\")"
+    },
+    {
+     "type": "label_pop",
+     "t": 19.2,
+     "what": "SAROV (\"Sarov\")"
+    }
+   ],
+   "notes": "Runs from \"On the map on your phone\" to S1 (19.8 s) so the SAROV pin lands on \"This is Sarov\". Fly-in takes 7.2 s, then a slow settle on the unlabelled forest; the film cuts away during the settle and comes back for the pin.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S1",
+   "type": "source_montage",
+   "sync_line": "By Friday morning",
+   "heard_in_voiceover": true,
+   "sync_s": 19.99,
+   "srt_cue": 5,
+   "srt_cue_start": 18.56,
+   "srt_cue_end": 23.04,
+   "start": 19.99,
+   "file": "sources/S1.mp4",
+   "frames": 72,
+   "end": 22.39,
+   "urls": [
+    "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+    "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html",
+    "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
+    "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
+   ],
+   "sfx": [
+    {
+     "type": "shutter",
+     "t": 0.0,
+     "what": "S1a_euronews"
+    },
+    {
+     "type": "shutter",
+     "t": 0.6,
+     "what": "S1b_rferl"
+    },
+    {
+     "type": "shutter",
+     "t": 1.2,
+     "what": "S1c_kyiv"
+    },
+    {
+     "type": "shutter",
+     "t": 1.8,
+     "what": "S1d_cbs"
+    }
+   ],
+   "notes": "4 headlines x 0.6 s, hard cuts, gentle 1.00-1.02 push each (headlines as live on 5 Dec 2026). Euronews headline is now \"Munitions blast kills five at Russian nuclear research centre\" (was \"Fire kills five...\"); RFE/RL now \"5 Killed In Incident...\" (was \"Five Killed...\").",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M2",
+   "type": "map",
+   "sync_line": "Scheduled work",
+   "heard_in_voiceover": true,
+   "sync_s": 25.85,
+   "srt_cue": 6,
+   "srt_cue_start": 23.04,
+   "srt_cue_end": 28.64,
+   "start": 25.85,
+   "file": "maps/M2.mp4",
+   "frames": 140,
+   "end": 30.517,
+   "coordinates": {
+    "SAROV": [
+     54.93,
+     43.32
+    ],
+    "MOSCOW": [
+     55.76,
+     37.62
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "fly_start",
+     "t": 0.3
+    },
+    {
+     "type": "label_pop",
+     "t": 1.9,
+     "what": "NIZHNY NOVGOROD REGION (outline fades in 1.5-2.3 s)"
+    },
+    {
+     "type": "fly_land",
+     "t": 2.3
+    },
+    {
+     "type": "pin_drop",
+     "t": 2.4,
+     "what": "MOSCOW pin lands"
+    },
+    {
+     "type": "label_pop",
+     "t": 2.5,
+     "what": "MOSCOW"
+    },
+    {
+     "type": "line_draw_start",
+     "t": 2.733
+    },
+    {
+     "type": "line_draw_end",
+     "t": 3.8
+    },
+    {
+     "type": "label_pop",
+     "t": 3.9,
+     "what": "about 370 km (great circle 371.9 km)"
+    }
+   ],
+   "notes": "Line label \"about 370 km\": great-circle Sarov-Moscow = 371.9 km. Region: Nizhny Novgorod Oblast, History Map data/provinces/RUS.geojson id RUS:8089 (Natural Earth 1:10m).",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S2",
+   "type": "source",
+   "sync_line": "serious consequences",
+   "heard_in_voiceover": true,
+   "sync_s": 34.76,
+   "srt_cue": 8,
+   "srt_cue_start": 34.64,
+   "srt_cue_end": 40.4,
+   "start": 30.52,
+   "file": "sources/S2.mp4",
+   "frames": 206,
+   "end": 37.387,
+   "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html",
+   "highlight": "describing the consequences as \"serious.\"",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 3.633
+    },
+    {
+     "type": "scroll_end",
+     "t": 4.133
+    },
+    {
+     "type": "highlight",
+     "t": 4.233
+    },
+    {
+     "type": "zoom_push",
+     "t": 4.933
+    }
+   ],
+   "notes": "Page appears with its sentence; scrolls and the swipe lands on \"serious consequences\". Push-notification prompt closed.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S3",
+   "type": "source",
+   "sync_line": "The site was industrial",
+   "heard_in_voiceover": true,
+   "sync_s": 38.52,
+   "srt_cue": 8,
+   "srt_cue_start": 34.64,
+   "srt_cue_end": 40.4,
+   "start": 38.52,
+   "file": "sources/S3.mp4",
+   "frames": 145,
+   "end": 43.353,
+   "url": "https://www.aa.com.tr/en/world/5-employees-killed-in-incident-with-serious-consequences-at-russian-nuclear-center-in-sarov/4147617",
+   "highlight": "fire at non-nuclear production site extinguished",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "highlight",
+     "t": 0.2
+    },
+    {
+     "type": "zoom_push",
+     "t": 0.9
+    }
+   ],
+   "notes": "AA subtitle line (under the headline).",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S4",
+   "type": "source",
+   "sync_line": "Five employees",
+   "heard_in_voiceover": true,
+   "sync_s": 45.73,
+   "srt_cue": 10,
+   "srt_cue_start": 45.52,
+   "srt_cue_end": 52.32,
+   "start": 45.73,
+   "file": "sources/S4.mp4",
+   "frames": 118,
+   "end": 49.663,
+   "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+   "highlight": "Five employees have been killed in a fire",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_end",
+     "t": 1.0
+    },
+    {
+     "type": "highlight",
+     "t": 1.1
+    },
+    {
+     "type": "zoom_push",
+     "t": 2.5
+    }
+   ],
+   "notes": "QUIET: scroll and swipe at half speed.",
+   "quiet": true,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S5",
+   "type": "source",
+   "sync_line": "Radiation, they say",
+   "heard_in_voiceover": true,
+   "sync_s": 49.68,
+   "srt_cue": 10,
+   "srt_cue_start": 45.52,
+   "srt_cue_end": 52.32,
+   "start": 49.68,
+   "file": "sources/S5.mp4",
+   "frames": 83,
+   "end": 52.447,
+   "url": "https://www.jpost.com/international/article-917098",
+   "highlight": "radiation levels remained within normal limits",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_end",
+     "t": 0.5
+    },
+    {
+     "type": "highlight",
+     "t": 0.6
+    },
+    {
+     "type": "zoom_push",
+     "t": 1.3
+    }
+   ],
+   "notes": "Subtitle under the headline.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S6",
+   "type": "source",
+   "sync_line": "Russian media report",
+   "heard_in_voiceover": true,
+   "sync_s": 52.48,
+   "srt_cue": 11,
+   "srt_cue_start": 52.32,
+   "srt_cue_end": 57.6,
+   "start": 52.48,
+   "file": "sources/S6.mp4",
+   "frames": 243,
+   "end": 60.58,
+   "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+   "highlight": "media blame accidental gunpowder detonation",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "highlight",
+     "t": 0.2
+    },
+    {
+     "type": "zoom_push",
+     "t": 0.9
+    }
+   ],
+   "notes": "Headline: the \"media blame accidental gunpowder detonation\" part highlighted.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M3",
+   "type": "map",
+   "sync_line": "Ukrainian drones hit",
+   "heard_in_voiceover": true,
+   "sync_s": 63.78,
+   "srt_cue": 13,
+   "srt_cue_start": 62.56,
+   "srt_cue_end": 67.44,
+   "start": 62.7,
+   "file": "maps/M3.mp4",
+   "frames": 338,
+   "end": 73.967,
+   "coordinates": {
+    "SAROV": [
+     54.93,
+     43.32
+    ],
+    "MOSCOW": [
+     55.76,
+     37.62
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "label_pop",
+     "t": 1.1,
+     "what": "region outline highlight (\"Ukrainian drones hit...\")"
+    },
+    {
+     "type": "pulse",
+     "t": 9.5,
+     "what": "SAROV pulse (\"Sarov was not on the list\")"
+    }
+   ],
+   "notes": "Same view; region outline glows on \"Ukrainian drones hit\"; no strike marker; Sarov pulses once on \"Sarov was not on the list\".",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S7",
+   "type": "source",
+   "sync_line": "have not linked",
+   "heard_in_voiceover": true,
+   "sync_s": 74.68,
+   "srt_cue": 15,
+   "srt_cue_start": 72.08,
+   "srt_cue_end": 76.88,
+   "start": 73.99,
+   "file": "sources/S7.mp4",
+   "frames": 198,
+   "end": 80.59,
+   "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+   "highlight": "Russian officials did not link the five deaths",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 0.1
+    },
+    {
+     "type": "scroll_end",
+     "t": 0.6
+    },
+    {
+     "type": "highlight",
+     "t": 0.7
+    },
+    {
+     "type": "zoom_push",
+     "t": 1.4
+    }
+   ],
+   "notes": "Swipe lands on \"have not linked\".",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M4",
+   "type": "map",
+   "sync_line": "disappears.",
+   "heard_in_voiceover": true,
+   "sync_s": 172.39,
+   "srt_cue": 32,
+   "srt_cue_start": 168.24,
+   "srt_cue_end": 174.56,
+   "start": 172.1,
+   "file": "maps/M4.mp4",
+   "frames": 476,
+   "end": 187.967,
+   "coordinates": {
+    "SAROV": [
+     54.93,
+     43.32
+    ],
+    "ARZAMAS": [
+     55.39,
+     43.84
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "fade_out",
+     "t": 0.3,
+     "what": "SAROV pin and label fade (\"disappears\")"
+    },
+    {
+     "type": "pin_drop",
+     "t": 11.767,
+     "what": "ARZAMAS pin lands"
+    },
+    {
+     "type": "label_pop",
+     "t": 11.867,
+     "what": "ARZAMAS"
+    },
+    {
+     "type": "label_pop",
+     "t": 14.267,
+     "what": "ARZAMAS-16 (\"Arzamas-Sixteen\")"
+    }
+   ],
+   "notes": "SAROV fades on \"disappears\"; ARZAMAS drops on \"nearest town, Arzamas\"; red code label ARZAMAS-16 where Sarov was, on \"Arzamas-Sixteen\".",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M5",
+   "type": "map",
+   "sync_line": "carried thousands",
+   "heard_in_voiceover": true,
+   "sync_s": 258.97,
+   "srt_cue": 48,
+   "srt_cue_start": 254.64,
+   "srt_cue_end": 260.32,
+   "start": 255.79,
+   "file": "maps/M5.mp4",
+   "frames": 218,
+   "end": 263.057,
+   "coordinates": {
+    "SAROV": [
+     54.93,
+     43.32
+    ],
+    "SEMIPALATINSK TEST SITE": [
+     50.44,
+     77.81
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "fly_start",
+     "t": 0.333
+    },
+    {
+     "type": "fly_land",
+     "t": 3
+    },
+    {
+     "type": "line_draw_start",
+     "t": 3.233
+    },
+    {
+     "type": "line_draw_end",
+     "t": 5
+    },
+    {
+     "type": "pin_drop",
+     "t": 5,
+     "what": "SEMIPALATINSK pin lands"
+    },
+    {
+     "type": "label_pop",
+     "t": 5.1,
+     "what": "SEMIPALATINSK TEST SITE + chip 29 AUG 1949"
+    }
+   ],
+   "notes": "Line Sarov -> Semipalatinsk test site, chip 29 AUG 1949.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M6",
+   "type": "map",
+   "sync_line": "an American weather plane",
+   "heard_in_voiceover": true,
+   "sync_s": 271.43,
+   "srt_cue": 50,
+   "srt_cue_start": 267.28,
+   "srt_cue_end": 273.68,
+   "start": 270.46,
+   "file": "maps/M6.mp4",
+   "frames": 199,
+   "end": 277.093,
+   "coordinates": {},
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "line_draw_start",
+     "t": 1.033,
+     "what": "dotted flight path"
+    },
+    {
+     "type": "cloud_drift_start",
+     "t": 1.033
+    },
+    {
+     "type": "line_draw_end",
+     "t": 3.6
+    },
+    {
+     "type": "label_pop",
+     "t": 5.167,
+     "what": "RADIOACTIVE DUST"
+    },
+    {
+     "type": "cloud_drift_end",
+     "t": 6.633
+    }
+   ],
+   "notes": "Wide North Pacific; dotted flight path Kurils -> Alaska; soft dust cloud drifting; label RADIOACTIVE DUST on \"Radioactive dust\".",
+   "quiet": false,
+   "radiation": true,
+   "in_film": true
+  },
+  {
+   "id": "M7",
+   "type": "map",
+   "sync_line": "Over an Arctic island",
+   "heard_in_voiceover": true,
+   "sync_s": 306.69,
+   "srt_cue": 56,
+   "srt_cue_start": 302.56,
+   "srt_cue_end": 306.96,
+   "start": 305.51,
+   "file": "maps/M7.mp4",
+   "frames": 258,
+   "end": 314.11,
+   "coordinates": {
+    "NOVAYA ZEMLYA, 30 OCT 1961": [
+     73.8,
+     54.5
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "fly_start",
+     "t": 0.333
+    },
+    {
+     "type": "fly_land",
+     "t": 2.5
+    },
+    {
+     "type": "pin_drop",
+     "t": 2.8,
+     "what": "NOVAYA ZEMLYA pin lands"
+    },
+    {
+     "type": "label_pop",
+     "t": 2.9,
+     "what": "NOVAYA ZEMLYA, 30 OCT 1961"
+    },
+    {
+     "type": "pulse",
+     "t": 3.4
+    },
+    {
+     "type": "pulse",
+     "t": 5.2
+    }
+   ],
+   "notes": "Calm ring pulses, no fireball.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M8",
+   "type": "map",
+   "sync_line": "scientists from Los Alamos",
+   "heard_in_voiceover": true,
+   "sync_s": 343.31,
+   "srt_cue": 63,
+   "srt_cue_start": 341.84,
+   "srt_cue_end": 347.92,
+   "start": 342.01,
+   "file": "maps/M8.mp4",
+   "frames": 277,
+   "end": 351.243,
+   "coordinates": {
+    "LOS ALAMOS": [
+     35.88,
+     -106.3
+    ],
+    "ARZAMAS-16": [
+     54.93,
+     43.32
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "pin_drop",
+     "t": 0.6,
+     "what": "LOS ALAMOS"
+    },
+    {
+     "type": "pin_drop",
+     "t": 0.9,
+     "what": "ARZAMAS-16"
+    },
+    {
+     "type": "line_draw_start",
+     "t": 1.333
+    },
+    {
+     "type": "line_draw_end",
+     "t": 3.5
+    },
+    {
+     "type": "label_pop",
+     "t": 3.6,
+     "what": "1992"
+    }
+   ],
+   "notes": "Globe arc Los Alamos <-> ARZAMAS-16 (Sarov), \"1992\" mid-arc.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S8",
+   "type": "source",
+   "sync_line": "Its first report ever on an accident like this.",
+   "heard_in_voiceover": true,
+   "sync_s": 424.69,
+   "srt_cue": 78,
+   "srt_cue_start": 422.56,
+   "srt_cue_end": 427.52,
+   "file": null,
+   "skipped": true,
+   "url": "https://www.iaea.org/node/59680",
+   "notes": "SKIPPED: the IAEA page (node/59680) now returns 404 \"Page not found\"; the line is gone. In the film the narrator covers the beat (fact tag + credit).",
+   "sfx": [],
+   "quiet": false,
+   "radiation": false
+  },
+  {
+   "id": "S9",
+   "type": "source",
+   "sync_line": "Scientists at Los Alamos",
+   "heard_in_voiceover": true,
+   "sync_s": 427.61,
+   "srt_cue": 79,
+   "srt_cue_start": 427.52,
+   "srt_cue_end": 431.36,
+   "start": 427.61,
+   "file": "sources/S9.mp4",
+   "frames": 130,
+   "end": 431.943,
+   "url": "https://sgp.fas.org/othergov/doe/lanl/lib-www/la-pubs/00460067.pdf",
+   "highlight": "Evaluation of the 17 June 1997 Criticality Accident at Arzamas-16 (title page, highlighted as an image region)",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "highlight",
+     "t": 0.2
+    },
+    {
+     "type": "zoom_push",
+     "t": 0.9
+    }
+   ],
+   "notes": "PDF title page (LA-13600-MS) shown in Chrome's PDF viewer, page cropped onto dark grey; the title lines are highlighted as an image region (multiply yellow), no text changed.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M9",
+   "type": "map",
+   "sync_line": "Chelyabinsk-Sixty-Five,",
+   "heard_in_voiceover": true,
+   "sync_s": 445.15,
+   "srt_cue": 82,
+   "srt_cue_start": 442.16,
+   "srt_cue_end": 449.68,
+   "start": 443.43,
+   "file": "maps/M9.mp4",
+   "frames": 267,
+   "end": 452.33,
+   "coordinates": {
+    "CHELYABINSK-65 (MAYAK), 1957": [
+     55.69,
+     60.8
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "fly_start",
+     "t": 0.333
+    },
+    {
+     "type": "fly_land",
+     "t": 1.933
+    },
+    {
+     "type": "pin_drop",
+     "t": 2.033
+    },
+    {
+     "type": "label_pop",
+     "t": 2.133,
+     "what": "CHELYABINSK-65 (MAYAK), 1957"
+    }
+   ],
+   "notes": "Calm.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M10",
+   "type": "map",
+   "sync_line": "It came from a power plant in Sweden",
+   "heard_in_voiceover": true,
+   "sync_s": 457.77,
+   "srt_cue": 84,
+   "srt_cue_start": 455.76,
+   "srt_cue_end": 461.04,
+   "start": 452.35,
+   "file": "maps/M10.mp4",
+   "frames": 316,
+   "end": 462.883,
+   "coordinates": {
+    "CHERNOBYL": [
+     51.39,
+     30.1
+    ],
+    "FORSMARK, SWEDEN": [
+     60.4,
+     18.17
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "pin_drop",
+     "t": 1.767,
+     "what": "CHERNOBYL"
+    },
+    {
+     "type": "label_pop",
+     "t": 1.867
+    },
+    {
+     "type": "pin_drop",
+     "t": 5.733,
+     "what": "FORSMARK, SWEDEN"
+    },
+    {
+     "type": "label_pop",
+     "t": 5.833
+    },
+    {
+     "type": "line_draw_start",
+     "t": 5.967
+    },
+    {
+     "type": "line_draw_end",
+     "t": 7.433
+    },
+    {
+     "type": "label_pop",
+     "t": 7.533,
+     "what": "1986"
+    }
+   ],
+   "notes": "CHERNOBYL pin on \"after Chernobyl\"; FORSMARK, SWEDEN on \"It came from a power plant in Sweden\"; line labelled 1986.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M11",
+   "type": "map",
+   "sync_line": "a radioactive cloud drifted",
+   "heard_in_voiceover": true,
+   "sync_s": 463.89,
+   "srt_cue": 85,
+   "srt_cue_start": 461.04,
+   "srt_cue_end": 466.32,
+   "start": 462.91,
+   "file": "maps/M11.mp4",
+   "frames": 220,
+   "end": 470.243,
+   "coordinates": {
+    "platform (unlabelled)": [
+     55.49,
+     60.88
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "label_pop",
+     "t": 1,
+     "what": "chip 2017 at Argayash"
+    },
+    {
+     "type": "cloud_drift_start",
+     "t": 1.033
+    },
+    {
+     "type": "cloud_drift_end",
+     "t": 7.333
+    }
+   ],
+   "notes": "Soft translucent cloud spreading west from Argayash over Europe, chip 2017.",
+   "quiet": false,
+   "radiation": true,
+   "in_film": true
+  },
+  {
+   "id": "S10",
+   "type": "source",
+   "sync_line": "nine hundred and eighty-six times",
+   "heard_in_voiceover": true,
+   "sync_s": 475.81,
+   "srt_cue": 87,
+   "srt_cue_start": 471.2,
+   "srt_cue_end": 477.36,
+   "file": null,
+   "skipped": true,
+   "url": "https://www.vpm.org/?p=303886",
+   "notes": "SKIPPED: vpm.org is behind a Cloudflare check (\"Just a moment...\", HTTP 403) in real Chrome, also after a 25 s wait. Not bypassed. In the film the narrator covers the beat.",
+   "sfx": [],
+   "quiet": false,
+   "radiation": true
+  },
+  {
+   "id": "M12",
+   "type": "map",
+   "sync_line": "Which brings us to Nyonoksa.",
+   "heard_in_voiceover": true,
+   "sync_s": 496.83,
+   "srt_cue": 91,
+   "srt_cue_start": 494.88,
+   "srt_cue_end": 502.56,
+   "start": 496.83,
+   "file": "maps/M12.mp4",
+   "frames": 599,
+   "end": 516.797,
+   "coordinates": {
+    "NYONOKSA": [
+     64.622,
+     39.18
+    ],
+    "SEVERODVINSK": [
+     64.56,
+     39.83
+    ],
+    "platform (unlabelled)": [
+     64.7,
+     39.08
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "fly_start",
+     "t": 0.433
+    },
+    {
+     "type": "fly_land",
+     "t": 3.4
+    },
+    {
+     "type": "pin_drop",
+     "t": 3.8,
+     "what": "NYONOKSA"
+    },
+    {
+     "type": "label_pop",
+     "t": 3.9
+    },
+    {
+     "type": "pin_drop",
+     "t": 4.3,
+     "what": "SEVERODVINSK"
+    },
+    {
+     "type": "label_pop",
+     "t": 4.4
+    },
+    {
+     "type": "pin_drop",
+     "t": 7.7,
+     "what": "platform (unlabelled)"
+    },
+    {
+     "type": "pulse",
+     "t": 17.833,
+     "what": "SEVERODVINSK (\"a short spike in radiation\")"
+    }
+   ],
+   "notes": "NYONOKSA placed at 64.622 N, 39.180 E (OpenStreetMap): the brief's 64.41 N, 39.22 E is about 23 km inland, the village is on the coast. Unlabelled platform pin offshore at 64.70 N, 39.08 E (approximate). Severodvinsk pulses on \"a short spike in radiation\".",
+   "quiet": false,
+   "radiation": true,
+   "in_film": true
+  },
+  {
+   "id": "S11",
+   "type": "source",
+   "sync_line": "two of the closest",
+   "heard_in_voiceover": true,
+   "sync_s": 517.11,
+   "srt_cue": 94,
+   "srt_cue_start": 511.84,
+   "srt_cue_end": 518.0,
+   "start": 516.8,
+   "file": "sources/S11.mp4",
+   "frames": 105,
+   "end": 520.3,
+   "url": "https://thebulletin.org/2019/08/the-nenoksa-accident-a-timeline-of-confusing-and-conflicting-reports/",
+   "highlight": "Two radiation detection sites in Russia closest to the accident, at Dubna and Kirov, site go offline.",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_end",
+     "t": 0.5
+    },
+    {
+     "type": "highlight",
+     "t": 0.6
+    },
+    {
+     "type": "zoom_push",
+     "t": 1.3
+    }
+   ],
+   "notes": "Highlighted exactly as the page prints it: \"...at Dubna and Kirov, site go offline.\" (the page's own wording, not corrected).",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S12",
+   "type": "source",
+   "sync_line": "the international warning rules",
+   "heard_in_voiceover": true,
+   "sync_s": 539.69,
+   "srt_cue": 99,
+   "srt_cue_start": 539.04,
+   "srt_cue_end": 544.24,
+   "start": 536.56,
+   "file": "sources/S12.mp4",
+   "frames": 215,
+   "end": 543.727,
+   "url": "https://www.armscontrol.org/act/2019-09/news/russian-weapons-accident-raises-nuclear-concerns",
+   "highlight": "Russia told the agency that the convention did not apply to the accident",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 2.533
+    },
+    {
+     "type": "scroll_end",
+     "t": 3.033
+    },
+    {
+     "type": "highlight",
+     "t": 3.133
+    },
+    {
+     "type": "zoom_push",
+     "t": 3.833
+    }
+   ],
+   "notes": "Swipe lands on \"the international warning rules\".",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S13",
+   "type": "source",
+   "sync_line": "told to evacuate",
+   "heard_in_voiceover": true,
+   "sync_s": 558.37,
+   "srt_cue": 102,
+   "srt_cue_start": 555.84,
+   "srt_cue_end": 561.28,
+   "start": 557.39,
+   "file": "sources/S13.mp4",
+   "frames": 149,
+   "end": 562.357,
+   "url": "https://bigthink.com/the-present/russia-nuclear-evacuation/",
+   "highlight": "initially ordered the evacuation of a village",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 0.367
+    },
+    {
+     "type": "scroll_end",
+     "t": 0.867
+    },
+    {
+     "type": "highlight",
+     "t": 0.967
+    },
+    {
+     "type": "zoom_push",
+     "t": 1.667
+    }
+   ],
+   "notes": "Swipe lands on \"told to evacuate\".",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M13",
+   "type": "map",
+   "sync_line": "five coffins lay",
+   "heard_in_voiceover": true,
+   "sync_s": 566.07,
+   "srt_cue": 104,
+   "srt_cue_start": 565.92,
+   "srt_cue_end": 571.6,
+   "start": 564.5,
+   "file": "maps/M13.mp4",
+   "frames": 178,
+   "end": 570.433,
+   "coordinates": {
+    "NYONOKSA": [
+     64.622,
+     39.18
+    ],
+    "SAROV": [
+     54.93,
+     43.32
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "line_draw_start",
+     "t": 1.633
+    },
+    {
+     "type": "line_draw_end",
+     "t": 4.8
+    },
+    {
+     "type": "pin_drop",
+     "t": 5.1,
+     "what": "SAROV pin lands (slow)"
+    },
+    {
+     "type": "label_pop",
+     "t": 5.2,
+     "what": "SAROV"
+    }
+   ],
+   "notes": "ALTERNATE, not used in the film: the coffins line (\"five coffins lay in the main square of Sarov\") is covered by S14 (the user asked to choose one source when two overlap). QUIET slow line Nyonoksa -> Sarov.",
+   "quiet": true,
+   "radiation": false,
+   "in_film": false
+  },
+  {
+   "id": "S14",
+   "type": "source",
+   "sync_line": "five coffins lay",
+   "heard_in_voiceover": true,
+   "sync_s": 566.07,
+   "srt_cue": 104,
+   "srt_cue_start": 565.92,
+   "srt_cue_end": 571.6,
+   "start": 564.5,
+   "file": "sources/S14.mp4",
+   "frames": 178,
+   "end": 570.433,
+   "url": "https://www.rferl.org/a/five-russian-nuclear-scientists-buried-after-rocket-explosion/30106121.html",
+   "highlight": "The coffins were displayed at Sarov's main square",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 0.467
+    },
+    {
+     "type": "scroll_end",
+     "t": 1.467
+    },
+    {
+     "type": "highlight",
+     "t": 1.567
+    },
+    {
+     "type": "zoom_push",
+     "t": 2.967
+    }
+   ],
+   "notes": "QUIET: scroll and swipe at half speed. Swipe lands on \"five coffins lay\".",
+   "quiet": true,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S15",
+   "type": "source",
+   "sync_line": "trying to regain control",
+   "heard_in_voiceover": true,
+   "sync_s": 573.27,
+   "srt_cue": 105,
+   "srt_cue_start": 571.6,
+   "srt_cue_end": 576.88,
+   "file": null,
+   "skipped": true,
+   "url": "https://www.washingtontimes.com/news/2019/aug/12/russian-nuclear-engineers-killed-by-rocket-explosi/",
+   "notes": "SKIPPED: washingtontimes.com is behind a Cloudflare check (HTTP 403) in real Chrome. Not bypassed. In the film the narrator covers the beat.",
+   "sfx": [],
+   "quiet": true,
+   "radiation": false
+  },
+  {
+   "id": "S16a",
+   "type": "source",
+   "sync_line": "put it under sanctions",
+   "heard_in_voiceover": true,
+   "sync_s": 588.59,
+   "srt_cue": 108,
+   "srt_cue_start": 588.56,
+   "srt_cue_end": 594.72,
+   "start": 582.54,
+   "file": "sources/S16a.mp4",
+   "frames": 240,
+   "end": 590.54,
+   "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html",
+   "highlight": "the center has been subject to sanctions imposed by the United States, the European Union, Ukraine, and several other countries",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 5.467
+    },
+    {
+     "type": "scroll_end",
+     "t": 5.967
+    },
+    {
+     "type": "highlight",
+     "t": 6.067
+    },
+    {
+     "type": "zoom_push",
+     "t": 6.767
+    }
+   ],
+   "notes": "Second shot on the S2 page, lower down: the sanctions line. Swipe lands on \"put it under sanctions\".",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "S16b",
+   "type": "source",
+   "sync_line": "a briefing on, once again, Burevestnik",
+   "heard_in_voiceover": true,
+   "sync_s": 594.99,
+   "srt_cue": 109,
+   "srt_cue_start": 594.72,
+   "srt_cue_end": 600.56,
+   "start": 590.54,
+   "file": "sources/S16b.mp4",
+   "frames": 216,
+   "end": 597.74,
+   "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html",
+   "highlight": "to receive a briefing on the progress of tests of the Burevestnik nuclear-powered cruise missile",
+   "sfx": [
+    {
+     "type": "page_in",
+     "t": 0.0
+    },
+    {
+     "type": "scroll_start",
+     "t": 3.867
+    },
+    {
+     "type": "scroll_end",
+     "t": 4.367
+    },
+    {
+     "type": "highlight",
+     "t": 4.467
+    },
+    {
+     "type": "zoom_push",
+     "t": 5.167
+    }
+   ],
+   "notes": "Same page: the Burevestnik line. Swipe lands on \"a briefing on, once again, Burevestnik\".",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  },
+  {
+   "id": "M14",
+   "type": "map",
+   "sync_line": "Open the map on your phone. Type in Sarov.",
+   "heard_in_voiceover": true,
+   "sync_s": 682.17,
+   "srt_cue": 125,
+   "srt_cue_start": 681.28,
+   "srt_cue_end": 686.8,
+   "start": 682.17,
+   "file": "maps/M14.mp4",
+   "frames": 255,
+   "end": 690.67,
+   "coordinates": {
+    "platform (unlabelled)": [
+     54.93,
+     43.32
+    ]
+   },
+   "coordinates_order": "lat, lon",
+   "sfx": [
+    {
+     "type": "fly_start",
+     "t": 0.533
+    },
+    {
+     "type": "fly_land",
+     "t": 6.5,
+     "what": "whole Earth; held 2 s"
+    }
+   ],
+   "notes": "Slow pull-out from the Sarov pin to the whole Earth; last 2 s held.",
+   "quiet": false,
+   "radiation": false,
+   "in_film": true
+  }
+ ]
+}
