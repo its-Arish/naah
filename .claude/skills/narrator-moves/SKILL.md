@@ -43,7 +43,7 @@ Use this when a script, insert or re-hook asks the narrator to *do* something wi
 | **Drop from the sky** | Falls in, lands with dust | Dramatic arrival | wrap Host in `gravityDrop(f,4,{h:900,g:2.6,e:0.15})`, `legs="tuck"` until landing, camera `shakes` + dust circles |
 | **Pointing** | Straight arm / raised finger | Any emphasis | `keys=[{at:wordAt(s,'word'),arm:'point'}]` or `'finger'`; other arms: present shrug wave fist chin hip; expr: smile grin proud shock worried; on a `Rider` pass `arm="point"` |
 | **Screen Puller** | Hooks the frame top with the crook, pulls down the next panel like a window shade | Changing slides/graphics mid-HOST | `Puller` (demo 1): raise 4–14f, pull 18–44f, back 50–62f; arm IDLE→[168,10]→[70,30]→IDLE; panel bottom follows the crook then a damped bounce; `slide_down` sfx |
-| **Teach (staff pointer)** | Lifts the staff like a teacher's pointer, aims the crook at the current target, swings to each next target as it is spoken and taps it (recoil + gold ring); too-far targets get a dotted beam | The default in explainer shots: maps, cards, charts, documents, step boards. Use it in most shots (the creator asked for the narrator to teach) | `Teach` in `engine/moves.tsx`: `<Teach x y scale keys talking targets={[{x,y,at}]} />`; works at stage scale 1 and insert/map scale ~0.45; reach 260–520 px (unscaled) from the hand; first used in `projects/texas-red-blue` |
+| **Teach (staff pointer)** | Lifts the staff like a teacher's pointer, aims the crook at the current target, swings to each next target as it is spoken and taps it (recoil + gold ring); too-far targets get a dotted beam | KEY parts only (a number, document, name or pin being introduced), about 1 part in 5; see Variety rules below. The creator wants teaching, but pointing on every shot is monotonous | `Teach` in `engine/moves.tsx`: `<Teach x y scale keys talking targets={[{x,y,at}]} />`; works at stage scale 1 and insert/map scale ~0.45; reach 260–520 px (unscaled) from the hand; first used in `projects/texas-red-blue` |
 | **Laser Pointer / Baton** | Aims the staff at each keyword card and taps on the spoken word | Lists, charts, keywords | `Laser` (demo 2): `staffMode='none'`, `leftArm=[96,6]`, `ang=aim(hand,target)`, `gripTop≈distance`; recoil 26px over 8f on `wordAt`; card pulses 1.14×; `tick` sfx |
 | **Walking-Cane Lean** | Plants staff, crosses legs, leans on it with both hands like an old storyteller | "Long ago" story intros, reflective lines | `Cane` (demo 2): staff vertical at X-95, both hands via `reach`, `legs='crossed'`, whole group rotated ~-7°, `expr:'proud'` |
 | **Lever / Crowbar** | Wedges staff under a heavy labelled block over a rock, strains, slips once, then tips it | A hard challenge finally overcome | `Lever` (demo 2): narrator mirrored at the long end, hands via `reach`; tilt -24→-15, slip to -22 (thud), then →-6; block rotates about its far-bottom corner; micro-shakes while straining; creak/thud/creak/ding; result card pops |
@@ -61,6 +61,28 @@ Use this when a script, insert or re-hook asks the narrator to *do* something wi
 2. Export from `shots.tsx`: `export const MapExtras = { 'map:<name>': MyExtra }`.
 3. `MyExtra` returns `<svg style={{position:'absolute',left:0,top:0}} width={1920} height={1080}>…</svg>` with a `<Rider>` whose position comes from `useGroup(s).g`: arrive from off-screen top-left with `Easing.out`, optionally loop round the target (x = cx + cos(a)·r, y = cy + sin(a)·r·0.5, flip when moving left), then hover beside it with `speed≈0.1`.
 4. Keep map JSON items sparse (regions, one pin, one effect); put dates and quotes in `MapTag`s at the screen edges so nothing piles up on the target.
+
+## Variety rules (creator, Dec 2026: "pointing every time is monotonous and annoying")
+Pointing is a rationed tool, not the default. Use `makeNarratorDirector()` from `engine/narrator.ts`, called once per part in film order
+at module load (never inside a render), and feed it `key`, `quiet`, `question` and `wide`:
+- **Point (Teach) only on KEY parts**: a number, a document, a name or a map pin being introduced. At least 3 parts apart, about 1 part in 5.
+  Real-evidence clips (news pages, maps) may also get a staff tap on the highlighted line.
+- **Everything else rotates, never the same twice in a row**: listening (idle, eyes on the scene), thinking (chin), hands on hips to camera,
+  open-hand "present" towards the scene (no staff), storyteller lean (idle + proud). Sometimes stand on the left side.
+- **Questions** ("what don't we know?"): shrug + worried.
+- **Wide scenes** (landscapes, towns, establishing shots): step out of frame about half the time; the drawing gets the whole screen.
+- **Quiet beats** (deaths, tragedy): no gestures, no staff. Still and calm, or off screen.
+- **Spend a real move about once a minute** instead of pointing: cane lean for "long ago", fishing-rod for lists, twirl for a re-hook,
+  reaction drop for a busted myth (never deaths), vault exit/back between eras. Pick the one that fits the line, not at random.
+- Check: in a contact sheet of a film, the narrator should be doing at least four different things per row, and the staff should
+  touch something in no more than one or two frames per row.
+
+### Menu to suggest (or use yourself) when a film feels flat
+- **React, don't explain**: eyebrows up at a big number, a slow nod at a sad fact, a tiny double-take on a twist.
+- **Use the props**: lean on the staff, sit on the date tag, hang a chip on the crook, peek from behind a card.
+- **Move in space**: walk on from the side at a new era, stand on the left for a scene that opens to the right, step out for wide shots.
+- **Interact with the scene**: hold up a lantern in a night scene, shield his eyes at a bright flash, tip his turban at a saint.
+- **Silence**: on the heaviest line, he simply lowers his head. Nothing else.
 
 ## Placement rules
 

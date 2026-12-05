@@ -9,6 +9,7 @@ Read these before your first video: `docs/STYLE.md` (the look and the rules), `d
 ## Standing pacing and style rules (creator's, Nov 2026; details in docs/PLAYBOOK.md §7b, §7c, §9)
 - **Pacing:** the first minute changes picture every **1.8 s** (54 frames); afterwards something changes every **2.5 s** (75 frames). Use `cuts([...])`. Skill: `mrbeast-hooks-and-cuts`.
 - **Hook:** MrBeast-style, a familiar thing first; never "stay to the end"; no "Part N" or chapter cards (thin era timeline bar only).
+- **Narrator variety (Dec 2026):** pointing with the staff only on KEY parts (a number, document, name or pin), about 1 in 5; otherwise rotate poses and moves, step out on wide scenes, stand still on quiet beats. Use `engine/narrator.ts` (`narrator-moves` → Variety rules). Pointing every shot is "monotonous and annoying".
 - **Story, not captions:** every caption is a scene (place, characters acting, props); text is only a small chip. The narrator does varied playful stunts on every HOST beat and about every third story beat (`narrator-moves`). No stunts or gags on quiet/tragedy beats, nothing graphic.
 - **Real pictures:** only as labelled evidence, 2.5 s at most, narrator points with the staff (`real-footage-editing`).
 - **Maps:** always GIS, never drawn by hand (`qgis-maps`).
