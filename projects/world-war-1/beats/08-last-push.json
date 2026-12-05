@@ -1,0 +1,294 @@
+{
+ "title": "Last Push",
+ "sections": [
+  {
+   "title": "Last Push",
+   "card": false,
+   "beats": [
+    {
+     "id": "c233",
+     "shot": "k233",
+     "type": "INSERT",
+     "text": "In March 1918, Germany throws everything at the Allies.",
+     "date": null
+    },
+    {
+     "id": "c234",
+     "shot": "k234",
+     "type": "INSERT",
+     "text": "Fresh troops from the east, new tactics, small, fast assault squads",
+     "date": null,
+     "sfx": [
+      [
+       "pops",
+       20,
+       0.4
+      ],
+      [
+       "gallop",
+       0,
+       0.3
+      ]
+     ]
+    },
+    {
+     "id": "c235",
+     "shot": "k235",
+     "type": "INSERT",
+     "text": "that slip through weak spots instead of charging in long lines.",
+     "date": null
+    },
+    {
+     "id": "c236",
+     "shot": "k236",
+     "type": "INSERT",
+     "text": "A giant gun even shells Paris from more than 100 kilometers away.",
+     "date": null
+    },
+    {
+     "id": "c237",
+     "shot": "k237",
+     "type": "INSERT",
+     "text": "And for a few weeks, it works.",
+     "date": null
+    },
+    {
+     "id": "c238",
+     "shot": "k238",
+     "type": "INSERT",
+     "text": "The Germans move forward further than anyone had in years.",
+     "date": null
+    },
+    {
+     "id": "c239",
+     "shot": "k239",
+     "type": "INSERT",
+     "text": "Paris is in range again, but they've outrun their supplies.",
+     "date": null
+    },
+    {
+     "id": "c240",
+     "shot": "k240",
+     "type": "INSERT",
+     "text": "Their soldiers are exhausted and hungry.",
+     "date": null
+    },
+    {
+     "id": "c241",
+     "shot": "k241",
+     "type": "STORY",
+     "text": "Some stop advancing just to loot Allied food stores.",
+     "date": null
+    },
+    {
+     "id": "c242",
+     "shot": "k242",
+     "type": "STORY",
+     "text": "Amazed at how much the enemy has to eat.",
+     "date": null
+    },
+    {
+     "id": "c243",
+     "shot": "k243",
+     "type": "STORY",
+     "text": "Back home, Germany is starving under a British naval blockade",
+     "date": null
+    },
+    {
+     "id": "c244",
+     "shot": "k244",
+     "type": "STORY",
+     "text": "and now the Americans are arriving.",
+     "date": null
+    },
+    {
+     "id": "c245",
+     "shot": "k245",
+     "type": "STORY",
+     "text": "10,000 a day.",
+     "date": null
+    },
+    {
+     "id": "c246",
+     "shot": "k246",
+     "type": "INSERT",
+     "text": "On the 8th of August, the Allies strike back near Amiens",
+     "date": null
+    },
+    {
+     "id": "c247",
+     "shot": "k247",
+     "type": "INSERT",
+     "text": "with tanks, planes and infantry working together.",
+     "date": null,
+     "sfx": [
+      [
+       "pops",
+       10,
+       0.45
+      ],
+      [
+       "rumble",
+       0,
+       0.4
+      ],
+      [
+       "pops",
+       60,
+       0.45
+      ]
+     ]
+    },
+    {
+     "id": "c248",
+     "shot": "k248",
+     "type": "INSERT",
+     "text": "Thousands of Germans surrender.",
+     "date": null
+    },
+    {
+     "id": "c249",
+     "shot": "k249",
+     "type": "INSERT",
+     "text": "Germany's top general calls it the Black Day of the German Army.",
+     "date": null
+    },
+    {
+     "id": "c250",
+     "shot": "k250",
+     "type": "INSERT",
+     "text": "For the next 100 days, the Allies push and push.",
+     "date": null
+    },
+    {
+     "id": "c251",
+     "shot": "k251",
+     "type": "INSERT",
+     "text": "Germany's friends collapse one by one, Bulgaria,",
+     "date": null
+    },
+    {
+     "id": "c252",
+     "shot": "k252",
+     "type": "INSERT",
+     "text": "the Ottoman Empire, Austria-Hungary.",
+     "date": null
+    },
+    {
+     "id": "c253",
+     "shot": "k253",
+     "type": "STORY",
+     "text": "And then a new enemy appears",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c254",
+     "shot": "k254",
+     "type": "STORY",
+     "text": "that doesn't care about sides at all, a flu.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c255",
+     "shot": "k255",
+     "type": "STORY",
+     "text": "It's called the Spanish flu, not because it came from Spain,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c256",
+     "shot": "k256",
+     "type": "STORY",
+     "text": "but because neutral Spain was the only country printing",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c257",
+     "shot": "k257",
+     "type": "STORY",
+     "text": "honest news about it.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c258",
+     "shot": "k258",
+     "type": "STORY",
+     "text": "It spreads through crowded camps and troop ships",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c259",
+     "shot": "k259",
+     "type": "STORY",
+     "text": "and then around the world.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c260",
+     "shot": "k260",
+     "type": "STORY",
+     "text": "By the time it's over, it has killed tens of millions of people,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c261",
+     "shot": "k261",
+     "type": "STORY",
+     "text": "more than the war itself.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c262",
+     "shot": "k262",
+     "type": "STORY",
+     "text": "In Germany, sailors refuse orders.",
+     "date": null
+    },
+    {
+     "id": "c263",
+     "shot": "k263",
+     "type": "STORY",
+     "text": "Workers strike.",
+     "date": null
+    },
+    {
+     "id": "c264",
+     "shot": "k264",
+     "type": "STORY",
+     "text": "The Kaiser's own generals tell him the army won't follow him anymore.",
+     "date": null
+    },
+    {
+     "id": "c265",
+     "shot": "k265",
+     "type": "STORY",
+     "text": "On the 9th of November, Kaiser Wilhelm gives up his throne",
+     "date": null
+    },
+    {
+     "id": "c266",
+     "shot": "k266",
+     "type": "STORY",
+     "text": "and flees to the Netherlands.",
+     "date": null
+    },
+    {
+     "id": "c267",
+     "shot": "k267",
+     "type": "STORY",
+     "text": "Two cousins down. Two days later,",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

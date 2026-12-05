@@ -1,0 +1,514 @@
+{
+ "title": "Sarajevo",
+ "sections": [
+  {
+   "title": "Sarajevo",
+   "card": false,
+   "beats": [
+    {
+     "id": "c008",
+     "shot": "k008",
+     "type": "HOST",
+     "text": "Let's go back to the summer of *1914.*",
+     "date": null,
+     "sfx": [
+      [
+       "whoosh",
+       0,
+       0.5
+      ],
+      [
+       "ding",
+       "w:1914.",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c009",
+     "shot": "k009",
+     "type": "INSERT",
+     "text": "Europe looks unstoppable.",
+     "date": null
+    },
+    {
+     "id": "c010",
+     "shot": "k010",
+     "type": "INSERT",
+     "text": "It runs most of the planet, Britain alone, rules about a quarter of the world's land,",
+     "date": null
+    },
+    {
+     "id": "c011",
+     "shot": "k011",
+     "type": "INSERT",
+     "text": "trains cross whole continents, telephones ring in rich homes.",
+     "date": null,
+     "sfx": [
+      [
+       "blip",
+       "w:telephones",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c012",
+     "shot": "k012",
+     "type": "HOST",
+     "text": "People honestly believe a big war between modern nations is now impossible.",
+     "date": null
+    },
+    {
+     "id": "c013",
+     "shot": "k013",
+     "type": "HOST",
+     "text": "Too expensive, too connected, too civilized.",
+     "date": null,
+     "sfx": [
+      [
+       "pop",
+       "w:expensive,",
+       0.4
+      ],
+      [
+       "pop",
+       "w:connected,",
+       0.4
+      ],
+      [
+       "pop",
+       "w:civilized.",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c014",
+     "shot": "k014",
+     "type": "HOST",
+     "text": "And here's the funny part.",
+     "date": null
+    },
+    {
+     "id": "c015",
+     "shot": "k015",
+     "type": "HOST",
+     "text": "Three of the most powerful men in Europe are *family.*",
+     "date": null,
+     "sfx": [
+      [
+       "ding",
+       "w:family.",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c016",
+     "shot": "k016",
+     "type": "INSERT",
+     "text": "King George V of Britain, Kaiser Wilhelm II of Germany,",
+     "date": null
+    },
+    {
+     "id": "c017",
+     "shot": "k017",
+     "type": "INSERT",
+     "text": "and Tsar Nicholas II of Russia.",
+     "date": null
+    },
+    {
+     "id": "c018",
+     "shot": "k018",
+     "type": "INSERT",
+     "text": "George and Wilhelm are first cousins, both grandsons of Queen Victoria.",
+     "date": null
+    },
+    {
+     "id": "c019",
+     "shot": "k019",
+     "type": "INSERT",
+     "text": "George and Nicholas are first cousins, too.",
+     "date": null
+    },
+    {
+     "id": "c020",
+     "shot": "k020",
+     "type": "INSERT",
+     "text": "And they look so alike that people mix them up in photos.",
+     "date": null
+    },
+    {
+     "id": "c021",
+     "shot": "k021",
+     "type": "INSERT",
+     "text": "Wilhelm and Nicholas write to each other in English and sign their letters,",
+     "date": null
+    },
+    {
+     "id": "c022",
+     "shot": "k022",
+     "type": "INSERT",
+     "text": "Willy and Nicky.",
+     "date": null,
+     "sfx": [
+      [
+       "paper",
+       0,
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c023",
+     "shot": "k023",
+     "type": "HOST",
+     "text": "Remember these three cousins.",
+     "date": null
+    },
+    {
+     "id": "c024",
+     "shot": "k024",
+     "type": "HOST",
+     "text": "In four years, only *one* of them will still have a throne because underneath the family",
+     "date": null
+    },
+    {
+     "id": "c025",
+     "shot": "k025",
+     "type": "INSERT",
+     "text": "photos Europe has split into two teams.",
+     "date": null
+    },
+    {
+     "id": "c026",
+     "shot": "k026",
+     "type": "INSERT",
+     "text": "On one side, Germany and Austria-Hungary, with Italy loosely attached.",
+     "date": null,
+     "sfx": [
+      [
+       "pop",
+       "w:Germany",
+       0.4
+      ],
+      [
+       "pop",
+       "w:Austria-Hungary,",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c027",
+     "shot": "k027",
+     "type": "INSERT",
+     "text": "On the other France and Russia, with Britain leaning in, each team has promised to protect",
+     "date": null,
+     "sfx": [
+      [
+       "pop",
+       "w:France",
+       0.4
+      ],
+      [
+       "pop",
+       "w:Russia,",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c028",
+     "shot": "k028",
+     "type": "INSERT",
+     "text": "its friends, which sound safe.",
+     "date": null
+    },
+    {
+     "id": "c029",
+     "shot": "k029",
+     "type": "HOST",
+     "text": "Until you realize it works like a row of *dominoes.*",
+     "date": null
+    },
+    {
+     "id": "c030",
+     "shot": "k030",
+     "type": "HOST",
+     "text": "Knock over one and the whole row goes.",
+     "date": null,
+     "sfx": [
+      [
+       "thud",
+       "w:Knock",
+       0.5
+      ],
+      [
+       "ticks",
+       "w:row",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c031",
+     "shot": "k031",
+     "type": "INSERT",
+     "text": "And there's one place where somebody is very likely to knock one over.",
+     "date": null
+    },
+    {
+     "id": "c032",
+     "shot": "k032",
+     "type": "INSERT",
+     "text": "The Balkans, a crowded corner of Southeast Europe where old empires are crumbling and",
+     "date": null
+    },
+    {
+     "id": "c033",
+     "shot": "k033",
+     "type": "INSERT",
+     "text": "young nations want more.",
+     "date": null
+    },
+    {
+     "id": "c034",
+     "shot": "k034",
+     "type": "INSERT",
+     "text": "Austria-Hungary has just grabbed a province there called Bosnia.",
+     "date": null
+    },
+    {
+     "id": "c035",
+     "shot": "k035",
+     "type": "INSERT",
+     "text": "Next door, the small kingdom of Serbia is furious because many of the people in Bosnia",
+     "date": null
+    },
+    {
+     "id": "c036",
+     "shot": "k036",
+     "type": "INSERT",
+     "text": "are Serbs, which brings us to the *28th* of June 1914.",
+     "date": null
+    },
+    {
+     "id": "c037",
+     "shot": "k037",
+     "type": "STORY",
+     "text": "Sarajevo, the capital of Bosnia. Archduke Franz Ferdinand, the heir to the throne of Austria-Hungary,",
+     "date": null,
+     "amb": "birds"
+    },
+    {
+     "id": "c038",
+     "shot": "k038",
+     "type": "STORY",
+     "text": "arrives with his wife Sophie.",
+     "date": null,
+     "amb": "birds"
+    },
+    {
+     "id": "c039",
+     "shot": "k039",
+     "type": "STORY",
+     "text": "It's their wedding *anniversary.*",
+     "date": null,
+     "amb": "birds"
+    },
+    {
+     "id": "c040",
+     "shot": "k040",
+     "type": "STORY",
+     "text": "They ride through the city in an open-top car, slowly, waving to the crowds.",
+     "date": null,
+     "amb": "birds",
+     "sfx": [
+      [
+       "gallop",
+       0,
+       0.2
+      ]
+     ]
+    },
+    {
+     "id": "c041",
+     "shot": "k041",
+     "type": "STORY",
+     "text": "Hidden in those crowds are six young men with bombs and pistols, Bosnian Serbs, helped",
+     "date": null
+    },
+    {
+     "id": "c042",
+     "shot": "k042",
+     "type": "STORY",
+     "text": "by a secret Serbian nationalist group called the Black Hand.",
+     "date": null
+    },
+    {
+     "id": "c043",
+     "shot": "k043",
+     "type": "STORY",
+     "text": "The first one throws a *bomb.*",
+     "date": null,
+     "sfx": [
+      [
+       "whoosh",
+       "w:throws",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c044",
+     "shot": "k044",
+     "type": "STORY",
+     "text": "It bounces off the folded roof of the car and explodes under the car behind.",
+     "date": null,
+     "sfx": [
+      [
+       "boing",
+       "w:bounces",
+       0.5
+      ],
+      [
+       "thud",
+       "w:explodes",
+       0.6
+      ]
+     ]
+    },
+    {
+     "id": "c045",
+     "shot": "k045",
+     "type": "STORY",
+     "text": "People are hurt, but the Archduke is fine.",
+     "date": null
+    },
+    {
+     "id": "c046",
+     "shot": "k046",
+     "type": "STORY",
+     "text": "The plotters panic and scatter.",
+     "date": null,
+     "sfx": [
+      [
+       "slide_down",
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c047",
+     "shot": "k047",
+     "type": "STORY",
+     "text": "One of them, a 19-year-old named Gavrilo Princip, wanders off, thinking the plan has failed.",
+     "date": null
+    },
+    {
+     "id": "c048",
+     "shot": "k048",
+     "type": "STORY",
+     "text": "After a tense reception at the town hall, Franz Ferdinand decides to visit the wounded",
+     "date": null
+    },
+    {
+     "id": "c049",
+     "shot": "k049",
+     "type": "STORY",
+     "text": "in hospital.",
+     "date": null
+    },
+    {
+     "id": "c050",
+     "shot": "k050",
+     "type": "STORY",
+     "text": "The route is changed, but *nobody* tells the driver, so at the corner by the Latin Bridge,",
+     "date": null,
+     "sfx": [
+      [
+       "scribble",
+       "w:changed,",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c051",
+     "shot": "k051",
+     "type": "STORY",
+     "text": "the driver turns *right* onto the old route.",
+     "date": null,
+     "sfx": [
+      [
+       "boing",
+       "w:right",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c052",
+     "shot": "k052",
+     "type": "STORY",
+     "text": "Someone shouts that it's the wrong way.",
+     "date": null,
+     "sfx": [
+      [
+       "slam",
+       "w:wrong",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c053",
+     "shot": "k053",
+     "type": "STORY",
+     "text": "The driver stops and tries to *reverse.*",
+     "date": null,
+     "sfx": [
+      [
+       "slide_down",
+       "w:reverse.",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c054",
+     "shot": "k054",
+     "type": "STORY",
+     "text": "The car *stalls,* and standing a few steps away by pure chance is Gavrilo Princip.",
+     "date": null,
+     "sfx": [
+      [
+       "thud",
+       "w:stalls,",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c055",
+     "shot": "k055",
+     "type": "STORY",
+     "text": "He fires twice.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c056",
+     "shot": "k056",
+     "type": "STORY",
+     "text": "Franz Ferdinand and Sophie both die within the hour. One wrong turn, two shots.",
+     "date": null,
+     "quiet": true
+    }
+   ]
+  }
+ ]
+}

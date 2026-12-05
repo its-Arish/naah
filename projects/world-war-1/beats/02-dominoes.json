@@ -1,0 +1,362 @@
+{
+ "title": "Dominoes",
+ "sections": [
+  {
+   "title": "Dominoes",
+   "card": false,
+   "beats": [
+    {
+     "id": "c057",
+     "shot": "k057",
+     "type": "STORY",
+     "text": "And now, the dominoes. Austria-Hungary blames Serbia.",
+     "date": null
+    },
+    {
+     "id": "c058",
+     "shot": "k058",
+     "type": "STORY",
+     "text": "Before doing anything, it asks Germany one question.",
+     "date": null
+    },
+    {
+     "id": "c059",
+     "shot": "k059",
+     "type": "STORY",
+     "text": "If Russia steps in to protect Serbia, will you back us?",
+     "date": null
+    },
+    {
+     "id": "c060",
+     "shot": "k060",
+     "type": "STORY",
+     "text": "And Germany says yes. Whatever you decide, we're with you.",
+     "date": null,
+     "sfx": [
+      [
+       "pop",
+       "w:yes.",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c061",
+     "shot": "k061",
+     "type": "STORY",
+     "text": "Historians call it the blank cheque. So Austria-Hungary sends Serbia a list of demands, written",
+     "date": null
+    },
+    {
+     "id": "c062",
+     "shot": "k062",
+     "type": "STORY",
+     "text": "to be almost impossible to accept.",
+     "date": null
+    },
+    {
+     "id": "c063",
+     "shot": "k063",
+     "type": "STORY",
+     "text": "Serbia accepts nearly all of them anyway.",
+     "date": null
+    },
+    {
+     "id": "c064",
+     "shot": "k064",
+     "type": "STORY",
+     "text": "Even the Kaiser reads the reply and says the reason for war is gone, too late.",
+     "date": null
+    },
+    {
+     "id": "c065",
+     "shot": "k065",
+     "type": "HOST",
+     "text": "On 28 July, exactly one month after Sarajevo, Austria-Hungary declares war on Serbia.",
+     "date": null
+    },
+    {
+     "id": "c066",
+     "shot": "k066",
+     "type": "HOST",
+     "text": "Domino one. Russia begins to mobilise its huge army to protect Serbia.",
+     "date": null
+    },
+    {
+     "id": "c067",
+     "shot": "k067",
+     "type": "HOST",
+     "text": "Domino two. Now the cousins start texting, 1914 style. Willy sends Nicky a telegram.",
+     "date": null
+    },
+    {
+     "id": "c068",
+     "shot": "k068",
+     "type": "HOST",
+     "text": "Please stop your army. Nicky sends one back. Please stop your ally.",
+     "date": null
+    },
+    {
+     "id": "c069",
+     "shot": "k069",
+     "type": "HOST",
+     "text": "Both of them sign off with love. Neither of them stops. Germany declares war on Russia.",
+     "date": null
+    },
+    {
+     "id": "c070",
+     "shot": "k070",
+     "type": "HOST",
+     "text": "Domino three. Two days later, it declares war on Russia's friend, France.",
+     "date": null
+    },
+    {
+     "id": "c071",
+     "shot": "k071",
+     "type": "INSERT",
+     "text": "Domino four. But Germany has a problem. It's stuck between two enemies, France in the west",
+     "date": null
+    },
+    {
+     "id": "c072",
+     "shot": "k072",
+     "type": "INSERT",
+     "text": "and Russia in the East.",
+     "date": null
+    },
+    {
+     "id": "c073",
+     "shot": "k073",
+     "type": "INSERT",
+     "text": "So years earlier its generals wrote a plan. Knock out France fast, in about six weeks, before",
+     "date": null
+    },
+    {
+     "id": "c074",
+     "shot": "k074",
+     "type": "INSERT",
+     "text": "slow giant Russia is ready, then turn around and deal with Russia.",
+     "date": null
+    },
+    {
+     "id": "c075",
+     "shot": "k075",
+     "type": "INSERT",
+     "text": "The fastest way into France, not through the heavy French forts, through Belgium.",
+     "date": null
+    },
+    {
+     "id": "c076",
+     "shot": "k076",
+     "type": "INSERT",
+     "text": "A small neutral country that Britain had promised back in 1839 to protect, on the 4th of August",
+     "date": null
+    },
+    {
+     "id": "c077",
+     "shot": "k077",
+     "type": "INSERT",
+     "text": "German soldiers march into Belgium.",
+     "date": null,
+     "sfx": [
+      [
+       "drum",
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c078",
+     "shot": "k078",
+     "type": "INSERT",
+     "text": "That same day Britain declares war on Germany.",
+     "date": null
+    },
+    {
+     "id": "c079",
+     "shot": "k079",
+     "type": "INSERT",
+     "text": "The German Chancellor can't believe Britain would go to war over that old promise, he calls",
+     "date": null
+    },
+    {
+     "id": "c080",
+     "shot": "k080",
+     "type": "INSERT",
+     "text": "the treaty a scrap of paper. Domino five.",
+     "date": null
+    },
+    {
+     "id": "c081",
+     "shot": "k081",
+     "type": "INSERT",
+     "text": "And when Britain falls, so does its empire, India, Canada, Australia, New Zealand, South",
+     "date": null
+    },
+    {
+     "id": "c082",
+     "shot": "k082",
+     "type": "INSERT",
+     "text": "Africa.",
+     "date": null
+    },
+    {
+     "id": "c083",
+     "shot": "k083",
+     "type": "INSERT",
+     "text": "Within weeks Japan joins one side, by November the Ottoman Empire joins the other, a family",
+     "date": null
+    },
+    {
+     "id": "c084",
+     "shot": "k084",
+     "type": "INSERT",
+     "text": "argument in the Balkans has become a world war.",
+     "date": null
+    },
+    {
+     "id": "c085",
+     "shot": "k085",
+     "type": "STORY",
+     "text": "And almost everyone is happy about it, crowds cheer in Berlin, Paris and London, young men",
+     "date": null
+    },
+    {
+     "id": "c086",
+     "shot": "k086",
+     "type": "STORY",
+     "text": "rush to sign up, afraid they'll miss the adventure.",
+     "date": null
+    },
+    {
+     "id": "c087",
+     "shot": "k087",
+     "type": "STORY",
+     "text": "Everyone says the same thing. It'll be over by Christmas. At first, the German plan works.",
+     "date": null
+    },
+    {
+     "id": "c088",
+     "shot": "k088",
+     "type": "INSERT",
+     "text": "Their armies sweep through Belgium and into France, by early September, they're close enough",
+     "date": null
+    },
+    {
+     "id": "c089",
+     "shot": "k089",
+     "type": "INSERT",
+     "text": "to Paris to see the city in the distance.",
+     "date": null
+    },
+    {
+     "id": "c090",
+     "shot": "k090",
+     "type": "INSERT",
+     "text": "The French government packs up and leaves, then, at the River Marne, the French and British",
+     "date": null
+    },
+    {
+     "id": "c091",
+     "shot": "k091",
+     "type": "INSERT",
+     "text": "stop them.",
+     "date": null
+    },
+    {
+     "id": "c092",
+     "shot": "k092",
+     "type": "INSERT",
+     "text": "Paris even sends soldiers to the front in about 600 taxis, meters running. The Germans",
+     "date": null
+    },
+    {
+     "id": "c093",
+     "shot": "k093",
+     "type": "STORY",
+     "text": "pull back, and this is where everything changes, both sides start digging, holes become ditches,",
+     "date": null
+    },
+    {
+     "id": "c094",
+     "shot": "k094",
+     "type": "STORY",
+     "text": "ditches become trenches.",
+     "date": null
+    },
+    {
+     "id": "c095",
+     "shot": "k095",
+     "type": "STORY",
+     "text": "Each side tries to get around the other's end, and the other side digs faster.",
+     "date": null
+    },
+    {
+     "id": "c096",
+     "shot": "k096",
+     "type": "INSERT",
+     "text": "Within a few months there's a line of trenches running about 700 kilometers, from the beaches",
+     "date": null
+    },
+    {
+     "id": "c097",
+     "shot": "k097",
+     "type": "INSERT",
+     "text": "of the North Sea all the way to the mountains of Switzerland, machine guns, barbed wire and",
+     "date": null,
+     "sfx": [
+      [
+       "pops",
+       "w:machine",
+       0.5
+      ],
+      [
+       "pops",
+       "w:barbed",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c098",
+     "shot": "k098",
+     "type": "INSERT",
+     "text": "artillery now make attacking almost suicidal.",
+     "date": null,
+     "sfx": [
+      [
+       "pops",
+       6,
+       0.5
+      ],
+      [
+       "pops",
+       40,
+       0.5
+      ],
+      [
+       "pops",
+       80,
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c099",
+     "shot": "k099",
+     "type": "INSERT",
+     "text": "Defending is easy, moving forward is nearly impossible, the war of quick charges and shining",
+     "date": null
+    },
+    {
+     "id": "c100",
+     "shot": "k100",
+     "type": "INSERT",
+     "text": "cavalry is over before Christmas, the war itself is not.",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

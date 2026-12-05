@@ -1,0 +1,203 @@
+{
+ "title": "Verdun & Somme",
+ "sections": [
+  {
+   "title": "Verdun & Somme",
+   "card": false,
+   "beats": [
+    {
+     "id": "c156",
+     "shot": "k156",
+     "type": "HOST",
+     "text": "By 1916, the generals had a new idea.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c157",
+     "shot": "k157",
+     "type": "HOST",
+     "text": "If you can't break through, just kill more of them than they kill of you.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c158",
+     "shot": "k158",
+     "type": "STORY",
+     "text": "In February, Germany attacks the French fortress city of Verdun.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c159",
+     "shot": "k159",
+     "type": "STORY",
+     "text": "The German commander later wrote that he wanted to bleed France white.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c160",
+     "shot": "k160",
+     "type": "STORY",
+     "text": "France's answer becomes a famous slogan.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c161",
+     "shot": "k161",
+     "type": "STORY",
+     "text": "They shall not pass. The battle lasts ten months.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c162",
+     "shot": "k162",
+     "type": "STORY",
+     "text": "Shells fall in millions.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c163",
+     "shot": "k163",
+     "type": "STORY",
+     "text": "Whole villages disappear and never come back.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c164",
+     "shot": "k164",
+     "type": "STORY",
+     "text": "Around 300,000 men die.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c165",
+     "shot": "k165",
+     "type": "STORY",
+     "text": "At the end, the front line has barely moved.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c166",
+     "shot": "k166",
+     "type": "STORY",
+     "text": "To take pressure off Verdun, the British and French attack along a river further north.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c167",
+     "shot": "k167",
+     "type": "STORY",
+     "text": "The Somme. For a week, British guns fire more than a million and a half shells at the German",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c168",
+     "shot": "k168",
+     "type": "STORY",
+     "text": "lines.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c169",
+     "shot": "k169",
+     "type": "STORY",
+     "text": "The generals tell the men the enemy will be wiped out.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c170",
+     "shot": "k170",
+     "type": "STORY",
+     "text": "They can practically walk across.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c171",
+     "shot": "k171",
+     "type": "STORY",
+     "text": "On the 1st of July, 1916, at 7:30 in the morning, whistles blow and the men climb out.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c172",
+     "shot": "k172",
+     "type": "STORY",
+     "text": "But the Germans had been sheltering in deep dugouts.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c173",
+     "shot": "k173",
+     "type": "STORY",
+     "text": "When the shelling stops, they climb up, set up their machine guns and start firing.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c174",
+     "shot": "k174",
+     "type": "STORY",
+     "text": "On that 1st day, the British army suffers about 57,000 casualties.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c175",
+     "shot": "k175",
+     "type": "STORY",
+     "text": "Nearly 20,000 men are killed.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c176",
+     "shot": "k176",
+     "type": "STORY",
+     "text": "In a single day.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c177",
+     "shot": "k177",
+     "type": "STORY",
+     "text": "It is still the worst day in the history of the British army.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c178",
+     "shot": "k178",
+     "type": "STORY",
+     "text": "The Battle of the Somme goes on until November.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c179",
+     "shot": "k179",
+     "type": "STORY",
+     "text": "By the end, more than a million men are dead or wounded, the Allies gain about 10 kilometers.",
+     "date": null,
+     "quiet": true
+    }
+   ]
+  }
+ ]
+}

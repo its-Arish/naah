@@ -1,0 +1,139 @@
+{
+ "title": "Armistice",
+ "sections": [
+  {
+   "title": "Armistice",
+   "card": false,
+   "beats": [
+    {
+     "id": "c268",
+     "shot": "k268",
+     "type": "STORY",
+     "text": "in a railway carriage in a forest north of Paris,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c269",
+     "shot": "k269",
+     "type": "STORY",
+     "text": "German officials sign the armistice.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c270",
+     "shot": "k270",
+     "type": "STORY",
+     "text": "It's just after five in the morning,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c271",
+     "shot": "k271",
+     "type": "STORY",
+     "text": "but the guns won't stop until 11 o'clock.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c272",
+     "shot": "k272",
+     "type": "STORY",
+     "text": "The 11th hour of the 11th day of the 11th month.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c273",
+     "shot": "k273",
+     "type": "STORY",
+     "text": "So for six more hours, the war keeps going.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c274",
+     "shot": "k274",
+     "type": "STORY",
+     "text": "Nearly 3,000 more men are killed that morning.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c275",
+     "shot": "k275",
+     "type": "STORY",
+     "text": "One of them is an American soldier",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c276",
+     "shot": "k276",
+     "type": "STORY",
+     "text": "from Baltimore named Henry Gunther.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c277",
+     "shot": "k277",
+     "type": "STORY",
+     "text": "At 1 minute to 11, he charges toward a German machine gun.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c278",
+     "shot": "k278",
+     "type": "STORY",
+     "text": "The Germans, who know the war is about to end,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c279",
+     "shot": "k279",
+     "type": "STORY",
+     "text": "try to wave him back.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c280",
+     "shot": "k280",
+     "type": "STORY",
+     "text": "He keeps going.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c281",
+     "shot": "k281",
+     "type": "STORY",
+     "text": "He is killed at 10:59. At 11 o'clock, the guns stop.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c282",
+     "shot": "k282",
+     "type": "STORY",
+     "text": "After four years, three months and two weeks,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c283",
+     "shot": "k283",
+     "type": "STORY",
+     "text": "there is silence.",
+     "date": null,
+     "quiet": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{ "title": "x", "sections": [ { "title": "x", "card": false, "beats": [
+ { "id": "a", "shot": "erased", "type": "INSERT", "date": null, "hold": 1, "text": "" },
+ { "id": "b", "shot": "night", "type": "INSERT", "date": null, "hold": 1, "text": "" },
+ { "id": "c", "shot": "forest", "type": "INSERT", "date": null, "hold": 1, "text": "" } ] } ] }

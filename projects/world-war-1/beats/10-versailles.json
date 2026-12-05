@@ -1,0 +1,631 @@
+{
+ "title": "Versailles",
+ "sections": [
+  {
+   "title": "Versailles",
+   "card": false,
+   "beats": [
+    {
+     "id": "c284",
+     "shot": "k284",
+     "type": "STORY",
+     "text": "The war is over.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c285",
+     "shot": "k285",
+     "type": "STORY",
+     "text": "And the world it leaves behind is almost unrecognizable.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c286",
+     "shot": "k286",
+     "type": "STORY",
+     "text": "Somewhere around 20 million people are dead.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c287",
+     "shot": "k287",
+     "type": "STORY",
+     "text": "Soldiers and civilians.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c288",
+     "shot": "k288",
+     "type": "STORY",
+     "text": "Another 20 million soldiers are wounded.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c289",
+     "shot": "k289",
+     "type": "STORY",
+     "text": "A whole generation of young men in France.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c290",
+     "shot": "k290",
+     "type": "STORY",
+     "text": "Britain and Germany is simply missing.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c291",
+     "shot": "k291",
+     "type": "INSERT",
+     "text": "And four great empires are gone.",
+     "date": null
+    },
+    {
+     "id": "c292",
+     "shot": "k292",
+     "type": "INSERT",
+     "text": "The German Empire, Austria-Hungary, the Russian Empire,",
+     "date": null
+    },
+    {
+     "id": "c293",
+     "shot": "k293",
+     "type": "INSERT",
+     "text": "the Ottoman Empire.",
+     "date": null
+    },
+    {
+     "id": "c294",
+     "shot": "k294",
+     "type": "INSERT",
+     "text": "All of them wiped off the map in four years.",
+     "date": null
+    },
+    {
+     "id": "c295",
+     "shot": "k295",
+     "type": "INSERT",
+     "text": "In their place, new countries appear.",
+     "date": null
+    },
+    {
+     "id": "c296",
+     "shot": "k296",
+     "type": "INSERT",
+     "text": "Poland, Czechoslovakia, Yugoslavia, Finland, Estonia, Latvia,",
+     "date": null
+    },
+    {
+     "id": "c297",
+     "shot": "k297",
+     "type": "INSERT",
+     "text": "Lithuania.",
+     "date": null
+    },
+    {
+     "id": "c298",
+     "shot": "k298",
+     "type": "INSERT",
+     "text": "In the Middle East, Britain and France split",
+     "date": null
+    },
+    {
+     "id": "c299",
+     "shot": "k299",
+     "type": "INSERT",
+     "text": "the old Ottoman lands between them,",
+     "date": null
+    },
+    {
+     "id": "c300",
+     "shot": "k300",
+     "type": "INSERT",
+     "text": "drawing borders that still shape the region today.",
+     "date": null
+    },
+    {
+     "id": "c301",
+     "shot": "k301",
+     "type": "INSERT",
+     "text": "During the war, Britain had made different promises",
+     "date": null
+    },
+    {
+     "id": "c302",
+     "shot": "k302",
+     "type": "INSERT",
+     "text": "to different people about the same land.",
+     "date": null
+    },
+    {
+     "id": "c303",
+     "shot": "k303",
+     "type": "INSERT",
+     "text": "Independence to the Arabs.",
+     "date": null
+    },
+    {
+     "id": "c304",
+     "shot": "k304",
+     "type": "INSERT",
+     "text": "A national home to the Jewish people in Palestine.",
+     "date": null
+    },
+    {
+     "id": "c305",
+     "shot": "k305",
+     "type": "INSERT",
+     "text": "Those promises collide for the next 100 years.",
+     "date": null
+    },
+    {
+     "id": "c306",
+     "shot": "k306",
+     "type": "STORY",
+     "text": "At home, everything has shifted too.",
+     "date": null
+    },
+    {
+     "id": "c307",
+     "shot": "k307",
+     "type": "STORY",
+     "text": "Women ran the factories, drove the ambulances",
+     "date": null
+    },
+    {
+     "id": "c308",
+     "shot": "k308",
+     "type": "STORY",
+     "text": "and built the shells.",
+     "date": null
+    },
+    {
+     "id": "c309",
+     "shot": "k309",
+     "type": "STORY",
+     "text": "Within a few years, women in Britain, America",
+     "date": null
+    },
+    {
+     "id": "c310",
+     "shot": "k310",
+     "type": "STORY",
+     "text": "and many other countries finally win the right to vote.",
+     "date": null
+    },
+    {
+     "id": "c311",
+     "shot": "k311",
+     "type": "STORY",
+     "text": "And your clock?",
+     "date": null
+    },
+    {
+     "id": "c312",
+     "shot": "k312",
+     "type": "STORY",
+     "text": "In 1916, Germany moved its clocks forwards",
+     "date": null
+    },
+    {
+     "id": "c313",
+     "shot": "k313",
+     "type": "STORY",
+     "text": "an hour to save coal for the war.",
+     "date": null
+    },
+    {
+     "id": "c314",
+     "shot": "k314",
+     "type": "STORY",
+     "text": "Britain copied it a few weeks later.",
+     "date": null
+    },
+    {
+     "id": "c315",
+     "shot": "k315",
+     "type": "STORY",
+     "text": "That's why your clock still jumps every spring.",
+     "date": null
+    },
+    {
+     "id": "c316",
+     "shot": "k316",
+     "type": "STORY",
+     "text": "Then comes the peace treaty.",
+     "date": null
+    },
+    {
+     "id": "c317",
+     "shot": "k317",
+     "type": "STORY",
+     "text": "On the 28th of June 1919,",
+     "date": null
+    },
+    {
+     "id": "c318",
+     "shot": "k318",
+     "type": "STORY",
+     "text": "exactly five years to the day after Sarajevo.",
+     "date": null
+    },
+    {
+     "id": "c319",
+     "shot": "k319",
+     "type": "STORY",
+     "text": "In the hall of mirrors at the palace of Versailles,",
+     "date": null
+    },
+    {
+     "id": "c320",
+     "shot": "k320",
+     "type": "STORY",
+     "text": "Germany isn't allowed to negotiate.",
+     "date": null
+    },
+    {
+     "id": "c321",
+     "shot": "k321",
+     "type": "STORY",
+     "text": "It has to accept the blame for the war.",
+     "date": null
+    },
+    {
+     "id": "c322",
+     "shot": "k322",
+     "type": "STORY",
+     "text": "It loses its colonies and big pieces of land.",
+     "date": null
+    },
+    {
+     "id": "c323",
+     "shot": "k323",
+     "type": "STORY",
+     "text": "Its army is cut to a hundred thousand men",
+     "date": null
+    },
+    {
+     "id": "c324",
+     "shot": "k324",
+     "type": "STORY",
+     "text": "and it has to pay.",
+     "date": null
+    },
+    {
+     "id": "c325",
+     "shot": "k325",
+     "type": "STORY",
+     "text": "A huge bill later set at 132 billion gold marks.",
+     "date": null
+    },
+    {
+     "id": "c326",
+     "shot": "k326",
+     "type": "STORY",
+     "text": "Germans call it a dictated peace.",
+     "date": null
+    },
+    {
+     "id": "c327",
+     "shot": "k327",
+     "type": "STORY",
+     "text": "They feel humiliated, cheated, betrayed.",
+     "date": null
+    },
+    {
+     "id": "c328",
+     "shot": "k328",
+     "type": "HOST",
+     "text": "And here's where our two questions meet.",
+     "date": null
+    },
+    {
+     "id": "c329",
+     "shot": "k329",
+     "type": "HOST",
+     "text": "How did one wrong turn kill 20 million people?",
+     "date": null
+    },
+    {
+     "id": "c330",
+     "shot": "k330",
+     "type": "HOST",
+     "text": "It didn't.",
+     "date": null
+    },
+    {
+     "id": "c331",
+     "shot": "k331",
+     "type": "HOST",
+     "text": "The wrong turn only fired the first shot.",
+     "date": null
+    },
+    {
+     "id": "c332",
+     "shot": "k332",
+     "type": "HOST",
+     "text": "It was the chain of promises behind it, the dominoes,",
+     "date": null
+    },
+    {
+     "id": "c333",
+     "shot": "k333",
+     "type": "HOST",
+     "text": "that turned one murder into a world war.",
+     "date": null
+    },
+    {
+     "id": "c334",
+     "shot": "k334",
+     "type": "STORY",
+     "text": "And why did the war to end all wars start the next one?",
+     "date": null
+    },
+    {
+     "id": "c335",
+     "shot": "k335",
+     "type": "STORY",
+     "text": "When the French general Ferdinand Foch saw the treaty,",
+     "date": null
+    },
+    {
+     "id": "c336",
+     "shot": "k336",
+     "type": "STORY",
+     "text": "he's reported to have said, this is not peace.",
+     "date": null
+    },
+    {
+     "id": "c337",
+     "shot": "k337",
+     "type": "STORY",
+     "text": "It's an armistice for 20 years.",
+     "date": null
+    },
+    {
+     "id": "c338",
+     "shot": "k338",
+     "type": "STORY",
+     "text": "He was off by about two months",
+     "date": null
+    },
+    {
+     "id": "c339",
+     "shot": "k339",
+     "type": "STORY",
+     "text": "because lying in a German army hospital",
+     "date": null
+    },
+    {
+     "id": "c340",
+     "shot": "k340",
+     "type": "STORY",
+     "text": "when the war ended,",
+     "date": null
+    },
+    {
+     "id": "c341",
+     "shot": "k341",
+     "type": "STORY",
+     "text": "temporarily blinded by a gas attack,",
+     "date": null
+    },
+    {
+     "id": "c342",
+     "shot": "k342",
+     "type": "STORY",
+     "text": "was a corporal who swore he'd never accept that defeat.",
+     "date": null
+    },
+    {
+     "id": "c343",
+     "shot": "k343",
+     "type": "STORY",
+     "text": "His name was Adolf Hitler.",
+     "date": null
+    },
+    {
+     "id": "c344",
+     "shot": "k344",
+     "type": "STORY",
+     "text": "20 years and two months after Versailles, he invades Poland.",
+     "date": null
+    },
+    {
+     "id": "c345",
+     "shot": "k345",
+     "type": "STORY",
+     "text": "And World War II begins.",
+     "date": null
+    },
+    {
+     "id": "c346",
+     "shot": "k346",
+     "type": "INSERT",
+     "text": "So what happened to our three cousins?",
+     "date": null
+    },
+    {
+     "id": "c347",
+     "shot": "k347",
+     "type": "INSERT",
+     "text": "Nicky lost his throne and in 1918,",
+     "date": null
+    },
+    {
+     "id": "c348",
+     "shot": "k348",
+     "type": "INSERT",
+     "text": "he and his family were killed by the Bolsheviks.",
+     "date": null
+    },
+    {
+     "id": "c349",
+     "shot": "k349",
+     "type": "INSERT",
+     "text": "Willy lived out his life in exile in the Netherlands,",
+     "date": null
+    },
+    {
+     "id": "c350",
+     "shot": "k350",
+     "type": "INSERT",
+     "text": "spending his days chopping down trees.",
+     "date": null
+    },
+    {
+     "id": "c351",
+     "shot": "k351",
+     "type": "INSERT",
+     "text": "And George, the cousin who changed his name, kept his crown.",
+     "date": null
+    },
+    {
+     "id": "c352",
+     "shot": "k352",
+     "type": "INSERT",
+     "text": "His granddaughter became Queen Elizabeth II.",
+     "date": null
+    },
+    {
+     "id": "c353",
+     "shot": "k353",
+     "type": "INSERT",
+     "text": "His great-great-grandson is in line to the throne today.",
+     "date": null
+    },
+    {
+     "id": "c354",
+     "shot": "k354",
+     "type": "INSERT",
+     "text": "And that giant bill from Versailles,",
+     "date": null
+    },
+    {
+     "id": "c355",
+     "shot": "k355",
+     "type": "INSERT",
+     "text": "Germany kept paying off loans connected to it,",
+     "date": null
+    },
+    {
+     "id": "c356",
+     "shot": "k356",
+     "type": "INSERT",
+     "text": "on and off for decades.",
+     "date": null
+    },
+    {
+     "id": "c357",
+     "shot": "k357",
+     "type": "INSERT",
+     "text": "The final payment was made on the 3rd of October 2010.",
+     "date": null
+    },
+    {
+     "id": "c358",
+     "shot": "k358",
+     "type": "INSERT",
+     "text": "92 years after the guns went quiet,",
+     "date": null
+    },
+    {
+     "id": "c359",
+     "shot": "k359",
+     "type": "STORY",
+     "text": "but here's what most people never notice.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c360",
+     "shot": "k360",
+     "type": "STORY",
+     "text": "Every year, on the 11th of November,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c361",
+     "shot": "k361",
+     "type": "STORY",
+     "text": "at 11 o'clock, millions of people around the world",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c362",
+     "shot": "k362",
+     "type": "STORY",
+     "text": "stop and stand in silence.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c363",
+     "shot": "k363",
+     "type": "STORY",
+     "text": "Shops pause, traffic waits.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c364",
+     "shot": "k364",
+     "type": "STORY",
+     "text": "People pin red poppies to their coats,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c365",
+     "shot": "k365",
+     "type": "STORY",
+     "text": "because poppies were the first flowers",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c366",
+     "shot": "k366",
+     "type": "STORY",
+     "text": "to grow back on the battlefields.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c367",
+     "shot": "k367",
+     "type": "STORY",
+     "text": "So next time you check the watch on your wrist",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c368",
+     "shot": "k368",
+     "type": "STORY",
+     "text": "at 11 o'clock, you'll know exactly",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c369",
+     "shot": "k369",
+     "type": "STORY",
+     "text": "why the world goes quiet.",
+     "date": null,
+     "quiet": true
+    }
+   ]
+  }
+ ]
+}

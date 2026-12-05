@@ -1,0 +1,218 @@
+{
+ "title": "Gallipoli",
+ "sections": [
+  {
+   "title": "Gallipoli",
+   "card": false,
+   "beats": [
+    {
+     "id": "c132",
+     "shot": "k132",
+     "type": "STORY",
+     "text": "Attack Germany's friend, the Ottoman Empire, through a narrow strip of sea near Constantinople,",
+     "date": null,
+     "amb": "waves"
+    },
+    {
+     "id": "c133",
+     "shot": "k133",
+     "type": "STORY",
+     "text": "at a place called Gallipoli, on the 25th of April 1915, British, French, Indian and",
+     "date": null,
+     "amb": "waves"
+    },
+    {
+     "id": "c134",
+     "shot": "k134",
+     "type": "STORY",
+     "text": "Anzac troops from Australia and New Zealand land on the beaches.",
+     "date": null,
+     "amb": "waves"
+    },
+    {
+     "id": "c135",
+     "shot": "k135",
+     "type": "STORY",
+     "text": "It's a disaster.",
+     "date": null,
+     "amb": "waves"
+    },
+    {
+     "id": "c136",
+     "shot": "k136",
+     "type": "STORY",
+     "text": "They come ashore in the wrong spots, under steep cliffs, with Ottoman soldiers firing",
+     "date": null,
+     "amb": "waves",
+     "sfx": [
+      [
+       "pops",
+       6,
+       0.5
+      ],
+      [
+       "pops",
+       50,
+       0.5
+      ],
+      [
+       "pops",
+       100,
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c137",
+     "shot": "k137",
+     "type": "STORY",
+     "text": "down on them.",
+     "date": null,
+     "amb": "waves",
+     "sfx": [
+      [
+       "pops",
+       4,
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c138",
+     "shot": "k138",
+     "type": "STORY",
+     "text": "The Ottoman officer named Mustafa Kemal tells his men he isn't ordering them to attack,",
+     "date": null
+    },
+    {
+     "id": "c139",
+     "shot": "k139",
+     "type": "STORY",
+     "text": "he's ordering them to die, so others can take their place.",
+     "date": null
+    },
+    {
+     "id": "c140",
+     "shot": "k140",
+     "type": "STORY",
+     "text": "They hold. The fighting drags on for eight months in heat, flies and disease.",
+     "date": null
+    },
+    {
+     "id": "c141",
+     "shot": "k141",
+     "type": "STORY",
+     "text": "Then the Allies sneak away in the night.",
+     "date": null
+    },
+    {
+     "id": "c142",
+     "shot": "k142",
+     "type": "STORY",
+     "text": "More than 100,000 men are dead.",
+     "date": null
+    },
+    {
+     "id": "c143",
+     "shot": "k143",
+     "type": "STORY",
+     "text": "Australia and New Zealand still remember the landing every year on the 25th of April,",
+     "date": null
+    },
+    {
+     "id": "c144",
+     "shot": "k144",
+     "type": "STORY",
+     "text": "Anzac Day.",
+     "date": null
+    },
+    {
+     "id": "c145",
+     "shot": "k145",
+     "type": "STORY",
+     "text": "And Mustafa Kemal, he becomes the founder of modern Turkey.",
+     "date": null
+    },
+    {
+     "id": "c146",
+     "shot": "k146",
+     "type": "STORY",
+     "text": "Ataturk.",
+     "date": null
+    },
+    {
+     "id": "c147",
+     "shot": "k147",
+     "type": "STORY",
+     "text": "That same year, a German submarine sinks the British ocean liner Lusitania off the coast of Ireland.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c148",
+     "shot": "k148",
+     "type": "STORY",
+     "text": "Nearly 1200 people drown, including more than 100 Americans.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c149",
+     "shot": "k149",
+     "type": "STORY",
+     "text": "America is furious, but it stays out of the war.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c150",
+     "shot": "k150",
+     "type": "STORY",
+     "text": "For now, and inside the Ottoman Empire, something far darker begins.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c151",
+     "shot": "k151",
+     "type": "STORY",
+     "text": "In 1915, its government deports Armenians from their homes in long death marches into",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c152",
+     "shot": "k152",
+     "type": "STORY",
+     "text": "the desert.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c153",
+     "shot": "k153",
+     "type": "STORY",
+     "text": "Hundreds of thousands die by most estimates over a million.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c154",
+     "shot": "k154",
+     "type": "STORY",
+     "text": "Most historians call it a genocide.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c155",
+     "shot": "k155",
+     "type": "STORY",
+     "text": "Turkey's government still disputes that word.",
+     "date": null,
+     "quiet": true
+    }
+   ]
+  }
+ ]
+}

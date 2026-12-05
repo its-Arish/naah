@@ -1,0 +1,4 @@
+{ "title": "x", "sections": [ { "title": "x", "card": false, "beats": [
+ { "id": "a", "shot": "wrongturn", "type": "INSERT", "date": null, "hold": 1, "text": "" },
+ { "id": "b", "shot": "empires", "type": "INSERT", "date": null, "hold": 1, "text": "" },
+ { "id": "c", "shot": "minutes", "type": "INSERT", "date": null, "hold": 1, "text": "" } ] } ] }

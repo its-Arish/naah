@@ -1,0 +1,114 @@
+{
+ "title": "Hook",
+ "sections": [
+  {
+   "title": "Hook",
+   "card": false,
+   "beats": [
+    {
+     "id": "c001",
+     "shot": "k001",
+     "type": "INSERT",
+     "text": "The *watch* on your wrist, the tissue in your pocket, the clock that jumps forward an",
+     "date": null,
+     "sfx": [
+      [
+       "tick",
+       "w:watch",
+       0.5
+      ],
+      [
+       "pop",
+       "w:tissue",
+       0.5
+      ],
+      [
+       "tick",
+       "w:clock",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c002",
+     "shot": "k002",
+     "type": "INSERT",
+     "text": "hour every spring, even the coat you call a *trench* coat.",
+     "date": null,
+     "sfx": [
+      [
+       "boing",
+       4,
+       0.5
+      ],
+      [
+       "whoosh",
+       "w:coat",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c003",
+     "shot": "k003",
+     "type": "STORY",
+     "text": "All of it was pushed into your life by *one* war, a war that started because a driver",
+     "date": null,
+     "amb": "wind",
+     "sfx": [
+      [
+       "rumble",
+       0,
+       0.5
+      ],
+      [
+       "thud",
+       "w:war,",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c004",
+     "shot": "k004",
+     "type": "STORY",
+     "text": "took one wrong turn and ended up killing somewhere near *20* million people.",
+     "date": null,
+     "sfx": [
+      [
+       "boing",
+       "w:wrong",
+       0.5
+      ],
+      [
+       "ticks",
+       "w:20",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "c005",
+     "shot": "k005",
+     "type": "HOST",
+     "text": "This is the entire history of *World* War One.",
+     "date": null
+    },
+    {
+     "id": "c006",
+     "shot": "k006",
+     "type": "HOST",
+     "text": "So how does one wrong turn kill 20 million people?",
+     "date": null
+    },
+    {
+     "id": "c007",
+     "shot": "k007",
+     "type": "HOST",
+     "text": "And why did the war that was supposed to end all wars end up starting the next one?",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

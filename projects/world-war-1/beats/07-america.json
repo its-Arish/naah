@@ -1,0 +1,171 @@
+{
+ "title": "America",
+ "sections": [
+  {
+   "title": "America",
+   "card": false,
+   "beats": [
+    {
+     "id": "c211",
+     "shot": "k211",
+     "type": "HOST",
+     "text": "So now Germany can move its armies from the east to the west.",
+     "date": null
+    },
+    {
+     "id": "c212",
+     "shot": "k212",
+     "type": "HOST",
+     "text": "Things are looking up for the Kaiser.",
+     "date": null
+    },
+    {
+     "id": "c213",
+     "shot": "k213",
+     "type": "HOST",
+     "text": "There's just one problem left.",
+     "date": null
+    },
+    {
+     "id": "c214",
+     "shot": "k214",
+     "type": "HOST",
+     "text": "America. In early 1917, Germany decides to sink any ship near Britain,",
+     "date": null
+    },
+    {
+     "id": "c215",
+     "shot": "k215",
+     "type": "INSERT",
+     "text": "even American ones, hoping to starve Britain out before America can react.",
+     "date": null
+    },
+    {
+     "id": "c216",
+     "shot": "k216",
+     "type": "INSERT",
+     "text": "Then the Germans go a step further.",
+     "date": null
+    },
+    {
+     "id": "c217",
+     "shot": "k217",
+     "type": "INSERT",
+     "text": "Their foreign minister, Arthur Zimmermann, sends a secret telegram to Mexico.",
+     "date": null
+    },
+    {
+     "id": "c218",
+     "shot": "k218",
+     "type": "INSERT",
+     "text": "If America joins the war, he says, join us, and we'll help you win back Texas,",
+     "date": null
+    },
+    {
+     "id": "c219",
+     "shot": "k219",
+     "type": "INSERT",
+     "text": "New Mexico and Arizona. British codebreakers intercept the telegram,",
+     "date": null
+    },
+    {
+     "id": "c220",
+     "shot": "k220",
+     "type": "INSERT",
+     "text": "crack it and pass it to the Americans.",
+     "date": null
+    },
+    {
+     "id": "c221",
+     "shot": "k221",
+     "type": "INSERT",
+     "text": "When it's published, Americans can hardly believe it.",
+     "date": null
+    },
+    {
+     "id": "c222",
+     "shot": "k222",
+     "type": "INSERT",
+     "text": "Some think it must be fake.",
+     "date": null
+    },
+    {
+     "id": "c223",
+     "shot": "k223",
+     "type": "INSERT",
+     "text": "Then Zimmermann admits it's real.",
+     "date": null
+    },
+    {
+     "id": "c224",
+     "shot": "k224",
+     "type": "INSERT",
+     "text": "On the 6th of April 1917, the United States declares war on Germany,",
+     "date": null
+    },
+    {
+     "id": "c225",
+     "shot": "k225",
+     "type": "INSERT",
+     "text": "but America's army is small and getting it to France will take a year.",
+     "date": null
+    },
+    {
+     "id": "c226",
+     "shot": "k226",
+     "type": "INSERT",
+     "text": "Germany has one chance, win in the West before the Americans arrive.",
+     "date": null
+    },
+    {
+     "id": "c227",
+     "shot": "k227",
+     "type": "STORY",
+     "text": "Meanwhile, Britain is fighting through the mud again",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c228",
+     "shot": "k228",
+     "type": "STORY",
+     "text": "at a Belgian village called Passchendaele.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c229",
+     "shot": "k229",
+     "type": "STORY",
+     "text": "It rains so much that the battlefield turns into a swamp.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c230",
+     "shot": "k230",
+     "type": "STORY",
+     "text": "Men and horses slip off wooden duckboards and drown in the mud.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c231",
+     "shot": "k231",
+     "type": "STORY",
+     "text": "They take the village, a ruin,",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c232",
+     "shot": "k232",
+     "type": "STORY",
+     "text": "in November. Hundreds of thousands are dead or wounded on both sides.",
+     "date": null,
+     "quiet": true
+    }
+   ]
+  }
+ ]
+}

@@ -10,7 +10,14 @@
      "shot": "v_M1",
      "type": "INSERT",
      "text": "On the map on your phone, there's a city that,",
-     "date": null
+     "date": null,
+     "sfx": [
+      [
+       "whoosh",
+       16,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b002",
@@ -24,7 +31,14 @@
      "shot": "v_M1",
      "type": "INSERT",
      "text": "On Thursday night, the third of December, something went wrong inside it.",
-     "date": null
+     "date": null,
+     "sfx": [
+      [
+       "thud",
+       62,
+       0.25
+      ]
+     ]
     },
     {
      "id": "b004",
@@ -61,14 +75,48 @@
      "shot": "v_M1_006",
      "type": "INSERT",
      "text": "This is Sarov.",
-     "date": null
+     "date": null,
+     "sfx": [
+      [
+       "pop",
+       1,
+       0.5
+      ],
+      [
+       "tick",
+       4,
+       0.45
+      ],
+      [
+       "tick",
+       22,
+       0.5
+      ]
+     ]
     },
     {
      "id": "b009",
      "shot": "v_S1",
      "type": "INSERT",
      "text": "By Friday morning, it's on news sites around the world.",
-     "date": null
+     "date": null,
+     "sfx": [
+      [
+       "tick",
+       18,
+       0.5
+      ],
+      [
+       "tick",
+       36,
+       0.5
+      ],
+      [
+       "tick",
+       54,
+       0.5
+      ]
+     ]
     },
     {
      "id": "b010",
@@ -89,28 +137,91 @@
      "shot": "v_M2",
      "type": "INSERT",
      "text": "Scheduled work at one of the production sites of Russia's Federal Nuclear Centre.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "whoosh",
+       8,
+       0.45
+      ],
+      [
+       "tick",
+       56,
+       0.45
+      ],
+      [
+       "thud",
+       68,
+       0.25
+      ],
+      [
+       "pop",
+       71,
+       0.5
+      ],
+      [
+       "tick",
+       74,
+       0.45
+      ],
+      [
+       "swish",
+       81,
+       0.4
+      ],
+      [
+       "tick",
+       116,
+       0.45
+      ],
+      [
+       "paper",
+       140,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b013",
      "shot": "v_S2",
      "type": "INSERT",
      "text": "The centre's first statement says something happened... with, quote, serious consequences. Nothing else.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "scribble",
+       127,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b014",
      "shot": "p012",
      "type": "HOST",
      "text": "Then an update.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "paper",
+       34,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b015",
      "shot": "v_S3",
      "type": "INSERT",
      "text": "The site was industrial. Non-nuclear. No threat to anywhere holding nuclear material.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "scribble",
+       6,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b016",
@@ -133,14 +244,43 @@
      "shot": "v_S5",
      "type": "INSERT",
      "text": "Radiation, they say, is normal.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "geiger",
+       "w:Radiation",
+       0.55
+      ],
+      [
+       "paper",
+       0,
+       0.45
+      ],
+      [
+       "scribble",
+       18,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b019",
      "shot": "v_S6",
      "type": "INSERT",
      "text": "Russian media report the centre blamed a propellant,",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "paper",
+       0,
+       0.45
+      ],
+      [
+       "scribble",
+       6,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b020",
@@ -168,7 +308,14 @@
      "shot": "v_M3",
      "type": "INSERT",
      "text": "That same night, Ukrainian drones hit industrial targets in the very same region,",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "tick",
+       33,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b024",
@@ -182,14 +329,33 @@
      "shot": "v_M3",
      "type": "INSERT",
      "text": "Ukraine's president listed the targets. Sarov was not on the list.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "blip",
+       62,
+       0.4
+      ],
+      [
+       "paper",
+       116,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b026",
      "shot": "v_S7",
      "type": "INSERT",
      "text": "Russian officials have not linked the deaths to the drones.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "scribble",
+       21,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b027",
@@ -470,14 +636,33 @@
      "shot": "v_M4",
      "type": "INSERT",
      "text": "away how far it was from the nearest town, Arzamas.",
-     "date": 1946
+     "date": 1946,
+     "sfx": [
+      [
+       "pop",
+       33,
+       0.5
+      ],
+      [
+       "tick",
+       36,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b067",
      "shot": "v_M4",
      "type": "INSERT",
      "text": "So they changed the number. Arzamas-Sixteen.",
-     "date": 1946
+     "date": 1946,
+     "sfx": [
+      [
+       "tick",
+       33,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b068",
@@ -667,21 +852,52 @@
      "shot": "v_M5",
      "type": "INSERT",
      "text": "August the twenty-ninth, nineteen forty-nine.",
-     "date": 1949
+     "date": 1949,
+     "sfx": [
+      [
+       "whoosh",
+       10,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b095",
      "shot": "v_M5",
      "type": "INSERT",
      "text": "The bomb built here is carried thousands of kilometres away,",
-     "date": 1949
+     "date": 1949,
+     "sfx": [
+      [
+       "thud",
+       49,
+       0.25
+      ],
+      [
+       "swish",
+       56,
+       0.4
+      ]
+     ]
     },
     {
      "id": "b096",
      "shot": "v_M5",
      "type": "INSERT",
      "text": "to the empty steppe of Kazakhstan.",
-     "date": 1949
+     "date": 1949,
+     "sfx": [
+      [
+       "pop",
+       2,
+       0.5
+      ],
+      [
+       "tick",
+       5,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b097",
@@ -702,7 +918,14 @@
      "shot": "v_M6",
      "type": "INSERT",
      "text": "A few days later,",
-     "date": 1949
+     "date": 1949,
+     "sfx": [
+      [
+       "swish",
+       31,
+       0.4
+      ]
+     ]
     },
     {
      "id": "b100",
@@ -716,7 +939,19 @@
      "shot": "v_M6",
      "type": "INSERT",
      "text": "catches something in its air filters. Radioactive dust.",
-     "date": 1949
+     "date": 1949,
+     "sfx": [
+      [
+       "geiger",
+       "w:Radioactive",
+       0.55
+      ],
+      [
+       "tick",
+       33,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b102",
@@ -793,14 +1028,48 @@
      "shot": "v_M7",
      "type": "INSERT",
      "text": "October the thirtieth. Over an Arctic island called Novaya Zemlya.",
-     "date": 1961
+     "date": 1961,
+     "sfx": [
+      [
+       "whoosh",
+       10,
+       0.45
+      ],
+      [
+       "thud",
+       75,
+       0.25
+      ],
+      [
+       "pop",
+       84,
+       0.5
+      ],
+      [
+       "tick",
+       87,
+       0.45
+      ],
+      [
+       "blip",
+       102,
+       0.4
+      ]
+     ]
     },
     {
      "id": "b113",
      "shot": "v_M7",
      "type": "INSERT",
      "text": "Fifty megatons. More than three thousand times the bomb that hit Hiroshima.",
-     "date": 1961
+     "date": 1961,
+     "sfx": [
+      [
+       "blip",
+       45,
+       0.4
+      ]
+     ]
     },
     {
      "id": "b114",
@@ -870,28 +1139,52 @@
      "shot": "p079",
      "type": "INSERT",
      "text": "Then the Soviet Union collapses.",
-     "date": null
+     "date": 1991
     },
     {
      "id": "b124",
      "shot": "p079",
      "type": "INSERT",
      "text": "For a few years, the doors open a crack.",
-     "date": null
+     "date": 1991
     },
     {
      "id": "b125",
      "shot": "v_M8",
      "type": "INSERT",
      "text": "From nineteen ninety-two, scientists from Los Alamos and Arzamas-Sixteen,",
-     "date": 1992
+     "date": 1992,
+     "sfx": [
+      [
+       "pop",
+       18,
+       0.5
+      ],
+      [
+       "pop",
+       27,
+       0.5
+      ],
+      [
+       "swish",
+       40,
+       0.4
+      ]
+     ]
     },
     {
      "id": "b126",
      "shot": "v_M8",
      "type": "INSERT",
      "text": "who had spent forty years designing bombs against each other,",
-     "date": 1992
+     "date": 1992,
+     "sfx": [
+      [
+       "tick",
+       13,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b127",
@@ -926,35 +1219,35 @@
      "shot": "p084",
      "type": "INSERT",
      "text": "Russia still has dozens of these closed towns. Sarov is the most famous.",
-     "date": null
+     "date": 2026
     },
     {
      "id": "b132",
      "shot": "p085",
      "type": "INSERT",
      "text": "And it's not empty. More than ninety thousand people live there today.",
-     "date": null
+     "date": 2026
     },
     {
      "id": "b133",
      "shot": "p086",
      "type": "INSERT",
      "text": "Families. Schools. Football pitches. Inside a fence.",
-     "date": null
+     "date": 2026
     },
     {
      "id": "b134",
      "shot": "p087",
      "type": "INSERT",
      "text": "And twice in the years ahead,",
-     "date": null
+     "date": 2026
     },
     {
      "id": "b135",
      "shot": "p087",
      "type": "INSERT",
      "text": "this town's secrets will be tested by a single bad day.",
-     "date": null
+     "date": 2026
     },
     {
      "id": "b136",
@@ -1102,7 +1395,19 @@
      "shot": "v_S9",
      "type": "INSERT",
      "text": "Scientists at Los Alamos even studied it and published their own analysis.",
-     "date": 1997
+     "date": 1997,
+     "sfx": [
+      [
+       "paper",
+       0,
+       0.45
+      ],
+      [
+       "scribble",
+       6,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b155",
@@ -1137,7 +1442,29 @@
      "shot": "v_M9",
      "type": "INSERT",
      "text": "In nineteen fifty-seven, in one of them,",
-     "date": 1957
+     "date": 1957,
+     "sfx": [
+      [
+       "whoosh",
+       10,
+       0.45
+      ],
+      [
+       "thud",
+       58,
+       0.25
+      ],
+      [
+       "pop",
+       61,
+       0.5
+      ],
+      [
+       "tick",
+       64,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b160",
@@ -1165,28 +1492,76 @@
      "shot": "v_M10",
      "type": "INSERT",
      "text": "the first alarm in the West didn't come from Moscow.",
-     "date": 1986
+     "date": 1986,
+     "sfx": [
+      [
+       "pop",
+       2,
+       0.5
+      ],
+      [
+       "tick",
+       5,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b164",
      "shot": "v_M10",
      "type": "INSERT",
      "text": "It came from a power plant in Sweden,",
-     "date": 1986
+     "date": 1986,
+     "sfx": [
+      [
+       "pop",
+       21,
+       0.5
+      ],
+      [
+       "tick",
+       24,
+       0.45
+      ],
+      [
+       "swish",
+       28,
+       0.4
+      ]
+     ]
     },
     {
      "id": "b165",
      "shot": "v_M10",
      "type": "INSERT",
      "text": "where workers found radiation on their own shoes.",
-     "date": 1986
+     "date": 1986,
+     "sfx": [
+      [
+       "tick",
+       6,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b166",
      "shot": "v_M11",
      "type": "INSERT",
      "text": "In twenty seventeen, a radioactive cloud drifted over Europe.",
-     "date": 2017
+     "date": 2017,
+     "sfx": [
+      [
+       "geiger",
+       "w:radioactive",
+       0.55
+      ],
+      [
+       "tick",
+       30,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b167",
@@ -1207,7 +1582,14 @@
      "shot": "p107",
      "type": "INSERT",
      "text": "nuclear plant had recorded nine hundred and eighty-six times the usual level.",
-     "date": 2017
+     "date": 2017,
+     "sfx": [
+      [
+       "geiger",
+       "w:nine",
+       0.55
+      ]
+     ]
     },
     {
      "id": "b170",
@@ -1256,21 +1638,62 @@
      "shot": "v_M12",
      "type": "INSERT",
      "text": "Which brings us to Nyonoksa. August the eighth, twenty nineteen.",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "whoosh",
+       13,
+       0.45
+      ],
+      [
+       "thud",
+       102,
+       0.25
+      ]
+     ]
     },
     {
      "id": "b177",
      "shot": "v_M12",
      "type": "INSERT",
      "text": "Far north, on the White Sea.",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "pop",
+       1,
+       0.5
+      ],
+      [
+       "tick",
+       4,
+       0.45
+      ],
+      [
+       "pop",
+       16,
+       0.5
+      ],
+      [
+       "tick",
+       19,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b178",
      "shot": "v_M12",
      "type": "INSERT",
      "text": "A team of scientists from Sarov is",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "pop",
+       48,
+       0.5
+      ]
+     ]
     },
     {
      "id": "b179",
@@ -1298,14 +1721,38 @@
      "shot": "v_M12",
      "type": "INSERT",
      "text": "Then the nearby city of Severodvinsk reports a short spike in radiation.",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "geiger",
+       "w:spike",
+       0.55
+      ],
+      [
+       "blip",
+       75,
+       0.4
+      ],
+      [
+       "paper",
+       139,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b183",
      "shot": "v_S11",
      "type": "INSERT",
      "text": "Then two of the closest radiation monitoring stations go silent.",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "scribble",
+       18,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b184",
@@ -1349,7 +1796,14 @@
      "shot": "p117",
      "type": "INSERT",
      "text": "Russia calls it Burevestnik. NATO calls it Skyfall.",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "paper",
+       90,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b190",
@@ -1363,7 +1817,14 @@
      "shot": "v_S12",
      "type": "INSERT",
      "text": "Russia said the international warning rules didn't apply.",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "scribble",
+       7,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b192",
@@ -1391,21 +1852,42 @@
      "shot": "p120",
      "type": "INSERT",
      "text": "doctors treated the injured men without being told they were contaminated with radiation.",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "geiger",
+       "w:contaminated",
+       0.55
+      ]
+     ]
     },
     {
      "id": "b196",
      "shot": "p120",
      "type": "INSERT",
      "text": "They found out later.",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "paper",
+       41,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b197",
      "shot": "v_S13",
      "type": "INSERT",
      "text": "A nearby village was told to evacuate...",
-     "date": 2019
+     "date": 2019,
+     "sfx": [
+      [
+       "scribble",
+       29,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b198",
@@ -1466,14 +1948,21 @@
      "shot": "p125",
      "type": "INSERT",
      "text": "Today, the centre in Sarov is Russia's largest research institute.",
-     "date": null
+     "date": 2026
     },
     {
      "id": "b206",
      "shot": "p125",
      "type": "INSERT",
      "text": "It still designs and maintains the country's nuclear weapons.",
-     "date": null
+     "date": 2026,
+     "sfx": [
+      [
+       "paper",
+       117,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b207",
@@ -1487,7 +1976,19 @@
      "shot": "v_S16a",
      "type": "INSERT",
      "text": "the European Union and other countries have put it under sanctions.",
-     "date": 2022
+     "date": 2022,
+     "sfx": [
+      [
+       "scribble",
+       78,
+       0.35
+      ],
+      [
+       "paper",
+       136,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b209",
@@ -1501,7 +2002,14 @@
      "shot": "v_S16b",
      "type": "INSERT",
      "text": "Putin came here for a briefing on, once again, Burevestnik.",
-     "date": 2025
+     "date": 2025,
+     "sfx": [
+      [
+       "scribble",
+       23,
+       0.35
+      ]
+     ]
     },
     {
      "id": "b211",
@@ -1607,7 +2115,14 @@
      "shot": "p138",
      "type": "INSERT",
      "text": "Three. Whether independent radiation monitors outside Russia report anything unusual.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "geiger",
+       "w:radiation",
+       0.55
+      ]
+     ]
     },
     {
      "id": "b226",
@@ -1706,7 +2221,14 @@
      "shot": "v_M14",
      "type": "INSERT",
      "text": "Open the map on your phone. Type in Sarov. It's there now.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "whoosh",
+       16,
+       0.45
+      ]
+     ]
     },
     {
      "id": "b240",
@@ -1720,7 +2242,14 @@
      "shot": "v_M14",
      "type": "INSERT",
      "text": "You can see it. You just can't go in.",
-     "date": 2026
+     "date": 2026,
+     "sfx": [
+      [
+       "thud",
+       51,
+       0.25
+      ]
+     ]
     }
    ]
   }

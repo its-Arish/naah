@@ -18,7 +18,9 @@ def P(lon, lat): return ((lon + 180) * K, (90 - lat) * K)
 
 def parts(b):
     """Decode a GeoPackage geometry blob → list of ('R', ring) / ('L', line) numpy arrays of lon/lat."""
-    if b is None or b[3] & 16: return []  # empty geometry flag
+    if b is None: return []
+    if b[:1] == b'\x00' and b[38:39] == b'\x7c': return spatialite_parts(b)  # a few rows (e.g. Russia, Ukraine) are SpatiaLite blobs
+    if b[3] & 16: return []  # empty geometry flag
     env = {0: 0, 1: 32, 2: 48, 3: 48, 4: 64}[(b[3] >> 1) & 7]; b = b[8 + env:]; o = 0; res = []
     def rd(fmt):
         nonlocal o; v = struct.unpack_from(fmt, b, o); o += struct.calcsize(fmt); return v
@@ -36,6 +38,28 @@ def parts(b):
             for _ in range(n): geom()
         else: raise ValueError(f'geometry type {t} not handled')
     geom(); return res
+
+def spatialite_parts(b):
+    """Decode an uncompressed SpatiaLite geometry blob (Polygon / MultiPolygon / LineString / MultiLineString)."""
+    bo = '<' if b[1] == 1 else '>'; o = 39; res = []
+    def rd(fmt):
+        nonlocal o; v = struct.unpack_from(bo + fmt, b, o); o += struct.calcsize(fmt); return v
+    def pts():
+        nonlocal o; m, = rd('i'); a = np.frombuffer(b, dtype=bo + 'f8', count=2 * m, offset=o).reshape(-1, 2); o += 16 * m; return a
+    def body(t):
+        if t == 2: res.append(('L', pts()))
+        elif t == 3:
+            n, = rd('i')
+            for _ in range(n): res.append(('R', pts()))
+        elif t in (5, 6, 7):
+            n, = rd('i')
+            for _ in range(n):
+                if b[o] != 0x69: raise ValueError('bad SpatiaLite entity marker')
+                skip(1); st, = rd('i'); body(st)
+        else: raise ValueError(f'SpatiaLite geometry type {t} not handled')
+    def skip(k):
+        nonlocal o; o += k
+    t, = rd('i'); body(t); return res
 
 def dp(a, eps):
     """Douglas-Peucker simplification (degrees)."""

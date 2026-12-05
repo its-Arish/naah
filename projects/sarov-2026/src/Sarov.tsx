@@ -22,9 +22,29 @@ import type { Shot } from '@engine/types';
 import timeline from '@project/build/timeline.json';
 import VIS from './vis.json';
 import CLIPS from './clips.json';
+import { INK as INKPLAN } from './InkPlan';
+import { makeNarratorDirector, type NarratorCall } from '@engine/narrator';
+import { Grain } from '../../world-war-1/src/Ink';
 
 export const PAPER = '#F4ECD8', RED = '#B3261E', GOLD = '#FFD84A', INK = '#1A1410', DARK = '#26343A', NIGHT = '#1B1F26';
 const ALL = (timeline as any).shots as Shot[];
+/* Narrator direction, decided once for the whole film (deterministic, order-independent at render time).
+   KEY = parts that introduce a number, document, name or pin: the only places he taps with the staff. */
+const KEY = new Set(['p031:0', 'p031:1', 'p040:0', 'p054:0', 'p058:0', 'p063:1', 'p068:0', 'p071:1', 'p072:0', 'p074:0', 'p085:0', 'p091:0', 'p103:1', 'p107:1', 'p112:0', 'p129:0', 'p129:1', 'p131:0', 'p143:0']);
+const QUESTION = new Set(['p022', 'p131', 'p132', 'p133']);
+const WIDE = new Set(['p023', 'p024', 'p025', 'p030', 'p035', 'p045', 'p048', 'p055', 'p077', 'p078', 'p082', 'p083', 'p084', 'p086', 'p142', 'p143', 'p146']);
+const NARR: Record<string, NarratorCall> = (() => {
+  const dir = makeNarratorDirector(); const out: Record<string, NarratorCall> = {}; let n = 0;
+  for (const [sid, v] of Object.entries(VIS as any)) {
+    const plan = (INKPLAN as any)[sid]; if (!plan || (v as any).host) continue;
+    plan.forEach((sc: any, i: number) => {
+      const q = !!(v as any).quiet;
+      const r = sc({ t: 0, pk: () => 0, quiet: q });
+      out[sid + ':' + i] = dir({ n: n++, target: r.tg, key: KEY.has(sid + ':' + i), quiet: q, question: QUESTION.has(sid), wide: WIDE.has(sid) });
+    });
+  }
+  return out;
+})();
 const ALWAYS: [number, number][] = [[-1e6, 1e6]];   // mouth follows the recording's loudness envelope (window.__voEnv)
 
 /* ------------------------------------------------------------------ small parts */
@@ -305,6 +325,32 @@ const SceneShot: React.FC<{ s: Shot }> = ({ s }) => {
   const segLen = len / nSeg;
   const seg = Math.min(nSeg - 1, Math.floor((abs - pStart) / segLen));
   const segStart = Math.round(pStart + seg * segLen), segEnd = Math.round(pStart + (seg + 1) * segLen);
+  const inkSc = (INKPLAN as any)[s.shot!]?.[idx];
+  if (inkSc) {
+    const t = abs - pStart;
+    const pk = (at: number) => (quiet ? Math.min(1, Math.max(0, (t - at) / 12)) : Math.max(0, springPop(t, at)));
+    const r = inkSc({ t, pk, quiet });
+    const zin = (seg + idx) % 2 === 0;
+    const zz: [number, number] = quiet ? [1.0 + seg * 0.012, 1.012 + seg * 0.012] : zin ? [1, 1.06] : [1.08, 1.02];
+    const focus: [number, number] = r.tg ? [960 + (r.tg[0] - 960) * 0.35, 540 + (r.tg[1] - 540) * 0.3] : [960, 540];
+    const segT = segStart - pStart;
+    const nc = NARR[s.shot + ':' + idx] ?? { mode: 'pose', arm: 'idle', expr: 'normal', side: 'right' };
+    const nx = nc.side === 'left' ? 200 : 1720;
+    const nar = nc.mode === 'off' ? null
+      : nc.mode === 'teach' && r.tg
+        ? <Teach x={nx} y={1030} scale={0.48} keys={[{ at: 0, arm: 'idle', expr: nc.expr }]} talking={ALWAYS} targets={[{ x: r.tg[0], y: r.tg[1], at: Math.max(-30, 14 - (t - segT)) }]} ring={!quiet} />
+        : <Host x={nx} y={1030} scale={0.48} keys={[{ at: 0, arm: nc.arm, expr: nc.expr }]} talking={ALWAYS} />;
+    return (
+      <Sequence from={segStart - s.from} duration={Math.max(1, segEnd - segStart)}>
+        <CameraRig move={{ zoomFrom: zz[0], zoomTo: zz[1], focus }} seed={s.id + seg}>
+          <Layer depth={1}>{r.el}</Layer>
+        </CameraRig>
+        <Grain />
+        <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0 }}>{nar}</svg>
+        {parts[idx].credit && !String(s.shot).match(/p107|p124/) && <Credit text={parts[idx].credit} t={t} />}
+      </Sequence>
+    );
+  }
   return (
     <Sequence from={segStart - s.from} duration={Math.max(1, segEnd - segStart)}>
       <PartView p={parts[idx]} t={abs - pStart} segT={segStart - pStart} s={s} host={v.host} quiet={quiet} seg={seg + idx} />

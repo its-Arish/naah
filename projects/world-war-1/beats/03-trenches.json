@@ -1,0 +1,256 @@
+{
+ "title": "Trenches",
+ "sections": [
+  {
+   "title": "Trenches",
+   "card": false,
+   "beats": [
+    {
+     "id": "c101",
+     "shot": "k101",
+     "type": "STORY",
+     "text": "So what was it actually like down there?",
+     "date": null,
+     "amb": "wind"
+    },
+    {
+     "id": "c102",
+     "shot": "k102",
+     "type": "STORY",
+     "text": "Mud. Rats the size of cats. Lice in every seam of your clothes. Feet that rotted in",
+     "date": null,
+     "amb": "wind"
+    },
+    {
+     "id": "c103",
+     "shot": "k103",
+     "type": "STORY",
+     "text": "the wet, a problem so common it got its own name, trench foot.",
+     "date": null,
+     "amb": "wind"
+    },
+    {
+     "id": "c104",
+     "shot": "k104",
+     "type": "STORY",
+     "text": "Between the two lines of trenches, a strip of torn-up ground full of barbed wire and craters.",
+     "date": null,
+     "amb": "wind",
+     "sfx": [
+      [
+       "pops",
+       20,
+       0.35
+      ],
+      [
+       "pops",
+       90,
+       0.35
+      ]
+     ]
+    },
+    {
+     "id": "c105",
+     "shot": "k105",
+     "type": "STORY",
+     "text": "They called it No Man's Land, sometimes it was a few hundred meters wide, sometimes",
+     "date": null,
+     "amb": "wind"
+    },
+    {
+     "id": "c106",
+     "shot": "k106",
+     "type": "STORY",
+     "text": "the enemy was close enough to hear talking, and it's here the officers needed a way to",
+     "date": null
+    },
+    {
+     "id": "c107",
+     "shot": "k107",
+     "type": "STORY",
+     "text": "coordinate attacks to the exact minute, fumbling with a pocket watch in a muddy trench",
+     "date": null
+    },
+    {
+     "id": "c108",
+     "shot": "k108",
+     "type": "STORY",
+     "text": "didn't work.",
+     "date": null
+    },
+    {
+     "id": "c109",
+     "shot": "k109",
+     "type": "STORY",
+     "text": "So they strapped the watch to the wrist, before the war, wristwatches were mostly seen",
+     "date": null
+    },
+    {
+     "id": "c110",
+     "shot": "k110",
+     "type": "STORY",
+     "text": "as jewelry for women, after it every man wanted one, that's the watch on your wrist, they",
+     "date": null
+    },
+    {
+     "id": "c111",
+     "shot": "k111",
+     "type": "STORY",
+     "text": "also needed a coat, long waterproof with straps and pockets for gear.",
+     "date": null
+    },
+    {
+     "id": "c112",
+     "shot": "k112",
+     "type": "STORY",
+     "text": "Officers wore it in the trenches, so people named it after them.",
+     "date": null
+    },
+    {
+     "id": "c113",
+     "shot": "k113",
+     "type": "STORY",
+     "text": "The trench coat, then at Christmas 1914, something nobody planned, in parts of the line, German",
+     "date": null
+    },
+    {
+     "id": "c114",
+     "shot": "k114",
+     "type": "STORY",
+     "text": "soldiers put up little Christmas trees and started singing carols.",
+     "date": null
+    },
+    {
+     "id": "c115",
+     "shot": "k115",
+     "type": "STORY",
+     "text": "The British sang back, men climbed out, met in No Man's Land, shook hands, swapped cigarettes",
+     "date": null,
+     "sfx": [
+      [
+       "pop",
+       "w:shook",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c116",
+     "shot": "k116",
+     "type": "STORY",
+     "text": "and chocolate, and in a few places even kicked a football around.",
+     "date": null
+    },
+    {
+     "id": "c117",
+     "shot": "k117",
+     "type": "STORY",
+     "text": "The next day, the generals made sure it never happened on that scale again, because the",
+     "date": null
+    },
+    {
+     "id": "c118",
+     "shot": "k118",
+     "type": "HOST",
+     "text": "generals had a problem.",
+     "date": null
+    },
+    {
+     "id": "c119",
+     "shot": "k119",
+     "type": "HOST",
+     "text": "How do you break a line that can't be broken?",
+     "date": null
+    },
+    {
+     "id": "c120",
+     "shot": "k120",
+     "type": "HOST",
+     "text": "Each side started looking for a new trick.",
+     "date": null
+    },
+    {
+     "id": "c121",
+     "shot": "k121",
+     "type": "STORY",
+     "text": "In April 1915, near the Belgian town of Ypres, the Germans opened thousands of metal cylinders",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c122",
+     "shot": "k122",
+     "type": "STORY",
+     "text": "and let the wind carry a cloud of chlorine gas across to the enemy trenches.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c123",
+     "shot": "k123",
+     "type": "STORY",
+     "text": "The French and Algerian troops had never seen anything like it.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c124",
+     "shot": "k124",
+     "type": "STORY",
+     "text": "Soon both sides were using gas.",
+     "date": null,
+     "quiet": true
+    },
+    {
+     "id": "c125",
+     "shot": "k125",
+     "type": "INSERT",
+     "text": "Soldiers were given masks with filters, and later a soft cotton substitute was made for",
+     "date": null
+    },
+    {
+     "id": "c126",
+     "shot": "k126",
+     "type": "INSERT",
+     "text": "bandages and gas mask filters.",
+     "date": null
+    },
+    {
+     "id": "c127",
+     "shot": "k127",
+     "type": "INSERT",
+     "text": "After the war, the company that made it turned the leftover idea into something new,",
+     "date": null
+    },
+    {
+     "id": "c128",
+     "shot": "k128",
+     "type": "INSERT",
+     "text": "Kleenex.",
+     "date": null
+    },
+    {
+     "id": "c129",
+     "shot": "k129",
+     "type": "INSERT",
+     "text": "That's the tissue in your pocket, but Britain had a bigger idea, a man named Winston",
+     "date": null
+    },
+    {
+     "id": "c130",
+     "shot": "k130",
+     "type": "INSERT",
+     "text": "Churchill, in charge of the navy, said why keep smashing into the wall in France?",
+     "date": null
+    },
+    {
+     "id": "c131",
+     "shot": "k131",
+     "type": "INSERT",
+     "text": "Go around it.",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

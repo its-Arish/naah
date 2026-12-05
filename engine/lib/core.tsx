@@ -70,7 +70,8 @@ export function random(seed: string | number): number {
 }
 
 /** Hold animation "on twos": the value only updates every n frames. */
-export const onTwos = (frame: number, n = 2) => Math.floor(frame / n) * n;
+/** A project can opt out (smooth motion every frame) by setting globalThis.__SMOOTH__ = true in its shots.tsx. */
+export const onTwos = (frame: number, n = 2) => ((globalThis as any).__SMOOTH__ ? frame : Math.floor(frame / n) * n);
 
 /** Pop-in scale: 0 → overshoot → 1 */
 export const popScale = (frame: number, start = 0) => {

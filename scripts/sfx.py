@@ -506,11 +506,24 @@ def music_bed(d, quiet=()):
     x *= g * np.minimum(1, t / 1.0) * np.minimum(1, (d - t) / 1.5)
     return norm(x, 0.8)
 
+def geiger(d=1.6):
+    """Geiger counter: sparse random clicks that bunch up and fade (radiation lines)."""
+    out = np.zeros(int(d * SR) + 400)
+    tt = 0.0
+    while tt < d:
+        rate = 6 + 34 * np.sin(np.pi * min(1, tt / d)) ** 2
+        tt += rng.exponential(1 / rate)
+        if tt >= d: break
+        n = int(0.0016 * SR)
+        c = rng.uniform(-1, 1, n) * np.exp(-np.arange(n) / (n / 4))
+        i = int(tt * SR); out[i:i + n] += c * (0.6 + 0.4 * rng.random())
+    return norm(hp(out, 2200), 0.55)
+
 SHOTS = dict(bleat=bleat, whoosh=whoosh, tick=tick, ticks=ticks, pop=pop, pops=pops, boing=boing, thud=thud, drum=drum, coins=coins,
              kaching=kaching, ding=ding, clang=clang, slam=slam, slide_down=slide_down, paper=paper, scribble=scribble,
              blip=blip, sob=sob, neigh=neigh, rumble=rumble,
              impact=impact, boom=boom, riser=riser, swish=swish, pop2=pop2, sparkle=sparkle, deflate=deflate, stamp=stamp,
-             hit=hit, glitch=glitch, crack=crack, creak=creak, steps=steps, drone=drone, machine=machine, anvil=anvil)
+             hit=hit, glitch=glitch, crack=crack, creak=creak, steps=steps, drone=drone, machine=machine, anvil=anvil, geiger=geiger)
 
 
 # ------------------------------------------------------------------ "tech" set for animated map / data scenes (project.json "mapSfx": "tech")
